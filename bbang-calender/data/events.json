@@ -1,18 +1,18 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-11-30T03:05:04.570Z",
+ "updatedAt": "2026-11-30T23:04:35.822Z",
  "counts": {
-  "total": 105,
-  "upcoming": 14
+  "total": 101,
+  "upcoming": 16
  },
  "sources": [
   {
    "id": "org-kdca",
    "name": "질병관리청 공지",
    "ok": true,
-   "found": 50,
+   "found": 49,
    "events": 0,
-   "ms": 6636
+   "ms": 5038
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 13184
+   "ms": 11420
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 4630
+   "ms": 4120
   },
   {
    "id": "nkis",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 22827
+   "ms": 20455
   },
   {
    "id": "org-ncc",
@@ -44,7 +44,15 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6240
+   "ms": 5342
+  },
+  {
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
+   "ok": true,
+   "found": 12,
+   "events": 0,
+   "ms": 2231
   },
   {
    "id": "org-nhis",
@@ -52,7 +60,15 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 4753
+   "ms": 3745
+  },
+  {
+   "id": "org-kihasa",
+   "name": "한국보건사회연구원 공지",
+   "ok": true,
+   "found": 1,
+   "events": 0,
+   "ms": 2199
   },
   {
    "id": "org-mfds",
@@ -60,30 +76,14 @@
    "ok": true,
    "found": 16,
    "events": 8,
-   "ms": 22368
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": true,
-   "found": 12,
-   "events": 1,
-   "ms": 5423
-  },
-  {
-   "id": "org-kihasa",
-   "name": "한국보건사회연구원 공지",
-   "ok": true,
-   "found": 2,
-   "events": 2,
-   "ms": 5568
+   "ms": 23624
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 7750
+   "ms": 7084
   },
   {
    "id": "org-nmc",
@@ -91,7 +91,15 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2188
+   "ms": 2130
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 2,
+   "ms": 8443
   },
   {
    "id": "org-nibp",
@@ -99,15 +107,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 6105
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 3,
-   "ms": 12420
+   "ms": 5762
   },
   {
    "id": "org-ksepi",
@@ -115,23 +115,23 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5755
-  },
-  {
-   "id": "snu-health",
-   "name": "서울대 보건대학원 세미나정보",
-   "ok": true,
-   "found": 30,
-   "events": 23,
-   "ms": 47593
+   "ms": 5326
   },
   {
    "id": "org-prevmed",
    "name": "대한예방의학회 공지",
    "ok": true,
    "found": 15,
-   "events": 5,
-   "ms": 14849
+   "events": 4,
+   "ms": 14409
+  },
+  {
+   "id": "snu-health",
+   "name": "서울대 보건대학원 세미나정보",
+   "ok": true,
+   "found": 30,
+   "events": 22,
+   "ms": 45977
   },
   {
    "id": "org-kshep",
@@ -139,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1862
+   "ms": 1435
   },
   {
    "id": "org-kshpa",
@@ -147,15 +147,7 @@
    "ok": true,
    "found": 9,
    "events": 6,
-   "ms": 14092
-  },
-  {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
-   "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 11919
+   "ms": 12923
   },
   {
    "id": "org-kosqua",
@@ -163,15 +155,7 @@
    "ok": true,
    "found": 7,
    "events": 4,
-   "ms": 4306
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 754
+   "ms": 3977
   },
   {
    "id": "org-koddi",
@@ -179,7 +163,23 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 1915
+   "ms": 1549
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 578
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 9990
   },
   {
    "id": "org-kams",
@@ -187,44 +187,25 @@
    "ok": true,
    "found": 62,
    "events": 62,
-   "ms": 17296
+   "ms": 15965
   },
   {
    "id": "org-kdca-ilje",
    "name": "질병관리청 일정",
    "ok": true,
-   "found": 30,
+   "found": 29,
    "events": 0,
-   "ms": 5015
+   "ms": 3992
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25202
+   "ms": 25120
   }
  ],
  "events": [
-  {
-   "id": "53f2ef954dea2f84",
-   "org": "koddi",
-   "orgLabel": null,
-   "title": "제6회 장애인삶 패널조사 학술대회",
-   "start": "2026-10-01",
-   "end": "2026-10-01",
-   "startTime": "10:30",
-   "endTime": "17:00",
-   "allDay": false,
-   "place": "대한상공회의소 중회의실A (서울특별시 중구 세종대로 39)",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5816",
-   "source": "snu-health",
-   "collectedAt": "2026-11-30",
-   "lat": 37.560671,
-   "lng": 126.973764,
-   "geo": "exact",
-   "city": "서울"
-  },
   {
    "id": "0eb8bcbf0ceff982",
    "org": "nibp",
@@ -302,7 +283,7 @@
    "endTime": null,
    "allDay": true,
    "place": "보건대학원 221동 113호",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5863",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5863",
    "source": "snu-health",
    "collectedAt": "2026-11-30",
    "lat": 37.465022,
@@ -336,7 +317,7 @@
    "endTime": "16:30",
    "allDay": false,
    "place": "국립재활원 나래관 3층 중강당(서울시 강북구 소재)",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5807",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5842",
    "source": "snu-health",
    "collectedAt": "2026-11-30",
    "lat": 37.638567,
@@ -355,7 +336,7 @@
    "endTime": null,
    "allDay": true,
    "place": "온라인(zoom)",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5866",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5866",
    "source": "snu-health",
    "collectedAt": "2026-11-30",
    "online": true
@@ -408,25 +389,6 @@
    "url": "https://www.kshpa.org/bbs/notice/1588",
    "source": "org-kshpa",
    "collectedAt": "2026-11-30"
-  },
-  {
-   "id": "6db09ce6807643a6",
-   "org": "kihasa",
-   "orgLabel": null,
-   "title": "제7차 한·일 사회정책 정례포럼",
-   "start": "2026-11-03",
-   "end": "2026-11-04",
-   "startTime": "10:30",
-   "endTime": "16:50",
-   "allDay": false,
-   "place": "한국보건사회연구원 세종실",
-   "url": "https://www.kihasa.re.kr/news/event/view?seq=77455",
-   "source": "org-kihasa",
-   "collectedAt": "2026-11-30",
-   "lat": 36.495137,
-   "lng": 127.305551,
-   "geo": "exact",
-   "city": "세종"
   },
   {
    "id": "a160133927b09cec",
@@ -812,21 +774,6 @@
    "collectedAt": "2026-11-30"
   },
   {
-   "id": "9b2f868fa0f65e21",
-   "org": "prevmed",
-   "orgLabel": null,
-   "title": "임상 및 유전체 데이터 활용 교육 워크숍 안내",
-   "start": "2026-11-11",
-   "end": "2026-11-11",
-   "startTime": "10:00",
-   "endTime": "17:00",
-   "allDay": false,
-   "place": null,
-   "url": "https://www.prevmed.or.kr/board_community_notice01/view.php?tn=board_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=962&gid=936&cpage=1&spage=1",
-   "source": "org-prevmed",
-   "collectedAt": "2026-11-30"
-  },
-  {
    "id": "65085d2f11aa90d7",
    "org": "mohw",
    "orgs": [
@@ -943,7 +890,7 @@
    "endTime": null,
    "allDay": true,
    "place": null,
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5932",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5932",
    "source": "snu-health",
    "collectedAt": "2026-11-30"
   },
@@ -1015,7 +962,7 @@
    "endTime": null,
    "allDay": true,
    "place": "온라인(Zoom)",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5858",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5858",
    "source": "snu-health",
    "collectedAt": "2026-11-30",
    "online": true
@@ -1190,7 +1137,7 @@
    "endTime": null,
    "allDay": true,
    "place": "보건대학원 221동 110호 보건대학원 구성원들의 많은 관심과 참여 부탁드립니다.",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5934",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5934",
    "source": "snu-health",
    "collectedAt": "2026-11-30",
    "lat": 37.465022,
@@ -1493,50 +1440,6 @@
    "city": "서울"
   },
   {
-   "id": "86df39095477133a",
-   "org": "mohw",
-   "orgLabel": null,
-   "title": "보건의료 R&D 혁신포럼(AI 기반 환자중심 건강서비스 실현을 위한 국가 보건의료 R&D 추진전략)",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "startTime": "14:00",
-   "endTime": "17:00",
-   "allDay": false,
-   "place": "서울대학교병원 암연구소 이건희홀",
-   "url": "https://www.khidi.or.kr/board/view?linkId=48953050&menuId=MENU00099",
-   "source": "org-khidi",
-   "collectedAt": "2026-11-30",
-   "lat": 37.579118,
-   "lng": 126.998733,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
-   "id": "f822bf8a2765022b",
-   "org": "kdca",
-   "orgs": [
-    "kdca",
-    "kihasa",
-    "prevmed",
-    "kshpa"
-   ],
-   "orgLabel": null,
-   "title": "질병관리 AX 중장기전략 정책토론회",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "보코 서울 강남 호텔",
-   "url": "https://www.kihasa.re.kr/news/event/view?seq=77812",
-   "source": "org-kihasa",
-   "collectedAt": "2026-11-30",
-   "lat": 37.55844,
-   "lng": 126.978583,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "7535d48c96d281ee",
    "org": "etc",
    "orgLabel": "이종욱글로벌의학센터",
@@ -1730,21 +1633,6 @@
    "place": "옴니버스파크",
    "url": "http://www.kspid.or.kr/",
    "source": "org-kams",
-   "collectedAt": "2026-11-30"
-  },
-  {
-   "id": "b9027b13f0c37922",
-   "org": "hira",
-   "orgLabel": null,
-   "title": "2027년(10차) 결핵 적정성 평가 온라인 설명회 안내",
-   "start": "2026-11-27",
-   "end": "2026-11-27",
-   "startTime": "09:00",
-   "endTime": "18:00",
-   "allDay": false,
-   "place": null,
-   "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12368&pageIndex=1&pageIndex2=1",
-   "source": "org-hira",
    "collectedAt": "2026-11-30"
   },
   {
@@ -1957,6 +1845,22 @@
    "city": "서울"
   },
   {
+   "id": "d9b71efc922d73f1",
+   "org": "snuph",
+   "orgLabel": null,
+   "title": "규제과학과 보건학 - 의약품 허가 제도를 중심으로",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "startTime": null,
+   "endTime": null,
+   "allDay": true,
+   "place": "zoom 온라인 회의실(비대면)",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5983",
+   "source": "snu-health",
+   "collectedAt": "2026-11-30",
+   "online": true
+  },
+  {
    "id": "16d66fa2ea37714c",
    "org": "kosqua",
    "orgLabel": "한국의료질향상학회",
@@ -2066,6 +1970,25 @@
    "collectedAt": "2026-11-30"
   },
   {
+   "id": "7fbf1b3e9e5ed629",
+   "org": "kdca",
+   "orgLabel": null,
+   "title": "서울대 융복합 연구과제 세미나 “파괴적 위험과 분열된 정보 환경: ‘코로나19 백신 이물 신고’ 논란과 시사점”",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "startTime": "15:00",
+   "endTime": "17:00",
+   "allDay": false,
+   "place": "서울대학교 보건대학원 221동 113호",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5984",
+   "source": "snu-health",
+   "collectedAt": "2026-11-30",
+   "lat": 37.458115,
+   "lng": 126.952161,
+   "geo": "exact",
+   "city": "서울"
+  },
+  {
    "id": "e93a15b1ae3381a2",
    "org": "clinic",
    "orgLabel": "대한혈액학회",
@@ -2101,9 +2024,9 @@
   }
  ],
  "map": {
-  "mapped": 75,
-  "online": 4,
-  "places": 77,
+  "mapped": 72,
+  "online": 5,
+  "places": 73,
   "geocodedAt": "2026-11-30"
  }
 }

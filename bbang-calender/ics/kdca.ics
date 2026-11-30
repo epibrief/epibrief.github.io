@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8015556755ac37bc@bbangcal.epibrief.github.io
-DTSTAMP:20261130T030504Z
+DTSTAMP:20261130T230435Z
 DTSTART;TZID=Asia/Seoul:20261111T100000
 DTEND;TZID=Asia/Seoul:20261111T170000
 SUMMARY:[질병관리청] KoGES 25주년 기념 심포지엄 개최 안
@@ -36,7 +36,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:b49f276066ca17ec@bbangcal.epibrief.github.io
-DTSTAMP:20261130T030504Z
+DTSTAMP:20261130T230435Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[질병관리청] 2026년 동계 학술대회 「장애인 건
@@ -47,7 +47,7 @@ URL:https://www.kshpa.org/bbs/notice2/1590
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdb5ba9bc3afbe1@bbangcal.epibrief.github.io
-DTSTAMP:20261130T030504Z
+DTSTAMP:20261130T230435Z
 DTSTART;TZID=Asia/Seoul:20261124T150000
 DTEND;TZID=Asia/Seoul:20261124T170000
 SUMMARY:[질병관리청·한국보건사회연구원·대한예방의
@@ -61,18 +61,18 @@ DESCRIPTION:주최: 질병관리청·한국보건사회연구원·대
 URL:https://www.kshpa.org/bbs/notice2/1589
 END:VEVENT
 BEGIN:VEVENT
-UID:f822bf8a2765022b@bbangcal.epibrief.github.io
-DTSTAMP:20261130T030504Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:[질병관리청·한국보건사회연구원·대한예방의
- 학회·한국보건행정학회] 질병관리 AX 중장기전략 정
- 책토론회
-LOCATION:보코 서울 강남 호텔
-DESCRIPTION:주최: 질병관리청·한국보건사회연구원·대
- 한예방의학회·한국보건행정학회\n원문: https://www.kihas
- a.re.kr/news/event/view?seq=77812\n빵캘: https://epibrief.github.io/b
- bang-calender/
-URL:https://www.kihasa.re.kr/news/event/view?seq=77812
+UID:7fbf1b3e9e5ed629@bbangcal.epibrief.github.io
+DTSTAMP:20261130T230435Z
+DTSTART;TZID=Asia/Seoul:20261221T150000
+DTEND;TZID=Asia/Seoul:20261221T170000
+SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나 
+ “파괴적 위험과 분열된 정보 환경: ‘코로나19 백신 
+ 이물 신고’ 논란과 시사점”
+LOCATION:서울대학교 보건대학원 221동 113호
+DESCRIPTION:주최: 질병관리청\n원문: https://health.snu.ac.kr/%
+ EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5984\n
+ 빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
+ %B4/?mod=document&uid=5984
 END:VEVENT
 END:VCALENDAR
