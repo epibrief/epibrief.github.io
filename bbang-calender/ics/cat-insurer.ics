@@ -18,17 +18,17 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:479da353489bb55d@bbangcal.epibrief.github.io
-DTSTAMP:20261129T182817Z
-DTSTART;TZID=Asia/Seoul:20261124T090000
-DTEND;TZID=Asia/Seoul:20261124T180000
-SUMMARY:[건강보험심사평가원] 「건강보험 수가 구조 혁
- 신방안」 수가 개편 온라인 설명회 개최 안내
+UID:b9027b13f0c37922@bbangcal.epibrief.github.io
+DTSTAMP:20261130T030504Z
+DTSTART;TZID=Asia/Seoul:20261127T090000
+DTEND;TZID=Asia/Seoul:20261127T180000
+SUMMARY:[건강보험심사평가원] 2027년(10차) 결핵 적정성 
+ 평가 온라인 설명회 안내
 DESCRIPTION:주최: 건강보험심사평가원\n원문: https://www.hi
  ra.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=123
- 56&pageIndex=1&pageIndex2=1\n빵캘: https://epibrief.github.io/bbang-c
+ 68&pageIndex=1&pageIndex2=1\n빵캘: https://epibrief.github.io/bbang-c
  alender/
 URL:https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBl
- tNo=4&brdBltNo=12356&pageIndex=1&pageIndex2=1
+ tNo=4&brdBltNo=12368&pageIndex=1&pageIndex2=1
 END:VEVENT
 END:VCALENDAR
