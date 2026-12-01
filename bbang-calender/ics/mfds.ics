@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bb0255abe94d3e10@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[식품의약품안전처] 2026년 디지털의료기기 허가
@@ -33,8 +33,23 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&
  ompany_nm=&page=1
 END:VEVENT
 BEGIN:VEVENT
+UID:88bd9bd5eabb81a0@bbangcal.epibrief.github.io
+DTSTAMP:20261201T102130Z
+DTSTART;TZID=Asia/Seoul:20261113T090000
+DTEND;TZID=Asia/Seoul:20261113T180000
+SUMMARY:[식품의약품안전처] 2026년도 한약(생약)제제 심
+ 사업무 설명회 자료 공유(26.11.30)
+DESCRIPTION:주최: 식품의약품안전처\n원문: https://www.mfds.
+ go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&srchWord=&srchTp=&itm
+ _seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1\n
+ 빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&
+ srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&c
+ ompany_nm=&page=1
+END:VEVENT
+BEGIN:VEVENT
 UID:fc5610d776b86b57@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[식품의약품안전처] 농·축·수산물의 잔류물질 

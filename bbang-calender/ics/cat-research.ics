@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0eb8bcbf0ceff982@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:[국가생명윤리정책원] 2026년 한국골든에이지포
@@ -31,7 +31,7 @@ URL:https://nibp.kr/board/notice
 END:VEVENT
 BEGIN:VEVENT
 UID:fa92b522632f0562@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:[서울대 보건대학원] 평창에서 본 의료취약지 
@@ -45,7 +45,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:54e3a2da9a2aa48d@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:[서울대 보건대학원] 글로벌 아젠다에서 국가 
@@ -59,7 +59,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:d6b3cf248895b6db@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:[서울대 보건대학원] 한독 공동 워크숍 'Food as Me
@@ -73,7 +73,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:f178e695d15fbc47@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:[서울대 보건대학원] 기후위기 대응 보건 정책
@@ -87,7 +87,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:2327d80840761d8c@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:[국가생명윤리정책원] 제77회 콜로키움 개최 안내
@@ -100,7 +100,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:567a93f65e79bef5@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[서울대 보건대학원] 사진으로 말하는 건강: 포
@@ -114,7 +114,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:f0e2841be75be41f@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261106T100000
 DTEND;TZID=Asia/Seoul:20261106T163000
 SUMMARY:[그 밖의 기관] 회복력 있는 돌봄\, 통합돌봄 네
@@ -123,14 +123,14 @@ LOCATION:분당서울대학교병원 헬스케어혁신파크 B1 대강
  당
 DESCRIPTION:주최: ARPA-H 복지·돌봄 국제 심포지움\n원문: 
  https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/
- ?mod=document&pageid=2&uid=5873\n빵캘: https://epibrief.github.io/bba
+ ?mod=document&pageid=3&uid=5873\n빵캘: https://epibrief.github.io/bba
  ng-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&pageid=2&uid=5873
+ %B4/?mod=document&pageid=3&uid=5873
 END:VEVENT
 BEGIN:VEVENT
 UID:2bccaede03982dd4@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[그 밖의 기관] 국제보건센터 전문가 초청 강연
@@ -144,7 +144,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:ab351c635770eb4b@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[그 밖의 기관] 2026년 대한근거기반의학회 하반
@@ -158,7 +158,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:b6799ffa29712051@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261116T140000
 DTEND;TZID=Asia/Seoul:20261116T170000
 SUMMARY:[서울대 보건대학원] 보건통계학 세미나
@@ -170,8 +170,25 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
  %B4/?mod=document&uid=5939
 END:VEVENT
 BEGIN:VEVENT
+UID:1280557d44ddeb35@bbangcal.epibrief.github.io
+DTSTAMP:20261201T102130Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261121
+SUMMARY:[국립중앙의료원·질병관리청] 2026년 시니어의
+ 사 지원사업 심포지엄 개최 안내 (12/2)
+DESCRIPTION:주최: 국립중앙의료원·질병관리청\n원문: htt
+ ps://www.prevmed.or.kr/board_community_notice01/view.php?tn=board_commu
+ nity_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&con
+ tent_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=971&gid=944
+ &cpage=1&spage=1\n빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
+ d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
+ _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=971&
+ gid=944&cpage=1&spage=1
+END:VEVENT
+BEGIN:VEVENT
 UID:e0f9e883feda39ab@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[서울대 보건대학원] 같은 응급실은 없었다－국
@@ -186,7 +203,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:40aee610967eee00@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261120T090000
 DTEND;TZID=Asia/Seoul:20261120T164500
 SUMMARY:[그 밖의 기관] 제1회 국립소방병원 소방의학 국
@@ -194,14 +211,14 @@ SUMMARY:[그 밖의 기관] 제1회 국립소방병원 소방의학 국
 LOCATION:한국고용정보원 별관 대강당 (국립소방병원 맞
  은편\, 충북 음성군 맹동면 태정로 6 )
 DESCRIPTION:주최: 그 밖의 기관\n원문: https://health.snu.ac.kr
- /%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5935\n
- 빵캘: https://epibrief.github.io/bbang-calender/
+ /%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&u
+ id=5935\n빵캘: https://epibrief.github.io/bbang-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&uid=5935
+ %B4/?mod=document&pageid=2&uid=5935
 END:VEVENT
 BEGIN:VEVENT
 UID:9aed6d4e381243af@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T173000
 SUMMARY:[서울대 보건대학원] 한국보건대학원협의회 추
@@ -215,7 +232,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdb5ba9bc3afbe1@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261124T150000
 DTEND;TZID=Asia/Seoul:20261124T170000
 SUMMARY:[질병관리청·한국보건사회연구원·대한예방의
@@ -230,7 +247,7 @@ URL:https://www.kshpa.org/bbs/notice2/1589
 END:VEVENT
 BEGIN:VEVENT
 UID:7535d48c96d281ee@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[그 밖의 기관] 해외연사초청강연 'The Next Pandemic
@@ -244,7 +261,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:746c3c38f37cddce@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[국가생명윤리정책원] 제9회 국가생명윤리포럼 
@@ -257,7 +274,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:32c9b207e754a53f@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261127T100000
 DTEND;TZID=Asia/Seoul:20261127T180000
 SUMMARY:[한국보건산업진흥원] 2026년 연구성과 및 기술
@@ -270,7 +287,7 @@ URL:https://www.khidi.or.kr/board/view?linkId=48953108&menuId=MENU00099
 END:VEVENT
 BEGIN:VEVENT
 UID:c89b30becf48dee6@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261130T120000
 DTEND;TZID=Asia/Seoul:20261130T130000
 SUMMARY:[서울대 보건대학원] 세미나「Building a Research Car
@@ -285,7 +302,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7ca9549d7fb86d@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;TZID=Asia/Seoul:20261201T120000
 DTEND;TZID=Asia/Seoul:20261201T130000
 SUMMARY:[서울대 보건대학원] 세미나「When Interventions Meet
@@ -300,7 +317,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b71efc922d73f1@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[서울대 보건대학원] 규제과학과 보건학 - 의약
@@ -314,7 +331,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:893d568e60bb982c@bbangcal.epibrief.github.io
-DTSTAMP:20261130T230435Z
+DTSTAMP:20261201T102130Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:[한국보건산업진흥원] Medical Korea 2027 연계 지역 
