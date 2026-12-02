@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0eb8bcbf0ceff982@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:[국가생명윤리정책원] 2026년 한국골든에이지포
@@ -31,7 +31,7 @@ URL:https://nibp.kr/board/notice
 END:VEVENT
 BEGIN:VEVENT
 UID:fa92b522632f0562@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:[서울대 보건대학원] 평창에서 본 의료취약지 
@@ -45,7 +45,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:54e3a2da9a2aa48d@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:[서울대 보건대학원] 글로벌 아젠다에서 국가 
@@ -59,7 +59,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:d6b3cf248895b6db@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:[서울대 보건대학원] 한독 공동 워크숍 'Food as Me
@@ -73,7 +73,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:f178e695d15fbc47@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:[서울대 보건대학원] 기후위기 대응 보건 정책
@@ -87,7 +87,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:5fd943a301b7ff8c@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261023T090000
 DTEND;TZID=Asia/Seoul:20261023T170000
 SUMMARY:[한국의료질향상학회] <안내> 2026 가을학술대회 
@@ -100,7 +100,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4343&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:7edfdde6847968e6@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261029T133000
 DTEND;TZID=Asia/Seoul:20261029T163000
 SUMMARY:[보건복지부] 2026년도 장애인 건강보건통계 컨
@@ -115,7 +115,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:2327d80840761d8c@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:[국가생명윤리정책원] 제77회 콜로키움 개최 안내
@@ -128,7 +128,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:127fd9d71830f9eb@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261102T090000
 DTEND;TZID=Asia/Seoul:20261102T170000
 SUMMARY:[한국의료질향상학회] <공지>가을학술대회 Senior
@@ -141,7 +141,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4348&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:e54749399b119f91@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -153,7 +153,7 @@ URL:https://www.kshpa.org/bbs/notice/1588
 END:VEVENT
 BEGIN:VEVENT
 UID:bb0255abe94d3e10@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[식품의약품안전처] 2026년 디지털의료기기 허가
@@ -168,7 +168,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:567a93f65e79bef5@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[서울대 보건대학원] 사진으로 말하는 건강: 포
@@ -176,13 +176,13 @@ SUMMARY:[서울대 보건대학원] 사진으로 말하는 건강: 포
 LOCATION:보건대학원 221동 113호
 DESCRIPTION:주최: 서울대 보건대학원\n원문: https://health.s
  nu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pa
- geid=2&uid=5884\n빵캘: https://epibrief.github.io/bbang-calender/
+ geid=3&uid=5884\n빵캘: https://epibrief.github.io/bbang-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&pageid=2&uid=5884
+ %B4/?mod=document&pageid=3&uid=5884
 END:VEVENT
 BEGIN:VEVENT
 UID:e719a95bba4d99ff@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -195,7 +195,7 @@ URL:https://www.kshpa.org/calendar/list/14
 END:VEVENT
 BEGIN:VEVENT
 UID:f0e2841be75be41f@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261106T100000
 DTEND;TZID=Asia/Seoul:20261106T163000
 SUMMARY:[그 밖의 기관] 회복력 있는 돌봄\, 통합돌봄 네
@@ -211,7 +211,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:2bccaede03982dd4@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[그 밖의 기관] 국제보건센터 전문가 초청 강연
@@ -225,7 +225,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:ab351c635770eb4b@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[그 밖의 기관] 2026년 대한근거기반의학회 하반
@@ -239,7 +239,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:88bd9bd5eabb81a0@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261113T090000
 DTEND;TZID=Asia/Seoul:20261113T180000
 SUMMARY:[식품의약품안전처] 2026년도 한약(생약)제제 심
@@ -254,7 +254,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5610d776b86b57@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[식품의약품안전처] 농·축·수산물의 잔류물질 
@@ -269,54 +269,20 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32932&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:b6799ffa29712051@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261116T140000
 DTEND;TZID=Asia/Seoul:20261116T170000
 SUMMARY:[서울대 보건대학원] 보건통계학 세미나
 LOCATION:서울대학교 보건대학원 221동 110호
 DESCRIPTION:주최: 서울대 보건대학원\n원문: https://health.s
- nu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&ui
- d=5939\n빵캘: https://epibrief.github.io/bbang-calender/
+ nu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pa
+ geid=2&uid=5939\n빵캘: https://epibrief.github.io/bbang-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&uid=5939
-END:VEVENT
-BEGIN:VEVENT
-UID:f2856eb6c1b5433e@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;TZID=Asia/Seoul:20261118T100000
-DTEND;TZID=Asia/Seoul:20261118T170000
-SUMMARY:[질병관리청] 「제2차 기후보건영향평가 공청회
- 」 개최 안내 (11/23)
-DESCRIPTION:주최: 질병관리청\n원문: https://www.prevmed.or.kr/
- board_community_notice01/view.php?tn=board_community_notice01&list_coun
- t_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writeda
- te_s=&keyfield_s=&search_word_s=&uid=968&gid=941&cpage=1&spage=1\n빵
- 캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
- d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
- _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=968&
- gid=941&cpage=1&spage=1
-END:VEVENT
-BEGIN:VEVENT
-UID:fe31f750382d206e@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261120
-SUMMARY:[질병관리청] 「질병관리 AX 중장기전략 정책토
- 론회」(11.24.화) 개최 안내
-DESCRIPTION:주최: 질병관리청\n원문: https://www.prevmed.or.kr/
- board_community_notice01/view.php?tn=board_community_notice01&list_coun
- t_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writeda
- te_s=&keyfield_s=&search_word_s=&uid=969&gid=942&cpage=1&spage=1\n빵
- 캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
- d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
- _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=969&
- gid=942&cpage=1&spage=1
+ %B4/?mod=document&pageid=2&uid=5939
 END:VEVENT
 BEGIN:VEVENT
 UID:b49f276066ca17ec@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[질병관리청] 2026년 동계 학술대회 「장애인 건
@@ -326,42 +292,8 @@ DESCRIPTION:주최: 질병관리청\n원문: https://www.kshpa.org/bbs/
 URL:https://www.kshpa.org/bbs/notice2/1590
 END:VEVENT
 BEGIN:VEVENT
-UID:b24b0e48005ea8d7@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261121
-SUMMARY:[질병관리청] 2026년 동계 학술대회 「장애인 건
- 강권\, 마을에서 제도까지」개최 안내 (12/18)
-DESCRIPTION:주최: 질병관리청\n원문: https://www.prevmed.or.kr/
- board_community_notice01/view.php?tn=board_community_notice01&list_coun
- t_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writeda
- te_s=&keyfield_s=&search_word_s=&uid=970&gid=943&cpage=1&spage=1\n빵
- 캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
- d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
- _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=970&
- gid=943&cpage=1&spage=1
-END:VEVENT
-BEGIN:VEVENT
-UID:1280557d44ddeb35@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261121
-SUMMARY:[국립중앙의료원·질병관리청] 2026년 시니어의
- 사 지원사업 심포지엄 개최 안내 (12/2)
-DESCRIPTION:주최: 국립중앙의료원·질병관리청\n원문: htt
- ps://www.prevmed.or.kr/board_community_notice01/view.php?tn=board_commu
- nity_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&con
- tent_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=971&gid=944
- &cpage=1&spage=1\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
- d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
- _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=971&
- gid=944&cpage=1&spage=1
-END:VEVENT
-BEGIN:VEVENT
 UID:e0f9e883feda39ab@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[서울대 보건대학원] 같은 응급실은 없었다－국
@@ -375,8 +307,42 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
  %B4/?mod=document&pageid=2&uid=5934
 END:VEVENT
 BEGIN:VEVENT
+UID:99a8ba8c2c19a03b@bbangcal.epibrief.github.io
+DTSTAMP:20261202T072929Z
+DTSTART;TZID=Asia/Seoul:20261120T100000
+DTEND;TZID=Asia/Seoul:20261120T170000
+SUMMARY:[대한예방의학회] 2026년 동계 학술대회 「장애
+ 인 건강권\, 마을에서 제도까지」개최 안내 (12/18)
+DESCRIPTION:주최: 대한예방의학회\n원문: https://www.prevmed.
+ or.kr/board_community_notice01/view.php?tn=board_community_notice01&lis
+ t_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&w
+ ritedate_s=&keyfield_s=&search_word_s=&uid=970&gid=943&cpage=1&spage=1\
+ n빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
+ d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
+ _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=970&
+ gid=943&cpage=1&spage=1
+END:VEVENT
+BEGIN:VEVENT
+UID:094d3d7b4b7dfa2b@bbangcal.epibrief.github.io
+DTSTAMP:20261202T072929Z
+DTSTART;TZID=Asia/Seoul:20261120T100000
+DTEND;TZID=Asia/Seoul:20261120T170000
+SUMMARY:[국립중앙의료원] 2026년 시니어의사 지원사업 
+ 심포지엄 개최 안내 (12/2)
+DESCRIPTION:주최: 국립중앙의료원\n원문: https://www.prevmed.
+ or.kr/board_community_notice01/view.php?tn=board_community_notice01&lis
+ t_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&w
+ ritedate_s=&keyfield_s=&search_word_s=&uid=971&gid=944&cpage=1&spage=1\
+ n빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
+ d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
+ _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=971&
+ gid=944&cpage=1&spage=1
+END:VEVENT
+BEGIN:VEVENT
 UID:66979f3bab8c27fb@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:[한국보건행정학회] 2026년 제29회 한국장애와건
@@ -388,7 +354,7 @@ URL:https://www.kshpa.org/bbs/notice2/1591
 END:VEVENT
 BEGIN:VEVENT
 UID:40aee610967eee00@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261120T090000
 DTEND;TZID=Asia/Seoul:20261120T164500
 SUMMARY:[그 밖의 기관] 제1회 국립소방병원 소방의학 국
@@ -402,8 +368,25 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
  %B4/?mod=document&pageid=2&uid=5935
 END:VEVENT
 BEGIN:VEVENT
+UID:e8d0982424931cca@bbangcal.epibrief.github.io
+DTSTAMP:20261202T072929Z
+DTSTART;TZID=Asia/Seoul:20261120T100000
+DTEND;TZID=Asia/Seoul:20261120T170000
+SUMMARY:[국립암센터] 중증·응급 심뇌혈관질환 진료협
+ 력 네트워크 시범사업 심포지엄 개최 안내 (12/16)
+DESCRIPTION:주최: 국립암센터\n원문: https://www.prevmed.or.kr/
+ board_community_notice01/view.php?tn=board_community_notice01&list_coun
+ t_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writeda
+ te_s=&keyfield_s=&search_word_s=&uid=977&gid=950&cpage=1&spage=1\n빵
+ 캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
+ d_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject
+ _s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=977&
+ gid=950&cpage=1&spage=1
+END:VEVENT
+BEGIN:VEVENT
 UID:9aed6d4e381243af@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T173000
 SUMMARY:[서울대 보건대학원] 한국보건대학원협의회 추
@@ -416,23 +399,8 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
  %B4/?mod=document&pageid=2&uid=5900
 END:VEVENT
 BEGIN:VEVENT
-UID:bbdb5ba9bc3afbe1@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;TZID=Asia/Seoul:20261124T150000
-DTEND;TZID=Asia/Seoul:20261124T170000
-SUMMARY:[질병관리청·한국보건사회연구원·대한예방의
- 학회·한국보건행정학회] 「질병관리 AX 중장기전략 
- 정책토론회」 개최 안내
-LOCATION:보코 서울 강남 호텔 LL층 볼룸홀
-DESCRIPTION:주최: 질병관리청·한국보건사회연구원·대
- 한예방의학회·한국보건행정학회\n원문: https://www.kshpa
- .org/bbs/notice2/1589\n빵캘: https://epibrief.github.io/bbang-calende
- r/
-URL:https://www.kshpa.org/bbs/notice2/1589
-END:VEVENT
-BEGIN:VEVENT
 UID:7535d48c96d281ee@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[그 밖의 기관] 해외연사초청강연 'The Next Pandemic
@@ -446,7 +414,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:746c3c38f37cddce@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[국가생명윤리정책원] 제9회 국가생명윤리포럼 
@@ -459,7 +427,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:501d97665d5e4b74@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[질병관리청] 현장과 함께 만드는 감염병 대응
@@ -472,7 +440,7 @@ URL:https://www.kdca.go.kr/bbs/kdca/61/313648/artclView.do?layout=unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:32c9b207e754a53f@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261127T100000
 DTEND;TZID=Asia/Seoul:20261127T180000
 SUMMARY:[한국보건산업진흥원] 2026년 연구성과 및 기술
@@ -485,7 +453,7 @@ URL:https://www.khidi.or.kr/board/view?linkId=48953108&menuId=MENU00099
 END:VEVENT
 BEGIN:VEVENT
 UID:7d89345b6c448d31@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[질병관리청] 「2026년 국가건강조사 결과발표회
@@ -498,7 +466,7 @@ URL:https://www.kdca.go.kr/bbs/kdca/61/313650/artclView.do?layout=unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:c89b30becf48dee6@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261130T120000
 DTEND;TZID=Asia/Seoul:20261130T130000
 SUMMARY:[서울대 보건대학원] 세미나「Building a Research Car
@@ -513,7 +481,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7ca9549d7fb86d@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261201T120000
 DTEND;TZID=Asia/Seoul:20261201T130000
 SUMMARY:[서울대 보건대학원] 세미나「When Interventions Meet
@@ -528,7 +496,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:5417fa914157b322@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:[임상 학회] The International Congress of the Korean Societ
@@ -540,7 +508,7 @@ URL:http://www.ksfs.or.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:30c053283ed1b265@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:[임상 학회] 제61회 추계학술대회 (KSE 2026)
@@ -551,7 +519,7 @@ URL:http://www.ksecho.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c888aeb95428b343@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[임상 학회] 대한의학레이저학회 제44차 정기학
@@ -564,7 +532,7 @@ URL:https://www.kams.or.kr/bbs/www.kslms.org
 END:VEVENT
 BEGIN:VEVENT
 UID:1ed372fff07fdb81@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[임상 학회] 제51차 추계학술대회 및 제18차 교육
@@ -576,7 +544,7 @@ URL:http://www.vertigo.or.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b71efc922d73f1@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[서울대 보건대학원] 규제과학과 보건학 - 의약
@@ -590,7 +558,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:16d66fa2ea37714c@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] 2026 가을학술대회
@@ -601,7 +569,7 @@ URL:http://www.kosqua.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:7139a6b681a7282d@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[한국의료질향상학회] 2026 가을학술대회 참가 
@@ -615,7 +583,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4338&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff4f3feac01e18a@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[임상 학회] 2026년 대한 근골격종양학회 제36차 
@@ -626,8 +594,23 @@ DESCRIPTION:주최: 대한근골격종양학회\n원문: http://www.kms
 URL:http://www.kmsts.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:891cfc4c5f6cef3f@bbangcal.epibrief.github.io
+DTSTAMP:20261202T072929Z
+DTSTART;TZID=Asia/Seoul:20261215T140000
+DTEND;TZID=Asia/Seoul:20261215T180000
+SUMMARY:[서울대 보건대학원] 2026년 서울대 건강·돌봄 AI
+  심포지엄 안내
+LOCATION:서울대학교 보건대학원 113호 *현장 참가 & YouTub
+ e 실시간 중계 (서울대 AI연구원 : www.yo
+DESCRIPTION:주최: 서울대 보건대학원\n원문: https://health.s
+ nu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&ui
+ d=5991\n빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
+ %B4/?mod=document&uid=5991
+END:VEVENT
+BEGIN:VEVENT
 UID:c9b73e63a0fc9fc1@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261217T090000
 DTEND;TZID=Asia/Seoul:20261217T180000
 SUMMARY:[한국의료질향상학회] 2026 동계 학술대회 안내
@@ -640,7 +623,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4349&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b47a5130124f45@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 SUMMARY:[임상 학회] 2026년 대한신경중재치료의학회 국
@@ -652,7 +635,7 @@ URL:http://www.ksin.or.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:25ef47ed4d5c0d83@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[한국역학회] 2026년 하반기 국제학술대회 참가 
@@ -665,7 +648,7 @@ URL:https://ksepi.org/web/lay1/bbs/S1T298C326/A/10/view.do?article_seq=
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbf1b3e9e5ed629@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T170000
 SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나 
@@ -680,7 +663,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:e93a15b1ae3381a2@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:[임상 학회] 3rd Asian Bone Marrow Failure Syndromes Symposium
@@ -691,7 +674,7 @@ URL:http://www.hematology.or.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:893d568e60bb982c@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
+DTSTAMP:20261202T072929Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:[한국보건산업진흥원] Medical Korea 2027 연계 지역 
