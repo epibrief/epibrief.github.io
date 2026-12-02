@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-02T07:29:11.039Z",
+ "updatedAt": "2026-12-02T17:12:51.061Z",
  "counts": {
-  "total": 49,
-  "upcoming": 15
+  "total": 41,
+  "upcoming": 7
  },
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 2,
-   "ms": 6365
+   "ms": 6065
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 11350
+   "ms": 10657
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2423
+   "ms": 1917
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5547
+   "ms": 5494
   },
   {
    "id": "org-nhis",
@@ -44,7 +44,7 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 3730
+   "ms": 3652
   },
   {
    "id": "nkis",
@@ -52,7 +52,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 26028
+   "ms": 22606
   },
   {
    "id": "org-hira",
@@ -60,7 +60,7 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 5281
+   "ms": 5098
   },
   {
    "id": "org-mfds",
@@ -68,7 +68,7 @@
    "ok": true,
    "found": 16,
    "events": 9,
-   "ms": 23631
+   "ms": 21889
   },
   {
    "id": "org-kihasa",
@@ -76,7 +76,14 @@
    "ok": true,
    "found": 1,
    "events": 0,
-   "ms": 2107
+   "ms": 1819
+  },
+  {
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 6575
   },
   {
    "id": "org-nmc",
@@ -84,22 +91,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 1836
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 6534
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 2,
-   "ms": 6745
+   "ms": 1535
   },
   {
    "id": "org-nibp",
@@ -107,15 +99,15 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 5856
+   "ms": 5313
   },
   {
-   "id": "org-ksepi",
-   "name": "한국역학회 공지",
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
    "ok": true,
-   "found": 10,
-   "events": 5,
-   "ms": 5195
+   "found": 20,
+   "events": 2,
+   "ms": 8375
   },
   {
    "id": "org-prevmed",
@@ -123,7 +115,15 @@
    "ok": true,
    "found": 15,
    "events": 3,
-   "ms": 10549
+   "ms": 9353
+  },
+  {
+   "id": "org-ksepi",
+   "name": "한국역학회 공지",
+   "ok": true,
+   "found": 10,
+   "events": 5,
+   "ms": 5053
   },
   {
    "id": "snu-health",
@@ -131,7 +131,7 @@
    "ok": true,
    "found": 30,
    "events": 22,
-   "ms": 43660
+   "ms": 43105
   },
   {
    "id": "org-kshep",
@@ -139,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1454
+   "ms": 1184
   },
   {
    "id": "org-kshpa",
@@ -147,31 +147,15 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 10881
-  },
-  {
-   "id": "org-kosqua",
-   "name": "한국의료질향상학회 공지",
-   "ok": true,
-   "found": 7,
-   "events": 4,
-   "ms": 4020
+   "ms": 10613
   },
   {
    "id": "org-kams",
    "name": "대한의학회 학술행사 표",
    "ok": true,
-   "found": 8,
-   "events": 8,
-   "ms": 11716
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
+   "found": 0,
    "events": 0,
-   "ms": 807
+   "ms": 7500
   },
   {
    "id": "org-koddi",
@@ -179,15 +163,23 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 2829
+   "ms": 1448
   },
   {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
    "ok": true,
    "found": 16,
-   "events": 1,
-   "ms": 13653
+   "events": 0,
+   "ms": 827
+  },
+  {
+   "id": "org-kosqua",
+   "name": "한국의료질향상학회 공지",
+   "ok": true,
+   "found": 7,
+   "events": 4,
+   "ms": 3965
   },
   {
    "id": "org-kdca-ilje",
@@ -195,14 +187,22 @@
    "ok": true,
    "found": 33,
    "events": 2,
-   "ms": 5552
+   "ms": 3874
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 24847
+   "ms": 25231
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 42939
   }
  ],
  "events": [
@@ -785,82 +785,6 @@
    "city": "서울"
   },
   {
-   "id": "5417fa914157b322",
-   "org": "clinic",
-   "orgLabel": "대한생식의학회",
-   "title": "The International Congress of the Korean Society f...",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "용산 드래곤시티 한라홀 및 신라홀",
-   "url": "http://www.ksfs.or.kr/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 35.848997,
-   "lng": 128.528889,
-   "geo": "exact",
-   "city": "대구"
-  },
-  {
-   "id": "30c053283ed1b265",
-   "org": "clinic",
-   "orgLabel": "한국심초음파학회",
-   "title": "제61회 추계학술대회 (KSE 2026)",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "미정",
-   "url": "http://www.ksecho.org/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.561045,
-   "lng": 127.095801,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
-   "id": "c888aeb95428b343",
-   "org": "clinic",
-   "orgLabel": "대한의학레이저학회",
-   "title": "대한의학레이저학회 제44차 정기학술대회",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "강북삼성병원 대강당",
-   "url": "https://www.kams.or.kr/bbs/www.kslms.org",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.568193,
-   "lng": 126.967899,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
-   "id": "1ed372fff07fdb81",
-   "org": "clinic",
-   "orgLabel": "대한평형의학회",
-   "title": "제51차 추계학술대회 및 제18차 교육강좌",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "서울강남 삼정호텔",
-   "url": "http://www.vertigo.or.kr/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.525617,
-   "lng": 127.029016,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "d9b71efc922d73f1",
    "org": "snuph",
    "orgLabel": null,
@@ -875,25 +799,6 @@
    "source": "snu-health",
    "collectedAt": "2026-12-02",
    "online": true
-  },
-  {
-   "id": "16d66fa2ea37714c",
-   "org": "kosqua",
-   "orgLabel": "한국의료질향상학회",
-   "title": "2026 가을학술대회",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "제주국제컨벤션센터",
-   "url": "http://www.kosqua.net/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 33.243475,
-   "lng": 126.424896,
-   "geo": "exact",
-   "city": "서귀포"
   },
   {
    "id": "7139a6b681a7282d",
@@ -912,25 +817,6 @@
    "lat": 33.488774,
    "lng": 126.498708,
    "geo": "approx"
-  },
-  {
-   "id": "8ff4f3feac01e18a",
-   "org": "clinic",
-   "orgLabel": "대한근골격종양학회",
-   "title": "2026년 대한 근골격종양학회 제36차 추계학술대회",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "서울대병원 이건희 홀",
-   "url": "http://www.kmsts.org/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.579118,
-   "lng": 126.998733,
-   "geo": "exact",
-   "city": "서울"
   },
   {
    "id": "891cfc4c5f6cef3f",
@@ -971,25 +857,6 @@
    "city": "서울"
   },
   {
-   "id": "d3b47a5130124f45",
-   "org": "clinic",
-   "orgLabel": "대한신경중재치료의학회",
-   "title": "2026년 대한신경중재치료의학회 국제학술대회 및 정기학...",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "코엑스 마곡",
-   "url": "http://www.ksin.or.kr/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.565908,
-   "lng": 126.825665,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "25ef47ed4d5c0d83",
    "org": "ksepi",
    "orgLabel": null,
@@ -1024,25 +891,6 @@
    "city": "서울"
   },
   {
-   "id": "e93a15b1ae3381a2",
-   "org": "clinic",
-   "orgLabel": "대한혈액학회",
-   "title": "3rd Asian Bone Marrow Failure Syndromes Symposium",
-   "start": "2027-01-15",
-   "end": "2027-01-17",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "그랜드 워커힐 서울 호텔",
-   "url": "http://www.hematology.or.kr/",
-   "source": "org-kams",
-   "collectedAt": "2026-12-02",
-   "lat": 37.555327,
-   "lng": 127.110153,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "893d568e60bb982c",
    "org": "khidi",
    "orgLabel": null,
@@ -1059,9 +907,9 @@
   }
  ],
  "map": {
-  "mapped": 28,
+  "mapped": 20,
   "online": 5,
-  "places": 28,
+  "places": 20,
   "geocodedAt": "2026-12-02"
  }
 }
