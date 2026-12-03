@@ -1,6 +1,6 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-03T12:14:16.156Z",
+ "updatedAt": "2026-12-03T21:18:20.387Z",
  "counts": {
   "total": 45,
   "upcoming": 16
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 3015
+   "ms": 2479
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 11837
+   "ms": 10970
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2923
+   "ms": 2055
   },
   {
    "id": "org-ncc",
@@ -36,15 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6899
-  },
-  {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
-   "ok": true,
-   "found": 24,
-   "events": 0,
-   "ms": 5337
+   "ms": 5549
   },
   {
    "id": "nkis",
@@ -52,7 +44,15 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 27322
+   "ms": 21162
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 3679
   },
   {
    "id": "org-mfds",
@@ -60,78 +60,7 @@
    "ok": true,
    "found": 16,
    "events": 9,
-   "ms": 24555
-  },
-  {
-   "id": "org-kihasa",
-   "name": "한국보건사회연구원 공지",
-   "ok": true,
-   "found": 1,
-   "events": 0,
-   "ms": 2314
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 6960
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 1,
-   "ms": 5962
-  },
-  {
-   "id": "org-nmc",
-   "name": "국립중앙의료원 공지",
-   "ok": true,
-   "found": 11,
-   "events": 0,
-   "ms": 2137
-  },
-  {
-   "id": "org-nibp",
-   "name": "국가생명윤리정책원 공지",
-   "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 6408
-  },
-  {
-   "id": "snu-health",
-   "name": "서울대 보건대학원 세미나정보",
-   "ok": true,
-   "found": 30,
-   "events": 22,
-   "ms": 43034
-  },
-  {
-   "id": "org-prevmed",
-   "name": "대한예방의학회 공지",
-   "ok": true,
-   "found": 15,
-   "events": 2,
-   "ms": 10541
-  },
-  {
-   "id": "org-ksepi",
-   "name": "한국역학회 공지",
-   "ok": true,
-   "found": 10,
-   "events": 5,
-   "ms": 5266
-  },
-  {
-   "id": "org-kshpa",
-   "name": "한국보건행정학회 공지",
-   "ok": true,
-   "found": 9,
-   "events": 5,
-   "ms": 11567
+   "ms": 22057
   },
   {
    "id": "org-hira",
@@ -139,7 +68,70 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 27667
+   "ms": 4646
+  },
+  {
+   "id": "org-kihasa",
+   "name": "한국보건사회연구원 공지",
+   "ok": true,
+   "found": 1,
+   "events": 0,
+   "ms": 1711
+  },
+  {
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 6914
+  },
+  {
+   "id": "org-nmc",
+   "name": "국립중앙의료원 공지",
+   "ok": true,
+   "found": 11,
+   "events": 0,
+   "ms": 3823
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 1,
+   "ms": 5902
+  },
+  {
+   "id": "org-nibp",
+   "name": "국가생명윤리정책원 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 5354
+  },
+  {
+   "id": "org-ksepi",
+   "name": "한국역학회 공지",
+   "ok": true,
+   "found": 10,
+   "events": 5,
+   "ms": 5023
+  },
+  {
+   "id": "org-prevmed",
+   "name": "대한예방의학회 공지",
+   "ok": true,
+   "found": 15,
+   "events": 2,
+   "ms": 10008
+  },
+  {
+   "id": "snu-health",
+   "name": "서울대 보건대학원 세미나정보",
+   "ok": true,
+   "found": 30,
+   "events": 22,
+   "ms": 43420
   },
   {
    "id": "org-kams",
@@ -147,7 +139,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 9111
+   "ms": 7662
   },
   {
    "id": "org-kshep",
@@ -155,39 +147,15 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1573
+   "ms": 1251
   },
   {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
+   "id": "org-kshpa",
+   "name": "한국보건행정학회 공지",
    "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 11592
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 773
-  },
-  {
-   "id": "org-kosqua",
-   "name": "한국의료질향상학회 공지",
-   "ok": true,
-   "found": 7,
-   "events": 4,
-   "ms": 4114
-  },
-  {
-   "id": "org-kdca-ilje",
-   "name": "질병관리청 일정",
-   "ok": true,
-   "found": 33,
-   "events": 0,
-   "ms": 2096
+   "found": 9,
+   "events": 5,
+   "ms": 10752
   },
   {
    "id": "org-koddi",
@@ -195,14 +163,46 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 14419
+   "ms": 1678
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 821
+  },
+  {
+   "id": "org-kosqua",
+   "name": "한국의료질향상학회 공지",
+   "ok": true,
+   "found": 7,
+   "events": 4,
+   "ms": 3925
+  },
+  {
+   "id": "org-kdca-ilje",
+   "name": "질병관리청 일정",
+   "ok": true,
+   "found": 33,
+   "events": 0,
+   "ms": 1577
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 10101
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25247
+   "ms": 25170
   }
  ],
  "events": [
