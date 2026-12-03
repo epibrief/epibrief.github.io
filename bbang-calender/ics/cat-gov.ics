@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7edfdde6847968e6@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;TZID=Asia/Seoul:20261029T133000
 DTEND;TZID=Asia/Seoul:20261029T163000
 SUMMARY:[보건복지부] 2026년도 장애인 건강보건통계 컨
@@ -34,7 +34,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:bb0255abe94d3e10@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[식품의약품안전처] 2026년 디지털의료기기 허가
@@ -49,7 +49,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:88bd9bd5eabb81a0@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;TZID=Asia/Seoul:20261113T090000
 DTEND;TZID=Asia/Seoul:20261113T180000
 SUMMARY:[식품의약품안전처] 2026년도 한약(생약)제제 심
@@ -64,7 +64,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5610d776b86b57@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[식품의약품안전처] 농·축·수산물의 잔류물질 
@@ -78,19 +78,8 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32932&srchFr=&srchTo=&
  ompany_nm=&page=1
 END:VEVENT
 BEGIN:VEVENT
-UID:b49f276066ca17ec@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:[질병관리청] 2026년 동계 학술대회 「장애인 건
- 강권\, 마을에서 제도까지」 개최 안내
-DESCRIPTION:주최: 질병관리청\n원문: https://www.kshpa.org/bbs/
- notice2/1590\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.kshpa.org/bbs/notice2/1590
-END:VEVENT
-BEGIN:VEVENT
 UID:e8d0982424931cca@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T170000
 SUMMARY:[국립암센터] 중증·응급 심뇌혈관질환 진료협
@@ -106,34 +95,8 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
  gid=950&cpage=1&spage=1
 END:VEVENT
 BEGIN:VEVENT
-UID:501d97665d5e4b74@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:[질병관리청] 현장과 함께 만드는 감염병 대응
- 의 미래\, 「2026 감염병관리 콘퍼런스」 개최
-LOCATION:제주국제컨벤션센터(ICC JEJU)
-DESCRIPTION:주최: 질병관리청\n원문: https://www.kdca.go.kr/bbs
- /kdca/61/313648/artclView.do?layout=unknown\n빵캘: https://epibrief.g
- ithub.io/bbang-calender/
-URL:https://www.kdca.go.kr/bbs/kdca/61/313648/artclView.do?layout=unknown
-END:VEVENT
-BEGIN:VEVENT
-UID:7d89345b6c448d31@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[질병관리청] 「2026년 국가건강조사 결과발표회
- 」 개최
-LOCATION:서울 코엑스 컨퍼런스룸
-DESCRIPTION:주최: 질병관리청\n원문: https://www.kdca.go.kr/bbs
- /kdca/61/313650/artclView.do?layout=unknown\n빵캘: https://epibrief.g
- ithub.io/bbang-calender/
-URL:https://www.kdca.go.kr/bbs/kdca/61/313650/artclView.do?layout=unknown
-END:VEVENT
-BEGIN:VEVENT
 UID:7fbf1b3e9e5ed629@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T170000
 SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나 

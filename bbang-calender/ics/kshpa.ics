@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e54749399b119f91@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -31,7 +31,7 @@ URL:https://www.kshpa.org/bbs/notice/1588
 END:VEVENT
 BEGIN:VEVENT
 UID:e719a95bba4d99ff@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -44,7 +44,7 @@ URL:https://www.kshpa.org/calendar/list/14
 END:VEVENT
 BEGIN:VEVENT
 UID:66979f3bab8c27fb@bbangcal.epibrief.github.io
-DTSTAMP:20261202T171251Z
+DTSTAMP:20261203T121416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:[한국보건행정학회] 2026년 제29회 한국장애와건
@@ -53,5 +53,19 @@ DESCRIPTION:주최: 한국보건행정학회\n원문: https://www.kshpa
  .org/bbs/notice2/1591\n빵캘: https://epibrief.github.io/bbang-calende
  r/
 URL:https://www.kshpa.org/bbs/notice2/1591
+END:VEVENT
+BEGIN:VEVENT
+UID:4778d1591be2977e@bbangcal.epibrief.github.io
+DTSTAMP:20261203T121416Z
+DTSTART;TZID=Asia/Seoul:20261223T160000
+DTEND;TZID=Asia/Seoul:20261223T173000
+SUMMARY:[한국보건행정학회] 12월 세미나 「이것은 의료
+ 화가 아니다: 프랑스 의사들의 노동중단 처방 사례」 
+ 개최 안내
+LOCATION:온라인(ZOOM)
+DESCRIPTION:주최: 한국보건행정학회\n원문: https://www.kshpa
+ .org/bbs/notice2/1593\n빵캘: https://epibrief.github.io/bbang-calende
+ r/
+URL:https://www.kshpa.org/bbs/notice2/1593
 END:VEVENT
 END:VCALENDAR
