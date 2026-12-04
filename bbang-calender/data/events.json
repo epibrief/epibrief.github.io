@@ -1,6 +1,6 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-04T10:54:41.472Z",
+ "updatedAt": "2026-12-04T18:38:42.222Z",
  "counts": {
   "total": 44,
   "upcoming": 16
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 6600
+   "ms": 6415
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 13153
+   "ms": 13287
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2964
+   "ms": 3622
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6821
+   "ms": 7359
   },
   {
    "id": "nkis",
@@ -44,7 +44,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 27038
+   "ms": 25606
   },
   {
    "id": "org-nhis",
@@ -52,7 +52,15 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 6336
+   "ms": 4571
+  },
+  {
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
+   "ok": true,
+   "found": 12,
+   "events": 0,
+   "ms": 3382
   },
   {
    "id": "org-mfds",
@@ -60,7 +68,7 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 25560
+   "ms": 25129
   },
   {
    "id": "org-kihasa",
@@ -68,14 +76,7 @@
    "ok": true,
    "found": 1,
    "events": 0,
-   "ms": 2936
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 7245
+   "ms": 3278
   },
   {
    "id": "org-nmc",
@@ -83,15 +84,14 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 4344
+   "ms": 2206
   },
   {
-   "id": "snu-health",
-   "name": "서울대 보건대학원 세미나정보",
-   "ok": true,
-   "found": 30,
-   "events": 22,
-   "ms": 44740
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 7872
   },
   {
    "id": "org-nibp",
@@ -99,14 +99,15 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 6034
+   "ms": 6169
   },
   {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25176
+   "id": "snu-health",
+   "name": "서울대 보건대학원 세미나정보",
+   "ok": true,
+   "found": 30,
+   "events": 22,
+   "ms": 43453
   },
   {
    "id": "org-ksepi",
@@ -114,7 +115,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5815
+   "ms": 5811
   },
   {
    "id": "org-prevmed",
@@ -122,22 +123,7 @@
    "ok": true,
    "found": 15,
    "events": 1,
-   "ms": 9491
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25104
-  },
-  {
-   "id": "org-kshep",
-   "name": "한국보건교육건강증진학회 공지",
-   "ok": true,
-   "found": 0,
-   "events": 0,
-   "ms": 1808
+   "ms": 10047
   },
   {
    "id": "org-kshpa",
@@ -145,7 +131,22 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 12437
+   "ms": 12567
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 24652
+  },
+  {
+   "id": "org-kshep",
+   "name": "한국보건교육건강증진학회 공지",
+   "ok": true,
+   "found": 0,
+   "events": 0,
+   "ms": 1643
   },
   {
    "id": "org-kams",
@@ -153,15 +154,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 13256
-  },
-  {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
-   "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 12358
+   "ms": 13161
   },
   {
    "id": "org-koddi",
@@ -169,7 +162,7 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 1830
+   "ms": 1877
   },
   {
    "id": "org-cochrane",
@@ -177,7 +170,7 @@
    "ok": true,
    "found": 16,
    "events": 0,
-   "ms": 2397
+   "ms": 344
   },
   {
    "id": "org-kosqua",
@@ -185,7 +178,15 @@
    "ok": true,
    "found": 7,
    "events": 4,
-   "ms": 4353
+   "ms": 4326
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 16704
   },
   {
    "id": "org-kdca-ilje",
@@ -193,14 +194,14 @@
    "ok": true,
    "found": 33,
    "events": 0,
-   "ms": 5938
+   "ms": 5375
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25159
+   "ms": 25469
   }
  ],
  "events": [
