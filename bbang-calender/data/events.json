@@ -1,6 +1,6 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-05T03:16:59.929Z",
+ "updatedAt": "2026-12-05T18:35:30.428Z",
  "counts": {
   "total": 44,
   "upcoming": 16
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 5988
+   "ms": 5597
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 11903
+   "ms": 11934
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2490
+   "ms": 2823
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5998
+   "ms": 5950
   },
   {
    "id": "nkis",
@@ -44,15 +44,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 23310
-  },
-  {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
-   "ok": true,
-   "found": 24,
-   "events": 0,
-   "ms": 4399
+   "ms": 21918
   },
   {
    "id": "org-hira",
@@ -60,7 +52,15 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 2243
+   "ms": 2980
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 4920
   },
   {
    "id": "org-kihasa",
@@ -73,17 +73,16 @@
   {
    "id": "org-mfds",
    "name": "식품의약품안전처 공지",
-   "ok": true,
-   "found": 17,
-   "events": 9,
-   "ms": 24349
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 24947
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 7470
+   "ms": 7212
   },
   {
    "id": "org-nmc",
@@ -91,7 +90,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2308
+   "ms": 2075
   },
   {
    "id": "org-khidi",
@@ -99,7 +98,7 @@
    "ok": true,
    "found": 20,
    "events": 1,
-   "ms": 5815
+   "ms": 5258
   },
   {
    "id": "org-nibp",
@@ -107,7 +106,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 6070
+   "ms": 5856
   },
   {
    "id": "org-ksepi",
@@ -115,7 +114,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5332
+   "ms": 5363
   },
   {
    "id": "org-prevmed",
@@ -123,7 +122,7 @@
    "ok": true,
    "found": 15,
    "events": 1,
-   "ms": 9751
+   "ms": 9132
   },
   {
    "id": "snu-health",
@@ -131,7 +130,7 @@
    "ok": true,
    "found": 30,
    "events": 22,
-   "ms": 43487
+   "ms": 43809
   },
   {
    "id": "org-kshep",
@@ -139,15 +138,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1580
-  },
-  {
-   "id": "org-kshpa",
-   "name": "한국보건행정학회 공지",
-   "ok": true,
-   "found": 9,
-   "events": 5,
-   "ms": 11639
+   "ms": 1554
   },
   {
    "id": "org-kams",
@@ -155,31 +146,15 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 12958
+   "ms": 9207
   },
   {
-   "id": "org-koddi",
-   "name": "한국장애인개발원 공지",
+   "id": "org-kshpa",
+   "name": "한국보건행정학회 공지",
    "ok": true,
-   "found": 21,
-   "events": 0,
-   "ms": 1695
-  },
-  {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
-   "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 11247
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 430
+   "found": 9,
+   "events": 5,
+   "ms": 12288
   },
   {
    "id": "org-kosqua",
@@ -187,7 +162,31 @@
    "ok": true,
    "found": 7,
    "events": 4,
-   "ms": 6574
+   "ms": 4123
+  },
+  {
+   "id": "org-koddi",
+   "name": "한국장애인개발원 공지",
+   "ok": true,
+   "found": 21,
+   "events": 0,
+   "ms": 1629
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 742
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 10949
   },
   {
    "id": "org-kdca-ilje",
@@ -195,14 +194,14 @@
    "ok": true,
    "found": 33,
    "events": 0,
-   "ms": 5057
+   "ms": 4904
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 24937
+   "ms": 25485
   }
  ],
  "events": [
