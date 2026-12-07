@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-07T02:59:21.506Z",
+ "updatedAt": "2026-12-07T23:31:25.282Z",
  "counts": {
-  "total": 44,
-  "upcoming": 13
+  "total": 47,
+  "upcoming": 16
  },
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 1,
-   "ms": 7812
+   "ms": 8636
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 13789
+   "ms": 15548
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 3064
+   "ms": 3080
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6605
+   "ms": 6681
   },
   {
    "id": "nkis",
@@ -44,7 +44,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 25467
+   "ms": 25879
   },
   {
    "id": "org-hira",
@@ -52,7 +52,7 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 3682
+   "ms": 2369
   },
   {
    "id": "org-nhis",
@@ -60,7 +60,7 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 6344
+   "ms": 5032
   },
   {
    "id": "org-kihasa",
@@ -68,7 +68,7 @@
    "ok": true,
    "found": 1,
    "events": 0,
-   "ms": 2592
+   "ms": 2526
   },
   {
    "id": "org-mfds",
@@ -76,7 +76,14 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 25957
+   "ms": 26418
+  },
+  {
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 7721
   },
   {
    "id": "org-nmc",
@@ -84,22 +91,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2076
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 7666
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 1,
-   "ms": 6899
+   "ms": 2341
   },
   {
    "id": "org-nibp",
@@ -107,23 +99,23 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 6656
+   "ms": 6282
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 2,
+   "ms": 11777
   },
   {
    "id": "snu-health",
    "name": "서울대 보건대학원 세미나정보",
    "ok": true,
    "found": 30,
-   "events": 22,
-   "ms": 44207
-  },
-  {
-   "id": "org-ksepi",
-   "name": "한국역학회 공지",
-   "ok": true,
-   "found": 10,
-   "events": 5,
-   "ms": 5643
+   "events": 23,
+   "ms": 44914
   },
   {
    "id": "org-prevmed",
@@ -131,7 +123,15 @@
    "ok": true,
    "found": 15,
    "events": 1,
-   "ms": 10241
+   "ms": 10345
+  },
+  {
+   "id": "org-ksepi",
+   "name": "한국역학회 공지",
+   "ok": true,
+   "found": 10,
+   "events": 5,
+   "ms": 6005
   },
   {
    "id": "org-kshep",
@@ -139,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1592
+   "ms": 1598
   },
   {
    "id": "org-kams",
@@ -147,7 +147,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 9983
+   "ms": 12136
   },
   {
    "id": "org-kshpa",
@@ -155,7 +155,7 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 12400
+   "ms": 12589
   },
   {
    "id": "org-kspm",
@@ -163,7 +163,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 12527
+   "ms": 12476
   },
   {
    "id": "org-cochrane",
@@ -171,15 +171,15 @@
    "ok": true,
    "found": 16,
    "events": 0,
-   "ms": 509
+   "ms": 325
   },
   {
    "id": "org-kosqua",
    "name": "한국의료질향상학회 공지",
    "ok": true,
-   "found": 7,
-   "events": 5,
-   "ms": 10315
+   "found": 8,
+   "events": 6,
+   "ms": 7582
   },
   {
    "id": "org-kdca-ilje",
@@ -187,21 +187,21 @@
    "ok": true,
    "found": 33,
    "events": 1,
-   "ms": 7547
+   "ms": 7549
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25354
+   "ms": 25042
   },
   {
    "id": "org-koddi",
    "name": "한국장애인개발원 공지",
    "ok": false,
    "error": "The operation was aborted due to timeout",
-   "ms": 44502
+   "ms": 44504
   }
  ],
  "events": [
@@ -589,7 +589,7 @@
    "endTime": null,
    "allDay": true,
    "place": "서울대학교 의과대학(연건캠퍼스) 교육관 117호",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5963",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5963",
    "source": "snu-health",
    "collectedAt": "2026-12-07",
    "lat": 37.458115,
@@ -777,6 +777,24 @@
    "online": true
   },
   {
+   "id": "33979492b11a23f9",
+   "org": "kosqua",
+   "orgLabel": null,
+   "title": "<안내> 2026 가을학술대회 참석자 안내사항",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "startTime": null,
+   "endTime": null,
+   "allDay": true,
+   "place": "제주 국제컨벤션센터",
+   "url": "https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_idx=1",
+   "source": "org-kosqua",
+   "collectedAt": "2026-12-07",
+   "lat": 33.488774,
+   "lng": 126.498708,
+   "geo": "approx"
+  },
+  {
    "id": "16d66fa2ea37714c",
    "org": "kosqua",
    "orgLabel": "한국의료질향상학회",
@@ -812,6 +830,36 @@
    "lat": 33.488774,
    "lng": 126.498708,
    "geo": "approx"
+  },
+  {
+   "id": "3e881cd3fabf29dc",
+   "org": "khidi",
+   "orgLabel": null,
+   "title": "동국대학교 의료기기 전문인력 양성 대학원 입학설명회 안내",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "allDay": false,
+   "place": null,
+   "url": "https://www.khidi.or.kr/board/view?linkId=48954214&menuId=MENU00099",
+   "source": "org-khidi",
+   "collectedAt": "2026-12-07"
+  },
+  {
+   "id": "5dd32389a7e18cad",
+   "org": "etc",
+   "orgLabel": null,
+   "title": "2027 공감대토론회: 격변의 한반도 2027",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "startTime": "14:00",
+   "endTime": "18:25",
+   "allDay": false,
+   "place": null,
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5999",
+   "source": "snu-health",
+   "collectedAt": "2026-12-07"
   },
   {
    "id": "8ff4f3feac01e18a",
@@ -975,7 +1023,7 @@
   }
  ],
  "map": {
-  "mapped": 26,
+  "mapped": 27,
   "online": 5,
   "places": 27,
   "geocodedAt": "2026-12-07"
