@@ -18,17 +18,16 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b9027b13f0c37922@bbangcal.epibrief.github.io
-DTSTAMP:20261130T030504Z
-DTSTART;TZID=Asia/Seoul:20261127T090000
-DTEND;TZID=Asia/Seoul:20261127T180000
-SUMMARY:[건강보험심사평가원] 2027년(10차) 결핵 적정성 
- 평가 온라인 설명회 안내
-DESCRIPTION:주최: 건강보험심사평가원\n원문: https://www.hi
- ra.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=123
- 68&pageIndex=1&pageIndex2=1\n빵캘: https://epibrief.github.io/bbang-c
- alender/
-URL:https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBl
- tNo=4&brdBltNo=12368&pageIndex=1&pageIndex2=1
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261208T072412Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[한국보건사회연구원·국민건강보험공단] 제18
+ 회 한국의료패널 학술대회
+LOCATION:대한상공회의소(서울시 중구)
+DESCRIPTION:주최: 한국보건사회연구원·국민건강보험공
+ 단\n원문: https://www.kihasa.re.kr/news/event/view?seq=78176\n빵캘
+ : https://epibrief.github.io/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78176
 END:VEVENT
 END:VCALENDAR

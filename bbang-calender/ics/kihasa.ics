@@ -18,18 +18,16 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bbdb5ba9bc3afbe1@bbangcal.epibrief.github.io
-DTSTAMP:20261201T102130Z
-DTSTART;TZID=Asia/Seoul:20261124T150000
-DTEND;TZID=Asia/Seoul:20261124T170000
-SUMMARY:[질병관리청·한국보건사회연구원·대한예방의
- 학회·한국보건행정학회] 「질병관리 AX 중장기전략 
- 정책토론회」 개최 안내
-LOCATION:보코 서울 강남 호텔 LL층 볼룸홀
-DESCRIPTION:주최: 질병관리청·한국보건사회연구원·대
- 한예방의학회·한국보건행정학회\n원문: https://www.kshpa
- .org/bbs/notice2/1589\n빵캘: https://epibrief.github.io/bbang-calende
- r/
-URL:https://www.kshpa.org/bbs/notice2/1589
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261208T072412Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[한국보건사회연구원·국민건강보험공단] 제18
+ 회 한국의료패널 학술대회
+LOCATION:대한상공회의소(서울시 중구)
+DESCRIPTION:주최: 한국보건사회연구원·국민건강보험공
+ 단\n원문: https://www.kihasa.re.kr/news/event/view?seq=78176\n빵캘
+ : https://epibrief.github.io/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78176
 END:VEVENT
 END:VCALENDAR

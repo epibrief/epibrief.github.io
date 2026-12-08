@@ -18,18 +18,16 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9ff89e7ff7d157b7@bbangcal.epibrief.github.io
-DTSTAMP:20261102T195711Z
-DTSTART;TZID=Asia/Seoul:20260903T130000
-DTEND;TZID=Asia/Seoul:20260903T180000
-SUMMARY:[국민건강보험공단·한국보건사회연구원] 2026년
-  한국의료패널 지역 자료설명회
-LOCATION:부산 웨스틴조선 2층 오키드홀
-DESCRIPTION:주최: 국민건강보험공단·한국보건사회연구
- 원\n원문: https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0
- %95%EB%B3%B4/?mod=document&pageid=3&uid=5723\n빵캘: https://epibrief.
- github.io/bbang-calender/
-URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&pageid=3&uid=5723
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261208T072412Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[한국보건사회연구원·국민건강보험공단] 제18
+ 회 한국의료패널 학술대회
+LOCATION:대한상공회의소(서울시 중구)
+DESCRIPTION:주최: 한국보건사회연구원·국민건강보험공
+ 단\n원문: https://www.kihasa.re.kr/news/event/view?seq=78176\n빵캘
+ : https://epibrief.github.io/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78176
 END:VEVENT
 END:VCALENDAR
