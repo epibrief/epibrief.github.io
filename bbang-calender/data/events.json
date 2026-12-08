@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-08T07:24:03.235Z",
+ "updatedAt": "2026-12-08T21:42:03.753Z",
  "counts": {
-  "total": 48,
-  "upcoming": 16
+  "total": 46,
+  "upcoming": 15
  },
  "sources": [
   {
@@ -11,8 +11,8 @@
    "name": "질병관리청 공지",
    "ok": true,
    "found": 53,
-   "events": 1,
-   "ms": 4923
+   "events": 0,
+   "ms": 2640
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 12733
+   "ms": 12995
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2240
+   "ms": 2338
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5650
+   "ms": 5635
   },
   {
    "id": "nkis",
@@ -44,15 +44,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 21480
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": true,
-   "found": 12,
-   "events": 0,
-   "ms": 1489
+   "ms": 22862
   },
   {
    "id": "org-nhis",
@@ -60,15 +52,15 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 3720
+   "ms": 3723
   },
   {
-   "id": "org-kihasa",
-   "name": "한국보건사회연구원 공지",
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
    "ok": true,
-   "found": 2,
-   "events": 1,
-   "ms": 3307
+   "found": 12,
+   "events": 0,
+   "ms": 1907
   },
   {
    "id": "org-mfds",
@@ -76,7 +68,15 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 22794
+   "ms": 24470
+  },
+  {
+   "id": "org-kihasa",
+   "name": "한국보건사회연구원 공지",
+   "ok": true,
+   "found": 2,
+   "events": 1,
+   "ms": 3315
   },
   {
    "id": "org-nmc",
@@ -84,14 +84,14 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 1332
+   "ms": 1318
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 6432
+   "ms": 6909
   },
   {
    "id": "org-nibp",
@@ -99,7 +99,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 5426
+   "ms": 5663
   },
   {
    "id": "org-khidi",
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 8372
+   "ms": 9387
   },
   {
    "id": "org-prevmed",
@@ -115,7 +115,7 @@
    "ok": true,
    "found": 15,
    "events": 1,
-   "ms": 8094
+   "ms": 8392
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5115
+   "ms": 5203
   },
   {
    "id": "snu-health",
@@ -131,7 +131,7 @@
    "ok": true,
    "found": 30,
    "events": 23,
-   "ms": 45373
+   "ms": 43995
   },
   {
    "id": "org-kshep",
@@ -139,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1254
+   "ms": 1262
   },
   {
    "id": "org-kshpa",
@@ -147,7 +147,7 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 10923
+   "ms": 10635
   },
   {
    "id": "org-kams",
@@ -155,31 +155,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 10737
-  },
-  {
-   "id": "org-kosqua",
-   "name": "한국의료질향상학회 공지",
-   "ok": true,
-   "found": 8,
-   "events": 6,
-   "ms": 7044
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 814
-  },
-  {
-   "id": "org-kdca-ilje",
-   "name": "질병관리청 일정",
-   "ok": true,
-   "found": 33,
-   "events": 1,
-   "ms": 4049
+   "ms": 9996
   },
   {
    "id": "org-kspm",
@@ -187,21 +163,45 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 26150
+   "ms": 10555
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 618
+  },
+  {
+   "id": "org-kosqua",
+   "name": "한국의료질향상학회 공지",
+   "ok": true,
+   "found": 8,
+   "events": 5,
+   "ms": 4853
+  },
+  {
+   "id": "org-kdca-ilje",
+   "name": "질병관리청 일정",
+   "ok": true,
+   "found": 33,
+   "events": 0,
+   "ms": 1855
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25387
+   "ms": 25295
   },
   {
    "id": "org-koddi",
    "name": "한국장애인개발원 공지",
    "ok": false,
    "error": "The operation was aborted due to timeout",
-   "ms": 44500
+   "ms": 44501
   }
  ],
  "events": [
@@ -651,25 +651,6 @@
    "city": "서울"
   },
   {
-   "id": "54577459a1a24e33",
-   "org": "kdca",
-   "orgLabel": null,
-   "title": "희귀질환자의 더 나은 내일을 위한 걸음, 「2026 희귀질환관리 심포지엄」 개최",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "서울 나인트리 프리미어 로카우스 호텔",
-   "url": "https://www.kdca.go.kr/bbs/kdca/61/313724/artclView.do?layout=unknown",
-   "source": "org-kdca-ilje",
-   "collectedAt": "2026-12-08",
-   "lat": 37.574461,
-   "lng": 126.983383,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "5417fa914157b322",
    "org": "clinic",
    "orgLabel": "대한생식의학회",
@@ -812,24 +793,6 @@
    "lng": 126.424896,
    "geo": "exact",
    "city": "서귀포"
-  },
-  {
-   "id": "7139a6b681a7282d",
-   "org": "kosqua",
-   "orgLabel": null,
-   "title": "2026 가을학술대회 참가 안내",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "제주 국제컨벤션센터",
-   "url": "https://www.kosqua.net/index.php?page=view&idx=4338&hCode=BOARD&bo_idx=1",
-   "source": "org-kosqua",
-   "collectedAt": "2026-12-08",
-   "lat": 33.488774,
-   "lng": 126.498708,
-   "geo": "approx"
   },
   {
    "id": "3e881cd3fabf29dc",
@@ -1046,9 +1009,9 @@
   }
  ],
  "map": {
-  "mapped": 28,
+  "mapped": 26,
   "online": 5,
-  "places": 28,
+  "places": 27,
   "geocodedAt": "2026-12-08"
  }
 }
