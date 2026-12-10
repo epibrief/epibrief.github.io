@@ -1,8 +1,8 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-09T06:20:16.097Z",
+ "updatedAt": "2026-12-10T00:31:50.603Z",
  "counts": {
-  "total": 46,
+  "total": 47,
   "upcoming": 15
  },
  "sources": [
@@ -10,9 +10,9 @@
    "id": "org-kdca",
    "name": "질병관리청 공지",
    "ok": true,
-   "found": 53,
+   "found": 50,
    "events": 0,
-   "ms": 2591
+   "ms": 3579
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 12420
+   "ms": 15594
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2042
+   "ms": 3188
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5163
+   "ms": 6339
   },
   {
    "id": "nkis",
@@ -44,15 +44,15 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 21613
+   "ms": 25406
   },
   {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
    "ok": true,
-   "found": 24,
+   "found": 12,
    "events": 0,
-   "ms": 3738
+   "ms": 2769
   },
   {
    "id": "org-mfds",
@@ -60,22 +60,30 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 23000
+   "ms": 26193
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 5996
   },
   {
    "id": "org-kihasa",
    "name": "한국보건사회연구원 공지",
    "ok": true,
-   "found": 2,
+   "found": 3,
    "events": 1,
-   "ms": 3296
+   "ms": 5431
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 6866
+   "ms": 7692
   },
   {
    "id": "org-nmc",
@@ -83,15 +91,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 3772
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 2,
-   "ms": 7785
+   "ms": 2282
   },
   {
    "id": "org-nibp",
@@ -99,15 +99,23 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 5328
+   "ms": 6664
   },
   {
-   "id": "org-ksepi",
-   "name": "한국역학회 공지",
+   "id": "snu-health",
+   "name": "서울대 보건대학원 세미나정보",
    "ok": true,
-   "found": 10,
-   "events": 5,
-   "ms": 4968
+   "found": 30,
+   "events": 22,
+   "ms": 43299
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 3,
+   "ms": 12426
   },
   {
    "id": "org-prevmed",
@@ -115,22 +123,15 @@
    "ok": true,
    "found": 15,
    "events": 1,
-   "ms": 7904
+   "ms": 10229
   },
   {
-   "id": "snu-health",
-   "name": "서울대 보건대학원 세미나정보",
+   "id": "org-ksepi",
+   "name": "한국역학회 공지",
    "ok": true,
-   "found": 30,
-   "events": 23,
-   "ms": 45159
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25342
+   "found": 10,
+   "events": 5,
+   "ms": 5916
   },
   {
    "id": "org-kshep",
@@ -138,7 +139,15 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1337
+   "ms": 1760
+  },
+  {
+   "id": "org-kpha",
+   "name": "대한보건협회 공지",
+   "ok": true,
+   "found": 15,
+   "events": 0,
+   "ms": 4658
   },
   {
    "id": "org-kshpa",
@@ -146,15 +155,7 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 11445
-  },
-  {
-   "id": "org-kams",
-   "name": "대한의학회 학술행사 표",
-   "ok": true,
-   "found": 8,
-   "events": 8,
-   "ms": 14189
+   "ms": 13248
   },
   {
    "id": "org-koddi",
@@ -162,7 +163,7 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 1481
+   "ms": 2501
   },
   {
    "id": "org-cochrane",
@@ -170,7 +171,7 @@
    "ok": true,
    "found": 16,
    "events": 0,
-   "ms": 593
+   "ms": 494
   },
   {
    "id": "org-kosqua",
@@ -178,15 +179,15 @@
    "ok": true,
    "found": 8,
    "events": 5,
-   "ms": 6198
+   "ms": 5356
   },
   {
    "id": "org-kdca-ilje",
    "name": "질병관리청 일정",
    "ok": true,
-   "found": 33,
+   "found": 30,
    "events": 0,
-   "ms": 1928
+   "ms": 2728
   },
   {
    "id": "org-kspm",
@@ -194,14 +195,15 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 26763
+   "ms": 27375
   },
   {
-   "id": "org-kpha",
-   "name": "대한보건협회 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25138
+   "id": "org-kams",
+   "name": "대한의학회 학술행사 표",
+   "ok": true,
+   "found": 8,
+   "events": 8,
+   "ms": 35238
   }
  ],
  "events": [
@@ -218,7 +220,7 @@
    "place": "zoom 온라인 회의실(비대면)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5851",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "online": true
   },
   {
@@ -234,7 +236,7 @@
    "place": "서울대학교 보건대학원 221동 113호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5849",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -253,7 +255,7 @@
    "place": "보건대학원 221동 113호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5863",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.465022,
    "lng": 126.9547,
    "geo": "exact",
@@ -272,7 +274,7 @@
    "place": null,
    "url": "https://www.kosqua.net/index.php?page=view&idx=4343&hCode=BOARD&bo_idx=1",
    "source": "org-kosqua",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "7edfdde6847968e6",
@@ -287,7 +289,7 @@
    "place": "국립재활원 나래관 3층 중강당(서울시 강북구 소재)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5842",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.638567,
    "lng": 127.010551,
    "geo": "exact",
@@ -306,7 +308,7 @@
    "place": "온라인(zoom)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5866",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "online": true
   },
   {
@@ -322,7 +324,7 @@
    "place": null,
    "url": "https://www.kosqua.net/index.php?page=view&idx=4348&hCode=BOARD&bo_idx=1",
    "source": "org-kosqua",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "e54749399b119f91",
@@ -337,7 +339,7 @@
    "place": null,
    "url": "https://www.kshpa.org/bbs/notice/1588",
    "source": "org-kshpa",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "bb0255abe94d3e10",
@@ -352,7 +354,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "567a93f65e79bef5",
@@ -367,7 +369,7 @@
    "place": "보건대학원 221동 113호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5884",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.465022,
    "lng": 126.9547,
    "geo": "exact",
@@ -386,7 +388,7 @@
    "place": "속초 델피노",
    "url": "https://www.kshpa.org/calendar/list/14",
    "source": "org-kshpa",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 38.208678,
    "lng": 128.583518,
    "geo": "approx",
@@ -405,7 +407,7 @@
    "place": "분당서울대학교병원 헬스케어혁신파크 B1 대강당",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5873",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.349269,
    "lng": 127.124135,
    "geo": "exact",
@@ -424,7 +426,7 @@
    "place": null,
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5932",
    "source": "snu-health",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "ab351c635770eb4b",
@@ -439,7 +441,7 @@
    "place": "온라인(Zoom)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5858",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "online": true
   },
   {
@@ -455,7 +457,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "fc5610d776b86b57",
@@ -470,7 +472,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32932&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "b6799ffa29712051",
@@ -485,7 +487,7 @@
    "place": "서울대학교 보건대학원 221동 110호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5939",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -504,7 +506,7 @@
    "place": "보건대학원 221동 110호 보건대학원 구성원들의 많은 관심과 참여 부탁드립니다.",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5934",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.465022,
    "lng": 126.9547,
    "geo": "exact",
@@ -523,7 +525,7 @@
    "place": null,
    "url": "https://www.kshpa.org/bbs/notice2/1591",
    "source": "org-kshpa",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "40aee610967eee00",
@@ -538,7 +540,7 @@
    "place": "한국고용정보원 별관 대강당 (국립소방병원 맞은편, 충북 음성군 맹동면 태정로 6 )",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5935",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 36.905266,
    "lng": 127.550584,
    "geo": "exact",
@@ -557,7 +559,7 @@
    "place": "서울대학교 보건대학원(관악캠퍼스) 221동 113호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5900",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -576,7 +578,7 @@
    "place": null,
    "url": "https://www.prevmed.or.kr/board_community_notice01/view.php?tn=board_community_notice01&list_count_s=&G_state=&pm=5.1&part_part_s=&subject_s=&content_s=&name_s=&writedate_s=&keyfield_s=&search_word_s=&uid=977&gid=950&cpage=1&spage=1",
    "source": "org-prevmed",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "7535d48c96d281ee",
@@ -591,7 +593,7 @@
    "place": "서울대학교 의과대학(연건캠퍼스) 교육관 117호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5963",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -608,9 +610,9 @@
    "endTime": null,
    "allDay": true,
    "place": null,
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5974",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5974",
    "source": "snu-health",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "c89b30becf48dee6",
@@ -625,7 +627,7 @@
    "place": "서울대학교 관악캠퍼스 보건대학원 221동 110호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5975",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -644,7 +646,7 @@
    "place": "서울대학교 관악캠퍼스 보건대학원 221동 110호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5976",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -663,7 +665,7 @@
    "place": "용산 드래곤시티 한라홀 및 신라홀",
    "url": "http://www.ksfs.or.kr/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 35.848997,
    "lng": 128.528889,
    "geo": "exact",
@@ -682,7 +684,7 @@
    "place": "미정",
    "url": "http://www.ksecho.org/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.561045,
    "lng": 127.095801,
    "geo": "exact",
@@ -701,7 +703,7 @@
    "place": "강북삼성병원 대강당",
    "url": "https://www.kams.or.kr/bbs/www.kslms.org",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.568193,
    "lng": 126.967899,
    "geo": "exact",
@@ -720,7 +722,7 @@
    "place": "서울강남 삼정호텔",
    "url": "http://www.vertigo.or.kr/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.525617,
    "lng": 127.029016,
    "geo": "exact",
@@ -739,7 +741,7 @@
    "place": null,
    "url": "https://www.kosqua.net/index.php?page=view&idx=4355&hCode=BOARD&bo_idx=3",
    "source": "org-kosqua",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "d9b71efc922d73f1",
@@ -754,7 +756,7 @@
    "place": "zoom 온라인 회의실(비대면)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5983",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "online": true
   },
   {
@@ -770,7 +772,7 @@
    "place": "제주 국제컨벤션센터",
    "url": "https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_idx=1",
    "source": "org-kosqua",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 33.488774,
    "lng": 126.498708,
    "geo": "approx"
@@ -788,7 +790,7 @@
    "place": "제주국제컨벤션센터",
    "url": "http://www.kosqua.net/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 33.243475,
    "lng": 126.424896,
    "geo": "exact",
@@ -807,7 +809,7 @@
    "place": null,
    "url": "https://www.khidi.or.kr/board/view?linkId=48954214&menuId=MENU00099",
    "source": "org-khidi",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "5dd32389a7e18cad",
@@ -822,7 +824,7 @@
    "place": null,
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5999",
    "source": "snu-health",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "8ff4f3feac01e18a",
@@ -837,7 +839,7 @@
    "place": "서울대병원 이건희 홀",
    "url": "http://www.kmsts.org/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.579118,
    "lng": 126.998733,
    "geo": "exact",
@@ -856,7 +858,7 @@
    "place": "서울대학교 보건대학원 113호 *현장 참가 & YouTube 실시간 중계 (서울대 AI연구원 : www.yo",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5991",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -875,7 +877,7 @@
    "place": "서울대병원 CMI 1층 서성환연구홀",
    "url": "https://www.kosqua.net/index.php?page=view&idx=4349&hCode=BOARD&bo_idx=3",
    "source": "org-kosqua",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.579118,
    "lng": 126.998733,
    "geo": "exact",
@@ -894,7 +896,7 @@
    "place": "코엑스 마곡",
    "url": "http://www.ksin.or.kr/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.565908,
    "lng": 126.825665,
    "geo": "exact",
@@ -913,7 +915,7 @@
    "place": null,
    "url": "https://ksepi.org/web/lay1/bbs/S1T298C326/A/10/view.do?article_seq=3011&cpage=1&rows=10&condition=&keyword=",
    "source": "org-ksepi",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   },
   {
    "id": "5f18cf4d11e3be11",
@@ -932,9 +934,28 @@
    "place": "대한상공회의소(서울시 중구)",
    "url": "https://www.kihasa.re.kr/news/event/view?seq=78176",
    "source": "org-kihasa",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.560671,
    "lng": 126.973731,
+   "geo": "exact",
+   "city": "서울"
+  },
+  {
+   "id": "523e93ad271e853d",
+   "org": "khidi",
+   "orgLabel": null,
+   "title": "청년·바이오·지역 신규사업 설명회 사전접수 (12.18.(금))",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "allDay": false,
+   "place": "서울 가든호텔 2F 아이리스 홀 (서울시 마포구)",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48957769&menuId=MENU00099",
+   "source": "org-khidi",
+   "collectedAt": "2026-12-10",
+   "lat": 37.540743,
+   "lng": 126.949102,
    "geo": "exact",
    "city": "서울"
   },
@@ -951,7 +972,7 @@
    "place": "서울대학교 보건대학원 221동 113호",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5984",
    "source": "snu-health",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.458115,
    "lng": 126.952161,
    "geo": "exact",
@@ -970,7 +991,7 @@
    "place": "온라인(ZOOM)",
    "url": "https://www.kshpa.org/bbs/notice2/1593",
    "source": "org-kshpa",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "online": true
   },
   {
@@ -986,7 +1007,7 @@
    "place": "그랜드 워커힐 서울 호텔",
    "url": "http://www.hematology.or.kr/",
    "source": "org-kams",
-   "collectedAt": "2026-12-09",
+   "collectedAt": "2026-12-10",
    "lat": 37.555327,
    "lng": 127.110153,
    "geo": "exact",
@@ -1005,13 +1026,13 @@
    "place": null,
    "url": "https://www.khidi.or.kr/board/view?linkId=48952917&menuId=MENU01108",
    "source": "org-khidi",
-   "collectedAt": "2026-12-09"
+   "collectedAt": "2026-12-10"
   }
  ],
  "map": {
-  "mapped": 26,
+  "mapped": 27,
   "online": 5,
-  "places": 27,
-  "geocodedAt": "2026-12-09"
+  "places": 28,
+  "geocodedAt": "2026-12-10"
  }
 }
