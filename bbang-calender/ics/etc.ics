@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f0e2841be75be41f@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;TZID=Asia/Seoul:20261106T100000
 DTEND;TZID=Asia/Seoul:20261106T163000
 SUMMARY:[그 밖의 기관] 회복력 있는 돌봄\, 통합돌봄 네
@@ -35,7 +35,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:2bccaede03982dd4@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[그 밖의 기관] 국제보건센터 전문가 초청 강연
@@ -49,7 +49,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:ab351c635770eb4b@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[그 밖의 기관] 2026년 대한근거기반의학회 하반
@@ -63,7 +63,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:40aee610967eee00@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;TZID=Asia/Seoul:20261120T090000
 DTEND;TZID=Asia/Seoul:20261120T164500
 SUMMARY:[그 밖의 기관] 제1회 국립소방병원 소방의학 국
@@ -78,7 +78,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:7535d48c96d281ee@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[그 밖의 기관] 해외연사초청강연 'The Next Pandemic
@@ -93,7 +93,7 @@ URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
 END:VEVENT
 BEGIN:VEVENT
 UID:5dd32389a7e18cad@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
+DTSTAMP:20261210T100746Z
 DTSTART;TZID=Asia/Seoul:20261211T140000
 DTEND;TZID=Asia/Seoul:20261211T182500
 SUMMARY:[그 밖의 기관] 2027 공감대토론회: 격변의 한반
@@ -103,5 +103,17 @@ DESCRIPTION:주최: 그 밖의 기관\n원문: https://health.snu.ac.kr
  빵캘: https://epibrief.github.io/bbang-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
  %B4/?mod=document&uid=5999
+END:VEVENT
+BEGIN:VEVENT
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261210T100746Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[그 밖의 기관] 제18회 한국의료패널 학술대회
+DESCRIPTION:주최: 그 밖의 기관\n원문: https://health.snu.ac.kr
+ /%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=6016\n
+ 빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
+ %B4/?mod=document&uid=6016
 END:VEVENT
 END:VCALENDAR
