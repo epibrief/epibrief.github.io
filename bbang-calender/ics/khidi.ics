@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3e881cd3fabf29dc@bbangcal.epibrief.github.io
-DTSTAMP:20261210T100746Z
+DTSTAMP:20261211T030032Z
 DTSTART;TZID=Asia/Seoul:20261210T140000
 DTEND;TZID=Asia/Seoul:20261210T150000
 SUMMARY:[한국보건산업진흥원] 동국대학교 의료기기 전
@@ -31,7 +31,7 @@ URL:https://www.khidi.or.kr/board/view?linkId=48954214&menuId=MENU00099
 END:VEVENT
 BEGIN:VEVENT
 UID:523e93ad271e853d@bbangcal.epibrief.github.io
-DTSTAMP:20261210T100746Z
+DTSTAMP:20261211T030032Z
 DTSTART;TZID=Asia/Seoul:20261218T140000
 DTEND;TZID=Asia/Seoul:20261218T150000
 SUMMARY:[한국보건산업진흥원] 청년·바이오·지역 신규
@@ -41,18 +41,5 @@ DESCRIPTION:주최: 한국보건산업진흥원\n원문: https://www.kh
  idi.or.kr/board/view?linkId=48957769&menuId=MENU00099\n빵캘: https://
  epibrief.github.io/bbang-calender/
 URL:https://www.khidi.or.kr/board/view?linkId=48957769&menuId=MENU00099
-END:VEVENT
-BEGIN:VEVENT
-UID:893d568e60bb982c@bbangcal.epibrief.github.io
-DTSTAMP:20261210T100746Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:[한국보건산업진흥원] Medical Korea 2027 연계 지역 
- 콘퍼런스 및 비즈니스 미팅 참여 지자체 모집 공모(~11
- .27.(금))
-DESCRIPTION:주최: 한국보건산업진흥원\n원문: https://www.kh
- idi.or.kr/board/view?linkId=48952917&menuId=MENU01108\n빵캘: https://
- epibrief.github.io/bbang-calender/
-URL:https://www.khidi.or.kr/board/view?linkId=48952917&menuId=MENU01108
 END:VEVENT
 END:VCALENDAR
