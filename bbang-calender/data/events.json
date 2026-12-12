@@ -1,6 +1,6 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-12T03:00:30.850Z",
+ "updatedAt": "2026-12-12T11:40:32.287Z",
  "counts": {
   "total": 44,
   "upcoming": 10
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 50,
    "events": 0,
-   "ms": 2614
+   "ms": 2224
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 12752
+   "ms": 12375
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 1,
-   "ms": 3722
+   "ms": 3681
   },
   {
    "id": "org-ncc",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5417
+   "ms": 5544
   },
   {
    "id": "nkis",
@@ -44,15 +44,7 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 24171
-  },
-  {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
-   "ok": true,
-   "found": 24,
-   "events": 0,
-   "ms": 3562
+   "ms": 24027
   },
   {
    "id": "org-mfds",
@@ -60,7 +52,15 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 22892
+   "ms": 22778
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 4029
   },
   {
    "id": "org-hira",
@@ -68,7 +68,7 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 3140
+   "ms": 2000
   },
   {
    "id": "org-kihasa",
@@ -76,7 +76,7 @@
    "ok": true,
    "found": 3,
    "events": 1,
-   "ms": 5151
+   "ms": 4491
   },
   {
    "id": "org-nmc",
@@ -84,14 +84,14 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 1510
+   "ms": 1427
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 6941
+   "ms": 6917
   },
   {
    "id": "org-khidi",
@@ -99,7 +99,7 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 9009
+   "ms": 8416
   },
   {
    "id": "org-nibp",
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 5429
+   "ms": 5431
   },
   {
    "id": "snu-health",
@@ -115,7 +115,7 @@
    "ok": true,
    "found": 30,
    "events": 21,
-   "ms": 40422
+   "ms": 39507
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5163
+   "ms": 5027
   },
   {
    "id": "org-prevmed",
@@ -131,7 +131,7 @@
    "ok": true,
    "found": 15,
    "events": 2,
-   "ms": 10907
+   "ms": 10549
   },
   {
    "id": "org-kshep",
@@ -139,15 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1342
-  },
-  {
-   "id": "org-kams",
-   "name": "대한의학회 학술행사 표",
-   "ok": true,
-   "found": 8,
-   "events": 8,
-   "ms": 10336
+   "ms": 1381
   },
   {
    "id": "org-kshpa",
@@ -155,39 +147,15 @@
    "ok": true,
    "found": 9,
    "events": 4,
-   "ms": 13617
+   "ms": 10707
   },
   {
-   "id": "org-koddi",
-   "name": "한국장애인개발원 공지",
-   "ok": true,
-   "found": 21,
-   "events": 0,
-   "ms": 1420
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 615
-  },
-  {
-   "id": "org-kdca-ilje",
-   "name": "질병관리청 일정",
-   "ok": true,
-   "found": 30,
-   "events": 0,
-   "ms": 1854
-  },
-  {
-   "id": "org-kosqua",
-   "name": "한국의료질향상학회 공지",
+   "id": "org-kams",
+   "name": "대한의학회 학술행사 표",
    "ok": true,
    "found": 8,
-   "events": 5,
-   "ms": 4825
+   "events": 8,
+   "ms": 9905
   },
   {
    "id": "org-kspm",
@@ -195,14 +163,46 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 26555
+   "ms": 10465
+  },
+  {
+   "id": "org-koddi",
+   "name": "한국장애인개발원 공지",
+   "ok": true,
+   "found": 21,
+   "events": 0,
+   "ms": 1388
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 856
+  },
+  {
+   "id": "org-kdca-ilje",
+   "name": "질병관리청 일정",
+   "ok": true,
+   "found": 30,
+   "events": 0,
+   "ms": 1761
+  },
+  {
+   "id": "org-kosqua",
+   "name": "한국의료질향상학회 공지",
+   "ok": true,
+   "found": 8,
+   "events": 5,
+   "ms": 4827
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25035
+   "ms": 25182
   }
  ],
  "events": [
