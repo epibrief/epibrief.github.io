@@ -1,89 +1,97 @@
 {
- "updated": "2026-12-11 10:00",
+ "updated": "2026-12-13 08:37",
  "byKind": {
-  "outbreak": [
+  "chronic": [
    {
-    "title": "Outbreaks Associated with Untreated Recreational Water — United States, 2000–2014",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a1.htm?s_cid=mm6725a1_x",
-    "date": "2026-12-11",
-    "via": "기관 RSS"
+    "title": "하남시 고혈압·당뇨병 지원제도 달라진다…기존 진료비 지원 종료",
+    "origin": "팔당유역신문",
+    "sourceName": "국내 만성질환 관리 정책",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINjNWWDIxZ3RXVWJCZVJzU0JNVlhCV3NBbEswUlhEMkhkeVl6QzFTSUN5WndMSTRkSy1jbzRTSXdWNjVxRVJXcGRxVmxSc2tKeXV0SmhkZjBGaG5sT0F5ZlBJUTBfSHExNTl3?oc=5",
+    "date": "2026-12-13",
+    "via": "뉴스검색"
    },
    {
-    "title": "Geographic Variation in Pediatric Cancer Incidence — United States, 2003–2014",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a2.htm?s_cid=mm6725a2_x",
-    "date": "2026-12-11",
-    "via": "기관 RSS"
+    "title": "하남시, 내년부터 고혈압·당뇨병 지원 일차의료 지원 전환",
+    "origin": "기호일보",
+    "sourceName": "국내 만성질환 관리 정책",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPWVJIbmphV0RuVUs1Zmk1UHJ6anpzT0lLcnJudWFxcVZoRTN1cUVTU1poZ0g5NldLYjNhX1c2THBrVHNQeW1WX0sycV9UZFFENlJEZWlLcGlKUHRIdE1EeWpTZEJlR1A0MkJ4YW9nOA?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
    },
    {
-    "title": "Prevalence and Predictors of Provider-Initiated HIV Test Offers Among Heterosexual Persons at Increased Risk for Acquiring HIV Infection — Virginia, 2016",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a3.htm?s_cid=mm6725a3_x",
+    "title": "Tooro turns to community health workers as hypertension, diabetes cases surge",
+    "origin": "Daily Monitor",
+    "sourceName": "WHO 비감염성질환(NCD) 소식",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGxhOG1Db1g4dGcyTnZjNjBGMTV2S0ptVXh1U2sta2JZY0ZBdHdHQ1JpVHNRamhNMVRlWENjZjdmSEo2bFJ3dnZBOUh6ZVl6eFdpSnlxbm9DQ0tySmY1NnlwOFUxb09RSUJXMTFCcFRMWTBDZER0TzdHSTZzaTkxUVUtQkp0VEFIdldhRzRGNFg5RG5sU1pRWU5kbXktVTBRODFLcjNoTS05RVZzMWgtUWN2VWMxS2s2elBhMXhhZmprX2o4R0VCWGRkRzc?oc=5",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "뉴스검색"
    },
    {
-    "title": "Fatal Sepsis Associated with Bacterial Contamination of Platelets — Utah and California, August 2017",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a4.htm?s_cid=mm6725a4_x",
+    "title": "하남시, 고혈압·당뇨병 관리체계 2027년부터 전환",
+    "origin": "국제뉴스",
+    "sourceName": "국내 만성질환 관리 정책",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRcHpST3RidEIwRVNaSnJFZ05TOTlDSThkSHFmVXlTRnVnQllmdmhETDI1TXM3YnZkUE1OLXlqYXFObG9yODVvQmNkbUFoUGRSR0hzb052cTJYTnhqSGh2cURyMU1vM2RuRG54ekdn?oc=5",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "뉴스검색"
    },
    {
-    "title": "Update of Recommendations for Use of Once-Weekly Isoniazid-Rifapentine Regimen to Treat Latent Mycobacterium tuberculosis Infection",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a5.htm?s_cid=mm6725a5_x",
+    "title": "하남시, ‘고혈압·당뇨병 등록관리사업’ 관리체계 개편…2027년부터 새롭게 전환",
+    "origin": "하나뉴스",
+    "sourceName": "국내 만성질환 관리 정책",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZM1ZacmJEV3VnbE9pOFdSdFIwLVNkSDBXQThOa3p2SjdWSVVtYmpJZlloTmdQN0d1S1RHQkxpQnJOel9XcE1iem1QNTd1ZHNUWkpGVjR4UW5kaGRwZ0NmMzFLdGpiMmlNTE84X1hn?oc=5",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "뉴스검색"
    },
    {
-    "title": "Notes from the Field: Domestically Acquired Verona Integron-Mediated Metallo-β-Lactamase-Producing Enterobacteriaceae — Indiana, 2016–2017",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a6.htm?s_cid=mm6725a6_x",
+    "title": "하남시, 고혈압·당뇨병 진료비·약제비 지원 12월 18일 종료",
+    "origin": "내외뉴스통신",
+    "sourceName": "국내 만성질환 관리 정책",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pZWNlLThTdXNndjN2ekNTWERVZ0FKVXJ2T2ZtM1pwVGRIVFNIQ1ZQcU53czdWN2h1Rk5FdFprMzBBT014Wkg5Qkktc2ZWWEQ5ZjRFdzhQMDFTa0M3aWZnWWFaSTRwYXhjZmhoaGlHYUfSAXBBVV95cUxNaWVjZS04U3VzZ3YzdnpDU1hEVWdBSlVydk9mbTNacFRkSFRTSENWUHFOd3M3VjdodUZORXRaazMwQU9NeFpIOUJJLXNmVlhEOWY0RXc4UDAxU2tDN2lmZ1lhWkk0cGF4Y2ZoaGhpR2FH?oc=5",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "뉴스검색"
    },
    {
-    "title": "Notice to Readers: Ongoing Reanalysis of Suicide Rates Data by Occupational Group from Results Reported in MMWR",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a7.htm?s_cid=mm6725a7_x",
+    "title": "Trends in healthy weight prevalence among adults in Chongqing, China, 2013–2023: findings from four consecutive representative cross-sectional surveys | International Journal of Obesity",
+    "origin": "Nature",
+    "sourceName": "국제 NCD 동향·캠페인",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bEFOTk5EaFR3cjFteWJyY3FrQWplZ0NFQlcteXZUSks3NU9lQk5jeGRHcDgyRC1oamFZNDQ5YVczSWRYalJKcFpoTVdJb1JWcVF3cDRoZDJVSU42Y0dr?oc=5",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "뉴스검색"
    },
    {
-    "title": "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Census Region — United States, 2016",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a8.htm?s_cid=mm6725a8_x",
+    "title": "Lessons Learned in the Sustainability and Scale-Up of School-Based Chronic Disease Prevention Programs",
+    "origin": "Annual review of public health · Nathan N, Sutherland R, Wolfenden L, Zucca A, Hall A.",
+    "sourceName": "논문: 만성질환 예방·관리 정책",
+    "link": "https://doi.org/10.1146/annurev-publhealth-062325-050941",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "논문 검색"
    },
    {
-    "title": "National HIV Testing Day — June 27, 2018",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6724a1.htm?s_cid=mm6724a1_x",
+    "title": "Contextual determinants for a community-based type 2 diabetes remission dietary intervention in Nepal: a pre-trial assessment",
+    "origin": "Journal of global health · Sapkota S, Pant LP, Nikolaou CK, Rai P, Shrestha J, Lakha S,",
+    "sourceName": "논문: 당뇨병·비만·대사질환",
+    "link": "https://doi.org/10.7189/jogh.16.04394",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "논문 검색"
    },
    {
-    "title": "Interval Since Last HIV Test for Men and Women with Recent Risk for HIV Infection — United States, 2006–2016",
-    "origin": "",
-    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
-    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6724a2.htm?s_cid=mm6724a2_x",
+    "title": "Response to \"Three Decision Points in Prostate Cancer Screening: The Importance of the Upstream Screening Decision\"",
+    "origin": "Asia-Pacific journal of clinical oncology · Wen Y, Jin Y.",
+    "sourceName": "논문: 암 검진·예방",
+    "link": "https://doi.org/10.1111/ajco.70307",
     "date": "2026-12-11",
-    "via": "기관 RSS"
+    "via": "논문 검색"
    }
   ],
   "phsm": [
+   {
+    "title": "동부병원, 감염병 집단발생 대응훈련 실시",
+    "origin": "동대문 이슈",
+    "sourceName": "국내 대응체계·매뉴얼 논의",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kelNQYUNROWtyZ3ZBdmpGLWhBLUZMeDE0Z3RMcU41bEJ5WUZrWkNGYW5pbFhTSXR2QnRfbEkyZkxOc2JTdGhRY1F5Vmtvb3FLMVNPSkN6clgtbS1SYllTRWxR?oc=5",
+    "date": "2026-12-13",
+    "via": "뉴스검색"
+   },
    {
     "title": "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated",
     "origin": "",
@@ -91,6 +99,22 @@
     "link": "https://www.ecdc.europa.eu/en/news-events/eus-ability-respond-health-threats-increase-three-new-eu-reference-laboratories-public",
     "date": "2026-12-11",
     "via": "기관 페이지"
+   },
+   {
+    "title": "Government-Funded HPV Vaccination Policy: Evidence from Adolescent Girls and their Parents in Guangzhou and Foshan, Guangdong Province, China",
+    "origin": "Maternal and child health journal · Lu P, Zheng Q, Qiu T, Ou Y, Zhao J.",
+    "sourceName": "중국 연구 동향",
+    "link": "https://doi.org/10.1007/s10995-026-04344-2",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Global landscape of vaccination policies for respiratory syncytial virus (RSV): a comprehensive review of current recommendations and implementation strategies",
+    "origin": "Vaccine · Wijayakulathilake Y, Laurie C, Maredia N, Elton-Marshall T, ",
+    "sourceName": "지침·권고 문헌",
+    "link": "https://doi.org/10.1016/j.vaccine.2026.129448",
+    "date": "2026-12-11",
+    "via": "논문 검색"
    },
    {
     "title": "Latest weekly winter virus surveillance data",
@@ -109,12 +133,20 @@
     "via": "기관 페이지"
    },
    {
-    "title": "Health Funding Cuts Weaken Detection of Emerging Infections Before They Reach Europe, Report Warns",
-    "origin": "Wisevoter",
-    "sourceName": "국제 대비태세 감시(GPMB 등)",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUpPVWlxZUl2bWg0WmNVWG1LT0EzdEplUzJGVGZOR1QtVFJBOV91eXhuUEFTWjRYM0xwYVBMaHEzenZJMV9hT3U4NEhRSHpHOWpOcll6T0tXY1FWTE4wYk5MNDdqb0plY1pyamF4clVPQTgzTDEtOUFuV2RITFhQYTJvQ3BYa2VRMWtzTlBB?oc=5",
+    "title": "The missing pillar of pandemic preparedness: institutional architecture and cross-threat versatility in global health governance",
+    "origin": "Globalization and health · Ikoona EN, Namulemo L, Ikoona R, Kaluya R, Vandi MA, Sahr F.",
+    "sourceName": "논문: 대비태세·거버넌스·법제",
+    "link": "https://doi.org/10.1186/s12992-026-01255-3",
     "date": "2026-12-10",
-    "via": "뉴스검색"
+    "via": "논문 검색"
+   },
+   {
+    "title": "Global burden and inequalities of resistant S. pneumoniae mortality, 1990-2021: associations with vaccination coverage and socioeconomic development",
+    "origin": "International journal of antimicrobial agents · Wen S, Wang S, Sang S.",
+    "sourceName": "논문: 신뢰·공정성·취약계층 보호",
+    "link": "https://doi.org/10.1016/j.ijantimicag.2026.108103",
+    "date": "2026-12-10",
+    "via": "논문 검색"
    },
    {
     "title": "UKHSA cold-health alerts winter 2026/27",
@@ -131,138 +163,48 @@
     "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369960v1?rss=1",
     "date": "2026-12-09",
     "via": "기관 RSS"
-   },
-   {
-    "title": "Did Declines in Adolescent Sadness and Suicidal Ideation Reach Students Reporting Victimization? Youth Risk Behavior Survey, 2019 to 2025",
-    "origin": "",
-    "sourceName": "프리프린트: medRxiv 역학·보건정책",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369808v1?rss=1",
-    "date": "2026-12-09",
-    "via": "기관 RSS"
-   },
-   {
-    "title": "Community-based adaptation under constraint: A systematic review of governance, participation and climate action in Iran",
-    "origin": "Journal of environmental management · Seilabi AE, Birchall SJ.",
-    "sourceName": "논문: 대비태세·거버넌스·법제",
-    "link": "https://doi.org/10.1016/j.jenvman.2026.131549",
-    "date": "2026-12-09",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Can We Measure Guideline Adherence for Rare Diseases in Pediatric Surgery? A Review of Data Coverage from the European Pediatric Surgical Audit",
-    "origin": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie · Irvine WFE, Spivack OKC, van der Kamp LM, Bakx R, Wijnen R.",
-    "sourceName": "지침·권고 문헌",
-    "link": "https://doi.org/10.1055/a-3012-8692",
-    "date": "2026-12-09",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Psychological stress, anxiety, and COVID-19 misinformation endorsement: the role of cognitive distortions",
-    "origin": "Cognitive processing · Ouhmad N, Robert A, Deperrois R, Combalbert N, Pennequin V.",
-    "sourceName": "논문: 위험소통·주민참여(RCCE)",
-    "link": "https://doi.org/10.1007/s10339-026-01412-x",
-    "date": "2026-12-08",
-    "via": "논문 검색"
-   }
-  ],
-  "chronic": [
-   {
-    "title": "하남시, ‘고혈압·당뇨병 등록관리사업’ 관리체계 개편…2027년부터 새롭게 전환",
-    "origin": "하나뉴스",
-    "sourceName": "국내 만성질환 관리 정책",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZM1ZacmJEV3VnbE9pOFdSdFIwLVNkSDBXQThOa3p2SjdWSVVtYmpJZlloTmdQN0d1S1RHQkxpQnJOel9XcE1iem1QNTd1ZHNUWkpGVjR4UW5kaGRwZ0NmMzFLdGpiMmlNTE84X1hn?oc=5",
-    "date": "2026-12-11",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "Korea’s health spending-to-GDP ratio rises most in Asia-Pacific over 6 years, with patients bearing high costs: OECD",
-    "origin": "Korea Biomedical Review",
-    "sourceName": "OECD Health at a Glance·보건통계",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UkFUUHlxTm1rQ01IRFMxd0NmRXJTV1VSRjJpZHk3dnlMRm9jWm9MWm9ISXMxeDBjcFZjZDM4Nk5vMlRzMi1lNUZlVVNBdlA1bjBFc001VEtXelJLOElKdThfWjR4RFJXZW05YTlB0gFyQVVfeXFMTjJlekdRNExucUdWYnY1S1YwOUhYT2hCUTllTGcwaVBLTUF6aU05RlNSdjBFQ3RQM0JpSWNNTnZFRW40Q2ZWZEFmUDBYbURRaDFGOUY5Q2tWTGRXTDZzZ1dFRXR3ZHNnbVR1ZzF3alVFNnRB?oc=5",
-    "date": "2026-12-11",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
-    "origin": "",
-    "sourceName": "질병관리청 보도자료 (만성질환·건강통계)",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/313752/artclView.do",
-    "date": "2026-12-10",
-    "via": "기관 페이지"
-   },
-   {
-    "title": "Artificial intelligence, telemedicine and robotic rehabilitation for stroke management: an integrated framework and performance evaluation",
-    "origin": "Disability and rehabilitation. Assistive technology · Talekar R, P P, Ali Shaik M.",
-    "sourceName": "논문: 심뇌혈관질환·고혈압",
-    "link": "https://doi.org/10.1080/17483107.2026.2768083",
-    "date": "2026-12-10",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Heat Stroke Management in the Emergency Department: A Protocolized Approach to Rapid Cooling",
-    "origin": "Wilderness & environmental medicine · Hanson CG, Diederich T, Meyer G, Briggs AM, Green K, Koch E,",
-    "sourceName": "논문: 심뇌혈관질환·고혈압",
-    "link": "https://doi.org/10.1177/10806032261511010",
-    "date": "2026-12-10",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Dihydropyridine Calcium Channel Blockers for the Prevention of Dementia in Patients With Hypertension",
-    "origin": "Hypertension (Dallas, Tex. : 1979) · Johnson K, Touyz RM, Brophy JM, Platt RW, Renoux C.",
-    "sourceName": "논문: 심뇌혈관질환·고혈압",
-    "link": "https://doi.org/10.1161/hypertensionaha.126.27487",
-    "date": "2026-12-10",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic",
-    "origin": "Pediatric research · Marcovitch L, Dubnov-Raz G.",
-    "sourceName": "논문: 당뇨병·비만·대사질환",
-    "link": "https://doi.org/10.1038/s41390-026-05703-z",
-    "date": "2026-12-10",
-    "via": "논문 검색"
-   },
-   {
-    "title": "Dietary Interventions during Living Kidney Donations (DILKID)-an open-label, randomized controlled pilot trial study protocol",
-    "origin": "Pilot and feasibility studies · Knieps L, Cukoski S, Späth MR, Hoyer-Allo KJR, Stippel DL, T",
-    "sourceName": "논문: 건강행태(흡연·음주·신체활동·식이)",
-    "link": "https://doi.org/10.1186/s40814-026-01984-7",
-    "date": "2026-12-10",
-    "via": "논문 검색"
-   },
-   {
-    "title": "[칼럼] 국가건강검진, 올해 안에 받으셨나요?",
-    "origin": "메드월드뉴스",
-    "sourceName": "국가건강검진 결과·제도",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LeGpMTDdPbHp2aVJobk9EWElDR3lUWWpKUU5pUlp3UTJvVk4wNHdhRzE2cWxrczlXbDh6Q0h4OHBDb0ZzVTlOTkJ3RUlzdnB0NVlkNGEzQk1PYV9Yal92MVhNUU5FRVYtTkZaSlhn?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "연말 검진 미수검자 대상과 변경사항 확인",
-    "origin": "바이오타임즈",
-    "sourceName": "국가건강검진 결과·제도",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dkd3Y295TkZXMExqWm54YlEzanItdzNhTmFVSklmQlJzcWVRZDBXMkJSYXI3MTMxQW96R2Z1ZVVrVGp3OEhJaTdWaS01WHczVGR3eVRJMUFLbExESS1sdEVHRTNxejJabGN5Ug?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
    }
   ],
   "injury": [
    {
-    "title": "계단 내려갈 때마다 무릎 시큰 … ‘연골 손상’ 언제 의심할까",
-    "origin": "세계비즈",
+    "title": "「손상예방과 건강한 사회」 2026년 3호 발간",
+    "origin": "",
+    "sourceName": "질병관리청 「손상예방과 건강한 사회」 (계간)",
+    "link": "https://www.kdca.go.kr/injury/disemg/2026/09/index.html",
+    "date": "2026-12-13",
+    "via": "기관 페이지"
+   },
+   {
+    "title": "「손상예방과 건강한 사회」 2026년 2호 발간",
+    "origin": "",
+    "sourceName": "질병관리청 「손상예방과 건강한 사회」 (계간)",
+    "link": "https://www.kdca.go.kr/injury/disemg/2026/06/index.html",
+    "date": "2026-12-13",
+    "via": "기관 페이지"
+   },
+   {
+    "title": "낮에 심하게 조는 노인, '치매 위험' 높았다… 뇌 '이것' 손상과 관련",
+    "origin": "하이닥",
     "sourceName": "질병관리청 보도자료 (손상·안전)",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05elpJcmF1ZnUyeUEzRjk1aW5WM2hfQW13OEZlZmF4bVpVbXRLNVdta2Z5cmxfbzdrZXBEdlVibUtEU21ON212OVVNT1lqQmkxVFh2dGZaX292QQ?oc=5",
-    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fX2VnYzg0MWhyc001Nm5jaUJxNFlfUGZYMHVmbzhFU2RsZ3pMSUpTVldLeC1XVjZSZ3hFcXY2WUdkQUdFV3ZBWHhDOEhCS3JMaG1uSl9MekNDWEk4cVJXd1pibHAyRUtiYVE?oc=5",
+    "date": "2026-12-12",
     "via": "뉴스검색"
    },
    {
-    "title": "권장량 지켰는데 간손상?…감기약·진통제의 ′중복 복용 함정′",
-    "origin": "메가경제",
-    "sourceName": "질병관리청 보도자료 (손상·안전)",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51MzRKSVlrR2o1bHFONm95SzdWWnpiaDZpanRsU3NPT3d3M2xMRlJEREtWcWVLS0FSR0psOXlLU3ZRUFdsQURTaHpwb2NKQlRfMlhVemVGVW83SFpKcjctazFIQ3lVSlhrbjlzenhpX0xSUdIBckFVX3lxTE51MzRKSVlrR2o1bHFONm95SzdWWnpiaDZpanRsU3NPT3d3M2xMRlJEREtWcWVLS0FSR0psOXlLU3ZRUFdsQURTaHpwb2NKQlRfMlhVemVGVW83SFpKcjctazFIQ3lVSlhrbjlzenhpX0xSUQ?oc=5",
-    "date": "2026-12-11",
-    "via": "뉴스검색"
+    "title": "Association Between Anxiety, Education Level, and Fall Risk Among Community-Dwelling Older Adults",
+    "origin": "Medical science monitor : international medical journal of experimental and clinical research · Liu Y, Zhang Y.",
+    "sourceName": "논문: 노인 낙상·추락",
+    "link": "https://doi.org/10.12659/msm.953927",
+    "date": "2026-12-12",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Hydroxocobalamin use in burn resuscitation: a case report and review of risks, benefits, and diagnostic challenges",
+    "origin": "CJEM · Steckle V, Shahrokhi S, Elloso M, Jeschke MG, Ziolkowski N.",
+    "sourceName": "논문: 어린이 손상 (익수·화상·중독)",
+    "link": "https://doi.org/10.1007/s43678-026-01294-0",
+    "date": "2026-12-12",
+    "via": "논문 검색"
    },
    {
     "title": "고대안암·고대구로·아주대병원 등 응급의료기관 평가 A등급",
@@ -281,55 +223,185 @@
     "via": "뉴스검색"
    },
    {
-    "title": "newsGP - Australians are living longer, but not healthier",
-    "origin": "Royal Australian College of General Practitioners (RACGP)",
-    "sourceName": "호주 AIHW 손상 통계",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOE1JWE5BcGdMSlhfMl8xcjdETE1Xa3MwWmFZczlHWTBFRjdHSVY0eVB6QkZCbldtVHF5Vi01dE0wbjhuUmZpRU00R0R4ZFZBdmliVXV0Y0dRS29rRkNSaHUtN0puNVAybjZFODlRcGpFeDBGRUhjU2x1RTE0SGg1UVBXQ1kzWFg1dHRYUjJjZDhaU28?oc=5",
+    "title": "응급의료 취약지, 인력 확보 난항…지역응급의료기관 5곳 중 1곳 기준 미달",
+    "origin": "쿠키뉴스",
+    "sourceName": "중앙응급의료센터 응급의료 통계 (NEDIS·e-MEDIS)",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CdHIxT1Z3a1FXNlhiRzJaOWpLNHlfYzhwZFdMRWFJOUstR0xPVTlHckY0U0dtcEJRMW56M0dhbE43eGREQWUzVkpkRWNuaW1KNVJveG5nbVhNalRlQjRZYWE1TQ?oc=5",
     "date": "2026-12-11",
     "via": "뉴스검색"
    },
    {
-    "title": "겨울철 응급실 손상 1위 낙상, 질병관리청이 권한 예방수칙",
-    "origin": "한국AI부동산신문",
-    "sourceName": "질병관리청 보도자료 (손상·안전)",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JdmVHVU9hdDQ0MWhkS09DWVlOVUlpTXRuVGlKTHhzMlp6MTQtc2Z1VVhOLWlkWE5fY3l3dzhyNEQ0NzVBaFM2elRwZ2Y?oc=5",
-    "date": "2026-12-10",
+    "title": "CDC measles death tally now matches what’s been reported by states",
+    "origin": "WTOP News",
+    "sourceName": "美CDC 손상센터 (NCIPC·WISQARS)",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU9heUQwa1lNTjdRejhUeUgxSUl0eldsbmFuVnc3QzA4cFhCOXhfdEFUMndEV0JDcUNCNjNCWFliU0ZTTVBoU0d1Q0ZiMGl0SjdOM29EaklLWWY0MkRyUXFUSU5xRTRTeUtnS29fVWpwdjZIc1FhNWRXYXlvNWxwNUt3enhORFJvb0NGVnl1Z3lMWXdOV1dBcGc3MmJsdGxhOXc?oc=5",
+    "date": "2026-12-11",
     "via": "뉴스검색"
    },
    {
-    "title": "응급환자 이송부터 최종치료까지, 적기에 치료 가능한 응급의료체계 혁신방안 논의",
-    "origin": "서울Pn",
-    "sourceName": "중앙응급의료센터 응급의료 통계 (NEDIS·e-MEDIS)",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TbW9Rdk8yTEJZeC0tUHZXTlhKbFo2dFZaZFdVNXlLdG9xUWxmU201MWtFZVhBalJiOVBxaGVCMUNUa3FUZDJCSURVdTE3RGhRRDVIREJHNmhYZDMxNnJ5ci15aG8wdVhTVi1Gc2ctcDNMY2dnQ18wWDB3?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "대구시 산업재해 사망사고 63% 줄였다…고용노동부 평가 A등급",
-    "origin": "코리아이글뉴스",
-    "sourceName": "산업재해 사고사망 통계 (고용노동부·안전보건공단)",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSkIwTFpnS1d2VzVMZEtibldlSzd6dWw4M3Q3Y3dtak1lZ2J3c2pRWmVLcnl4dGxaWGFQQk5iYmNpZUZILUluNUVMcXYxc1JIcTVsLVBwWW9NcDFkZnhMVzVLQWVPNUlfQnByRldlM0o1NGc?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "자살예방, 지방정부 핵심 과제로…고위험 1인 가구 예방 중점",
-    "origin": "1코노미뉴스",
-    "sourceName": "자살·자해 예방 통계 (보건복지부·한국생명존중희망재단)",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XTndON1FiWEJTU2V6R0tmRGhQU1BDWV9HaTh3Nzdjc29hQVhvT0pZYXYyTXQtXzV3RGh3eG5ZX2VpX2VQRmN5OVhKc1ozeGxLNHh0cEIzU2pzMEJJNm5NMWZRTHMwMXhuclhtZ3h5VnE?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "'자살예방' 우수 지방정부 36곳 선정 특별교부세 총 23억 5,400만 원 지원",
-    "origin": "서울Pn",
-    "sourceName": "자살·자해 예방 통계 (보건복지부·한국생명존중희망재단)",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklWRk5ib1laTWlqRFBJOFRsOG9Sc2c5MHRtdDZHSHI5cmZob0V3MUxHS1FjUEx4XzdwelZBVWkwcGdmQ2cwX1kwUUh4Q1AyNG44bVl1YjczbXhvMVN4cEJR?oc=5",
-    "date": "2026-12-10",
+    "title": "CDC director: US eliminated measles once. We can do it again | Exclusive",
+    "origin": "USA Today",
+    "sourceName": "美CDC 손상센터 (NCIPC·WISQARS)",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUR3YV9Pc3o4UlFLem0xRjYyTFhHdU9HcFlaYjZjX19iSTJlaHl3Qm1Pa2JhVFVteUdLUzkzZlpwTGlSN185VTZORXFta3VmY2RQdU5aMWFiVG1yMFZBd1p1bENPMHFCT0RXSi1JRHE0c2gxZXI2bWdhSmRQTVhiUVlPa2ZGUU1keXNIenZzeU1CTHhWZUFSQU9QQWM?oc=5",
+    "date": "2026-12-11",
     "via": "뉴스검색"
    }
   ],
+  "outbreak": [
+   {
+    "title": "Health Groups Fill CDC Gaps as Measles Outbreak Spreads",
+    "origin": "Yahoo",
+    "sourceName": "美CDC 여행 건강 경보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGJJT2p1Y0dGUFNZNkxvSWRQZVpnXzlLV0MyRVNpbVpneEQweGp6NXFua1ZOUXJWa3VCdFFQMzUxUFJrcG9vSmlaTEM0Y3VETnA5cU1qckdianczem9iRE1UQ0lWamQ4bFlKSExrbGNFaWZCNUFMdGw3TFhtYnlfT0ZKaVVMU1Vh?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "조류인플루엔자 인체감염증 국내 유입 대비 제주공항 검역 현장 점검(11.27.금)",
+    "origin": "서울Pn",
+    "sourceName": "해외유입 감염병·검역",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwOGZ3d3dPVElkVDJDUlJpak8zZnFBYzVZZVlLTDd1VTZjNlIzcDBjSU0wWDV6SC00VXAwRmp4bVVJZVlxMUVlVTd0UHU1dnYyTWo3cmRxMFhNWlppTXlweTh3?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Government of Japan commits ¥41.08 billion/ US$260 million to CEPI to strengthen global protection against future pandemics",
+    "origin": "CEPI",
+    "sourceName": "일본 국립건강위기관리연구기구(JIHS)·후생노동성",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXMtNlZOM3hDQjJWQ2pJRF9uRHM0TU5leGlwNWpzcmJKTTdLRU1yT3BGZ1dlWTRvZm83bWtZQlZuNVJsaVZ1emxYX1FJUlp0ZUN3b09BMXNiYWV1MnVBSUNqR2NHTFU0Vi1hQlY2aUM1OHJmV1VsX0J2TVM2YWU0clctTG5MT2JHTTBMc0ROUm5KbnNXVlgtclRFQU5FMW1FM19xODRNT01hQ0FPTTUwbw?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Japan commits $260 million to accelerate pandemic vaccine development",
+    "origin": "Digital Journal",
+    "sourceName": "일본 국립건강위기관리연구기구(JIHS)·후생노동성",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUURDY2pvSHNING1lVFlyZEY3T0lUTnU5WjBCZ3R0UGh1aFBWMnEzUDJQNjBlalc4MExzY2dQSWE0bmlhUXZ1eDZYcHhOV0NpbjJrSXV5UjlCblZCTkJLckQ1Z2xTT2p0ZFY3OWpQMU0tQmR1U294TzlpX2lOeElQbUowc2Z5aDZ3Z3dVcC14WVNhdW1SS29JSnoxR3JCbC14aUp1bjQ4ckVRdURn?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Kenya and Japan Explore Cooperation to Strengthen Health Security",
+    "origin": "health.go.ke",
+    "sourceName": "일본 국립건강위기관리연구기구(JIHS)·후생노동성",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNi03Tmg0bjRsUGZhYW1fWVlVRm5VMjlWcVM1QVUxSmxHMFM5QTY3QktfZFBuWTY2VktvX1EwOXlmdXM3V203YUJvaVRSd2FsSFlULTU1X0pQUjJSay1OeWNkNURwLVU3X0pnQnZpcVJhZ3ptTXV3WkRNa3lSbzRTZG81ZVRuRHhMa1BaX3VuUEg?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "14 new mpox cases in Singapore in a week, pushing infections in 2026 to record high",
+    "origin": "The Straits Times",
+    "sourceName": "싱가포르 보건부(MOH)",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNUVCREdpQkZpamVDMTdzZjhfWVFoVGczVXlMQjhfU2UwM0M3OXFHd3M2NE0yTkdlZ2lOdlJLZzh5VVlHQXNmXzNtLUdaUk1vU25xdkdoajBNVGpyVFFkVHhYOEoxWDNEN0F5UWFuSnN5NDk4MXJtYjFYT0dZejBfLS1NLU9xVE8tQlFkMGcycXY3WDlCb0RPOWlkb21QZmdBMUZBai1vaENnWDJYem9kWHlnMWpBOTNvekQ3S3NUeF83NXhUbXRz?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Singapore reports 14 mpox cases in a week as annual total hits record high",
+    "origin": "联合早报",
+    "sourceName": "싱가포르 보건부(MOH)",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZqTmpfWXdMdnFiNnhwNjRudWhTQXZScDQ2Yll0REdZZmRYN19rQUlJQnROVjBVeldDVHBoOEJWcUxDRnl6Vl9ZVWxKN3c3X1RhRmdvZkRfQUdGQzlLckVJZzN1S1hTb0lXdEtwQ0JLeDMzMjVhWlNYSTdmU1A5NU5zWmM2OXpmRkpDM3FYTTh4TzNLdnhfa1Bud21TUFZpUWp3MkpRUlhoODNpa1Vj?oc=5",
+    "date": "2026-12-12",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News",
+    "origin": "ABC News - Breaking News, Latest News and Videos",
+    "sourceName": "WHO 보도자료",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5",
+    "date": "2026-12-11",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Outbreaks Associated with Untreated Recreational Water — United States, 2000–2014",
+    "origin": "",
+    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
+    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a1.htm?s_cid=mm6725a1_x",
+    "date": "2026-12-11",
+    "via": "기관 RSS"
+   },
+   {
+    "title": "Geographic Variation in Pediatric Cancer Incidence — United States, 2003–2014",
+    "origin": "",
+    "sourceName": "美CDC MMWR (주간 이환·사망 보고)",
+    "link": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6725a2.htm?s_cid=mm6725a2_x",
+    "date": "2026-12-11",
+    "via": "기관 RSS"
+   }
+  ],
   "climate": [
+   {
+    "title": "What Does A New Class of Governors Mean for Climate and Health Policy?",
+    "origin": "Federation of American Scientists",
+    "sourceName": "WHO 기후변화와 건강",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45aTF2bDNDWDhDcm9DaDc1MlZlekozc1lpbjVkNmROdWhEbmJsUEdReE9jTHdxODFpMWRIZXpqQkJMOG5WZk9XRTJtd2RwSUYxRTc5dmdpTHZtaHNSTVV0STV3bUFZaVlDbDc4aUFYNFFtTW5taWc4cGJ3?oc=5",
+    "date": "2026-12-11",
+    "via": "뉴스검색"
+   },
+   {
+    "title": "Host traits outweigh climate as ecological drivers of tick co-feeding in the Netherlands, an emerging TBEV hotspot",
+    "origin": "Ticks and tick-borne diseases · Esser HJ, de Boer WF, van Duijvendijk G, Gassner F, Hofmeest",
+    "sourceName": "논문: 기후변화와 매개체 감염병",
+    "link": "https://doi.org/10.1016/j.ttbdis.2026.102733",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Sex differences in the associations between exposure to fine particulate matter constituents and aggression",
+    "origin": "Pediatric research · Hu J, Hu W, Wang J, Xu Z, Peng C, Cheng J, Rong F, Wang Y, Z",
+    "sourceName": "논문: 대기질·산불 연기와 건강",
+    "link": "https://doi.org/10.1038/s41390-026-05690-1",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Association between air quality index and risk of skin cancer: A nationwide population-based cohort study",
+    "origin": "Cancer epidemiology · Li MC, Wu CY, Ho HJ, Ao CK, Wu CY.",
+    "sourceName": "논문: 대기질·산불 연기와 건강",
+    "link": "https://doi.org/10.1016/j.canep.2026.103303",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Poor air quality and risk of systemic lupus erythematosus: A nationwide case-cohort study using the air quality index",
+    "origin": "Arthritis care & research · Zhao N, Bernatsky S, Dowell S, Banbury B, Curtis JR, Wright ",
+    "sourceName": "논문: 대기질·산불 연기와 건강",
+    "link": "https://doi.org/10.1002/acr.80224",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Climate-related exposures, maternal physical and psychological outcomes, and community-focused adaptation strategies: a scoping review",
+    "origin": "BMJ open · Purwatiningsih Y, Nugraheny E, Faisal DR, Paramashanti BA, S",
+    "sourceName": "논문: 기후 적응과 보건체계",
+    "link": "https://doi.org/10.1136/bmjopen-2026-118703",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Cellular adaptation to heat stress in preimplantation embryos: an integrated framework linking stress sensing, organelle communication, and developmental programming",
+    "origin": "Reproduction (Cambridge, England) · Ferreira CLC, Souza Fabjan JMG, Thompson-Brandhagen RE, Bati",
+    "sourceName": "논문: 기후 적응과 보건체계",
+    "link": "https://doi.org/10.1093/reprod/xaag157",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Projecting Climate Change Effects on Health",
+    "origin": "Annual review of public health · Wen B, Wu Y, Li S, Guo Y.",
+    "sourceName": "리뷰 논문 (분야 종합)",
+    "link": "https://doi.org/10.1146/annurev-publhealth-062325-010844",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
+   {
+    "title": "Drought and heat stress perception",
+    "origin": "Current opinion in plant biology · Carpin S, Chefdor F, Lamblin F, Héricourt F.",
+    "sourceName": "리뷰 논문 (분야 종합)",
+    "link": "https://doi.org/10.1016/j.pbi.2026.103009",
+    "date": "2026-12-11",
+    "via": "논문 검색"
+   },
    {
     "title": "Evidence for climate change’s impact on health continues to mount",
     "origin": "Science News",
@@ -337,78 +409,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12d0lpMTd4MkQtWHJDZ1plX3FtcVJhRENNcjB2Wk5oQjI2VjRKQkFUbFRKMmpCOUstdlFXRG1MX2JQX1JfTWtzMUlSbGs0aDdYb29IejA1TkRBVVNrSEVpNEZpclh6OXZVVHY4OHZUbm9JRVY2QmNpZXRB?oc=5",
     "date": "2026-12-10",
     "via": "뉴스검색"
-   },
-   {
-    "title": "Just How Bad Is the Climate Crisis?",
-    "origin": "Vogue",
-    "sourceName": "WHO 기후변화와 건강",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSmV0SldGeHFGMk01MUhBdEdDaFNnUlItLTRqamZpcFRoRHpneFhualNKemhaN1hiSXFlb0ZQaGpROTRjN2l1b2lLNl9zbi1EdkhqcGZvcUI2UkR5enVLbmgwQmJPaWZ2Skd2NzdiWW12dw?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "Explained: Why 2027 is virtually certain to be Earth’s warmest year on record",
-    "origin": "Channel 4 News | Substack",
-    "sourceName": "WHO 기후변화와 건강",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FSHF6UUc4cm9aeEJVYnV1TC1sQ2xsVmoxdDMySWlSQk9JS3VjTHRpak9zdnh4WUdnMW5WTF9NODZCanotdDRvY1ktc2IzSDBfS1UxanRWNnNsVnYwYXFCakdTaHRjb0xnQXU1UWstQ3pWSXdBOFpDMg?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "European State of the Climate 2025: record heatwaves from the Mediterranean to the Arctic, while glaciers shrink and snow cover declines",
-    "origin": "World Meteorological Organization WMO",
-    "sourceName": "세계기상기구(WMO) 폭염·극한기후",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSHNlQU5tNWJZR2dPcEVRTXZnSWgwMkJFOVRLMGFJcEg1UUhYcDI0WEhwQzlVOTAtUWdXSUhkU2dGZ3owaU8xTk5zUHNhTXB2UndrOEZDeFRKSjA5MTVWT0NHS1VReEZFZXNORVZFWmtPbUtfREtNMXFiNFAzWF9YZzVPdjZFc1FuLTV1ekdjXzhPai1ETkxxZ0JBZExZd0VoR2FZY09kUUlJV2E2dGY0Vk9VSVkwTUJ0TXF3WkFBV2tqX1dfWE56VWNyci1xZkFi?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "Record El Niño threatens widespread bleaching on Pacific coral reefs, scientists warn",
-    "origin": "Oceanographic Magazine",
-    "sourceName": "세계기상기구(WMO) 폭염·극한기후",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWtkU2VFMTFpVjZPV0hka3ExeVdZdGxVa1NPVnlQeUlvZTR4N29HbzZkS2hvcXJaNDZjTGxSVllPcHZDSmlWQVB2dmhYNDltUDR3dTVQWGsyZ0NuQ2xLUzFCUklvbTg4bTQ1R2VRc2RjVThMelRoQkoxbV9LS1NmTXVlejFjS0o5Y1dYeHdaTmRNMUZNVnBWd0p0VEFHeWR3WWlNazkzSEhoVDh3WC1MUHM0a0EwVTdtWmg2aFlFblM0QQ?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "MIT Study: Data centers in the US in 2023 linked to 650 premature deaths away from hubs",
-    "origin": "open.kg",
-    "sourceName": "유럽 폭염·기후 매개체 감시",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVmNwR0k2UnlzTmtsbTJhRzJtMDk2RmZ1TFIzRjQwdlVLNTBhVk1YVjR4dWplaXJMUWxTZ3IwODJURWVEX1o1VzFRUGZyTmhuemRWbFZMRnN0RVJHUWlQdXpaZ2ZFTWxNX0VSMHNBNUp4RF9yNEVDVDJyV21KUTJhTkMzSUFWZXhHQzk4QkF3eWpiTkRGb1VnZHVaQ01kQk9kNFNSV1R2dUdjMm1UWUxUQmpzR1A1UzR1dXZVckRFVzZybGZJQ1lWcXlONUZYUHZBQlBvV0NoZWd1clVQaGdCZWZlcw?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "경기도, ‘폭염·한파 분야’ 자연재난 대응 대통령 표창 수상",
-    "origin": "경인종합일보",
-    "sourceName": "국내 폭염·한파 대책",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BNHBlbms3Ni1CN3BmbFdIMVRyN2JYa0ROeGduMmg1WFlINWdZdTlTR0ZSTHdrQVg1YzYzSW1mcU9OQ19OcnZ2TlpWODIxcUxfS2FoZmNMRXVKeFhuQ25FR2hyelFNazh5TGJVa2ZydXk4Z9IBckFVX3lxTE5BNHBlbms3Ni1CN3BmbFdIMVRyN2JYa0ROeGduMmg1WFlINWdZdTlTR0ZSTHdrQVg1YzYzSW1mcU9OQ19OcnZ2TlpWODIxcUxfS2FoZmNMRXVKeFhuQ25FR2hyelFNazh5TGJVa2ZydXk4Zw?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "경기도, 폭염·한파 대응 우수 지방정부 선정···대통령 표창 수상",
-    "origin": "경인매일",
-    "sourceName": "국내 폭염·한파 대책",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpQVJpQ0l3dko5Q24tR2pBbDNubUdWLTFoYW5nTGd1VTNxM0luZzFFXzVDZ0hidlQxcFRhdWlXbERGVDJjLWFrYW5nZ3lEanB4bHhfRG9ZSDRHbWplOTZoemFUNE1rZ095?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "경기도, 폭염·한파 대응 대통령 표창…2016년 대설 대응 이후 10년 만",
-    "origin": "글로벌E",
-    "sourceName": "국내 폭염·한파 대책",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aLXJhaV94QzNDU3hsRFpKc0hZUnhiQ0dybjVZcTZPUlJkSW0zSnNMY0licE5MOS04QjIzekhhYnl5LXdZNWRLZW5HTWx4dWdHVWdRSnU1TXBkNW02cVVXRVljaDEwQWpqZGd30gFvQVVfeXFMUFhSdUlOQW1TNW1jTXJ4c2xnMC1kSXJGVnJPcVVDV0dRREF6cnpBU01KdVp5TDJUdUJTYU1SLXJuQzNfWWZ5cloyYjFaV1diQzZFc0p4MzFqTkh4cndkaERmOHlDLVJ2b0hNZ0RJQVdF?oc=5",
-    "date": "2026-12-10",
-    "via": "뉴스검색"
-   },
-   {
-    "title": "Perspectives about Extreme Heat, Wildfire Smoke and Environmental Cancer Risks from Patients and Providers in Rural Persistent Poverty Areas in Montana",
-    "origin": "Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology · King AJ, Raile ANW, Olson PJ, Kimball ER.",
-    "sourceName": "논문: 대기질·산불 연기와 건강",
-    "link": "https://doi.org/10.1158/1055-9965.epi-26-1064",
-    "date": "2026-12-10",
-    "via": "논문 검색"
    }
   ]
  }
