@@ -1,6 +1,6 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-13T01:44:47.479Z",
+ "updatedAt": "2026-12-13T09:25:05.926Z",
  "counts": {
   "total": 44,
   "upcoming": 10
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 50,
    "events": 0,
-   "ms": 2694
+   "ms": 3682
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 12145
+   "ms": 15846
   },
   {
    "id": "org-khealth",
@@ -28,15 +28,7 @@
    "ok": true,
    "found": 11,
    "events": 1,
-   "ms": 4195
-  },
-  {
-   "id": "org-ncc",
-   "name": "국립암센터 공지",
-   "ok": true,
-   "found": 4,
-   "events": 2,
-   "ms": 5430
+   "ms": 5125
   },
   {
    "id": "nkis",
@@ -44,7 +36,23 @@
    "ok": true,
    "found": 20,
    "events": 0,
-   "ms": 22442
+   "ms": 25740
+  },
+  {
+   "id": "org-ncc",
+   "name": "국립암센터 공지",
+   "ok": true,
+   "found": 4,
+   "events": 2,
+   "ms": 6383
+  },
+  {
+   "id": "org-mfds",
+   "name": "식품의약품안전처 공지",
+   "ok": true,
+   "found": 17,
+   "events": 9,
+   "ms": 24613
   },
   {
    "id": "org-nhis",
@@ -52,37 +60,7 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 3653
-  },
-  {
-   "id": "org-mfds",
-   "name": "식품의약품안전처 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25281
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 6334
-  },
-  {
-   "id": "org-kihasa",
-   "name": "한국보건사회연구원 공지",
-   "ok": true,
-   "found": 3,
-   "events": 1,
-   "ms": 5105
-  },
-  {
-   "id": "org-nmc",
-   "name": "국립중앙의료원 공지",
-   "ok": true,
-   "found": 11,
-   "events": 0,
-   "ms": 1578
+   "ms": 4820
   },
   {
    "id": "org-hira",
@@ -90,7 +68,30 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 13669
+   "ms": 3388
+  },
+  {
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 7238
+  },
+  {
+   "id": "org-kihasa",
+   "name": "한국보건사회연구원 공지",
+   "ok": true,
+   "found": 3,
+   "events": 1,
+   "ms": 5706
+  },
+  {
+   "id": "org-nmc",
+   "name": "국립중앙의료원 공지",
+   "ok": true,
+   "found": 11,
+   "events": 0,
+   "ms": 2365
   },
   {
    "id": "org-khidi",
@@ -98,15 +99,7 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 8280
-  },
-  {
-   "id": "org-nibp",
-   "name": "국가생명윤리정책원 공지",
-   "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 5770
+   "ms": 9914
   },
   {
    "id": "snu-health",
@@ -114,7 +107,15 @@
    "ok": true,
    "found": 30,
    "events": 21,
-   "ms": 40693
+   "ms": 42210
+  },
+  {
+   "id": "org-nibp",
+   "name": "국가생명윤리정책원 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 6347
   },
   {
    "id": "org-ksepi",
@@ -122,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5070
+   "ms": 5815
   },
   {
    "id": "org-prevmed",
@@ -130,7 +131,7 @@
    "ok": true,
    "found": 15,
    "events": 2,
-   "ms": 11293
+   "ms": 12537
   },
   {
    "id": "org-kshep",
@@ -138,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1643
+   "ms": 1710
   },
   {
    "id": "org-kshpa",
@@ -146,7 +147,7 @@
    "ok": true,
    "found": 9,
    "events": 4,
-   "ms": 8839
+   "ms": 10752
   },
   {
    "id": "org-kams",
@@ -154,7 +155,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 9021
+   "ms": 12447
   },
   {
    "id": "org-koddi",
@@ -162,15 +163,7 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 1694
-  },
-  {
-   "id": "org-kpha",
-   "name": "대한보건협회 공지",
-   "ok": true,
-   "found": 15,
-   "events": 0,
-   "ms": 3056
+   "ms": 1858
   },
   {
    "id": "org-cochrane",
@@ -178,15 +171,7 @@
    "ok": true,
    "found": 16,
    "events": 0,
-   "ms": 808
-  },
-  {
-   "id": "org-kdca-ilje",
-   "name": "질병관리청 일정",
-   "ok": true,
-   "found": 30,
-   "events": 0,
-   "ms": 1763
+   "ms": 735
   },
   {
    "id": "org-kosqua",
@@ -194,7 +179,7 @@
    "ok": true,
    "found": 8,
    "events": 5,
-   "ms": 5085
+   "ms": 5652
   },
   {
    "id": "org-kspm",
@@ -202,7 +187,22 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 9884
+   "ms": 12135
+  },
+  {
+   "id": "org-kdca-ilje",
+   "name": "질병관리청 일정",
+   "ok": true,
+   "found": 30,
+   "events": 0,
+   "ms": 2605
+  },
+  {
+   "id": "org-kpha",
+   "name": "대한보건협회 공지",
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 25438
   }
  ],
  "events": [
@@ -315,7 +315,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-12"
+   "collectedAt": "2026-12-13"
   },
   {
    "id": "567a93f65e79bef5",
@@ -418,7 +418,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-12"
+   "collectedAt": "2026-12-13"
   },
   {
    "id": "fc5610d776b86b57",
@@ -433,7 +433,7 @@
    "place": null,
    "url": "https://www.mfds.go.kr/brd/m_220/view.do?seq=32932&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
    "source": "org-mfds",
-   "collectedAt": "2026-12-12"
+   "collectedAt": "2026-12-13"
   },
   {
    "id": "b6799ffa29712051",
