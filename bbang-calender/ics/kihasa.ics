@@ -18,16 +18,33 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[한국보건사회연구원·국민건강보험공단] 제18
- 회 한국의료패널 학술대회
-LOCATION:대한상공회의소(서울시 중구)
-DESCRIPTION:주최: 한국보건사회연구원·국민건강보험공
- 단\n원문: https://www.kihasa.re.kr/news/event/view?seq=78176\n빵캘
- : https://epibrief.github.io/bbang-calender/
-URL:https://www.kihasa.re.kr/news/event/view?seq=78176
+UID:0b8515fa4e5e46c0@bbangcal.epibrief.github.io
+DTSTAMP:20261214T013208Z
+DTSTART;TZID=Asia/Seoul:20261221T160000
+DTEND;TZID=Asia/Seoul:20261221T180000
+SUMMARY:[한국보건사회연구원] '도시와 농촌의 중심지 
+ 관리 - 지구단위계획과 농촌특화지구계획' 공동세미
+ 나 개최
+LOCATION:한국과학기술회관 1관 602호(서울 강남구 테헤
+ 란로7길 22)
+DESCRIPTION:주최: 건축공간연구원\n원문: https://www.nkis.re.
+ kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
+  https://epibrief.github.io/bbang-calender/
+URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
+ 154&cate_code=E
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2fcf4d0ea32b43@bbangcal.epibrief.github.io
+DTSTAMP:20261214T013208Z
+DTSTART;TZID=Asia/Seoul:20261221T140000
+DTEND;TZID=Asia/Seoul:20261221T163000
+SUMMARY:[한국보건사회연구원] '모두를 위한 AI 기본사회
+  정책세미나' 개최안내(12/21)
+LOCATION:엘타워 골드홀(B1)
+DESCRIPTION:주최: 정보통신정책연구원\n원문: https://www.nk
+ is.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n
+ 빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
+ 154&cate_code=E
 END:VEVENT
 END:VCALENDAR
