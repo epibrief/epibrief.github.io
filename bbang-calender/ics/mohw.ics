@@ -18,18 +18,15 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7edfdde6847968e6@bbangcal.epibrief.github.io
-DTSTAMP:20261210T003156Z
-DTSTART;TZID=Asia/Seoul:20261029T133000
-DTEND;TZID=Asia/Seoul:20261029T163000
-SUMMARY:[보건복지부] 2026년도 장애인 건강보건통계 컨
- 퍼런스 개최 및 사전등록 안내
-LOCATION:국립재활원 나래관 3층 중강당(서울시 강북구 
- 소재)
-DESCRIPTION:주최: 보건복지부\n원문: https://health.snu.ac.kr/%
- EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid
- =5842\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&pageid=3&uid=5842
+UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
+DTSTAMP:20261214T094857Z
+DTSTART;TZID=Asia/Seoul:20261211T100000
+DTEND;TZID=Asia/Seoul:20261211T160000
+SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
+ 사회보장포럼
+DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
+ 문: https://www.kihasa.re.kr/news/event/view?seq=78188\n빵캘: https:
+ //epibrief.github.io/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 END:VCALENDAR
