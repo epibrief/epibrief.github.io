@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//빵캘//보건의료 일정 달력//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:빵캘 · 대한공공의학회
+X-WR-TIMEZONE:Asia/Seoul
+X-WR-CALDESC:보건의료 공공기관과 학회의 공청회·세미
+ 나·학술대회 일정. https://epibrief.github.io/bbang-calender/
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+X-LIC-LOCATION:Asia/Seoul
+BEGIN:STANDARD
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be8bd818a93746db@bbangcal.epibrief.github.io
+DTSTAMP:20261215T071615Z
+DTSTART;TZID=Asia/Seoul:20261209T102800
+DTEND;TZID=Asia/Seoul:20261209T122800
+SUMMARY:[대한공공의학회] 공공의학회\, 18일 '공공보건
+ 의료의 미래 청사진' 주제로 추계학술대회
+DESCRIPTION:주최: 대한공공의학회\n원문: https://www.rapporti
+ an.com/news/articleView.html?idxno=243438\n빵캘: https://epibrief.git
+ hub.io/bbang-calender/
+URL:https://www.rapportian.com/news/articleView.html?idxno=243438
+END:VEVENT
+BEGIN:VEVENT
+UID:8736c7e2218ed11c@bbangcal.epibrief.github.io
+DTSTAMP:20261215T071615Z
+DTSTART;TZID=Asia/Seoul:20261209T094500
+DTEND;TZID=Asia/Seoul:20261209T114500
+SUMMARY:[대한공공의학회] 대한공공의학회\, 18일 추계학
+ 술대회 개최…지역 공공의료 해법 모색
+DESCRIPTION:주최: 대한공공의학회\n원문: https://www.whosaeng
+ .com/176029\n빵캘: https://epibrief.github.io/bbang-calender/
+URL:https://www.whosaeng.com/176029
+END:VEVENT
+BEGIN:VEVENT
+UID:f8cbbc4262f240aa@bbangcal.epibrief.github.io
+DTSTAMP:20261215T071615Z
+DTSTART;TZID=Asia/Seoul:20261210T095400
+DTEND;TZID=Asia/Seoul:20261210T115400
+SUMMARY:[대한공공의학회] 대한공공의학회\, 12월 18일 서
+ 울의료원서‘2026년 추계학술대회’개최
+DESCRIPTION:주최: 대한공공의학회\n원문: https://www.khanews.
+ com/news/articleView.html?idxno=253961\n빵캘: https://epibrief.github
+ .io/bbang-calender/
+URL:https://www.khanews.com/news/articleView.html?idxno=253961
+END:VEVENT
+END:VCALENDAR
