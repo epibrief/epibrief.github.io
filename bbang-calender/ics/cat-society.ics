@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:127fd9d71830f9eb@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261102T090000
 DTEND;TZID=Asia/Seoul:20261102T170000
 SUMMARY:[한국의료질향상학회] <공지>가을학술대회 Senior
@@ -32,7 +32,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4348&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:e54749399b119f91@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -44,7 +44,7 @@ URL:https://www.kshpa.org/bbs/notice/1588
 END:VEVENT
 BEGIN:VEVENT
 UID:e719a95bba4d99ff@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -57,7 +57,7 @@ URL:https://www.kshpa.org/calendar/list/14
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0d4c66d7741bd5@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261130T100000
 DTEND;TZID=Asia/Seoul:20261130T170000
 SUMMARY:[대한예방의학회] 「미세먼지와 건강\, 우리가 
@@ -74,7 +74,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:6b357d0ac0bada01@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261207T160000
 DTEND;TZID=Asia/Seoul:20261207T180000
 SUMMARY:[한국의료질향상학회] 2026 SNUH-SPIRIT 발표회 개최
@@ -87,7 +87,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4355&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:be8bd818a93746db@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261209T102800
 DTEND;TZID=Asia/Seoul:20261209T122800
 SUMMARY:[대한공공의학회] 공공의학회\, 18일 '공공보건
@@ -98,19 +98,8 @@ DESCRIPTION:주최: 대한공공의학회\n원문: https://www.rapporti
 URL:https://www.rapportian.com/news/articleView.html?idxno=243438
 END:VEVENT
 BEGIN:VEVENT
-UID:8736c7e2218ed11c@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
-DTSTART;TZID=Asia/Seoul:20261209T094500
-DTEND;TZID=Asia/Seoul:20261209T114500
-SUMMARY:[대한공공의학회] 대한공공의학회\, 18일 추계학
- 술대회 개최…지역 공공의료 해법 모색
-DESCRIPTION:주최: 대한공공의학회\n원문: https://www.whosaeng
- .com/176029\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.whosaeng.com/176029
-END:VEVENT
-BEGIN:VEVENT
 UID:33979492b11a23f9@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] <안내> 2026 가을학술대회 
@@ -124,7 +113,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:16d66fa2ea37714c@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] 2026 가을학술대회
@@ -135,7 +124,7 @@ URL:http://www.kosqua.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8cbbc4262f240aa@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261210T095400
 DTEND;TZID=Asia/Seoul:20261210T115400
 SUMMARY:[대한공공의학회] 대한공공의학회\, 12월 18일 서
@@ -147,7 +136,7 @@ URL:https://www.khanews.com/news/articleView.html?idxno=253961
 END:VEVENT
 BEGIN:VEVENT
 UID:482e03b14ae06a73@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T170000
 SUMMARY:[한국의료질향상학회] <공지> 학술대회 수상자 
@@ -160,7 +149,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4361&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:c9b73e63a0fc9fc1@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;TZID=Asia/Seoul:20261217T090000
 DTEND;TZID=Asia/Seoul:20261217T180000
 SUMMARY:[한국의료질향상학회] 2026 동계 학술대회 안내
@@ -173,7 +162,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4349&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:25ef47ed4d5c0d83@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043911Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[한국역학회] 2026년 하반기 국제학술대회 참가 

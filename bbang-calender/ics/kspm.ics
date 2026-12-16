@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:be8bd818a93746db@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043910Z
 DTSTART;TZID=Asia/Seoul:20261209T102800
 DTEND;TZID=Asia/Seoul:20261209T122800
 SUMMARY:[대한공공의학회] 공공의학회\, 18일 '공공보건
@@ -30,19 +30,8 @@ DESCRIPTION:주최: 대한공공의학회\n원문: https://www.rapporti
 URL:https://www.rapportian.com/news/articleView.html?idxno=243438
 END:VEVENT
 BEGIN:VEVENT
-UID:8736c7e2218ed11c@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
-DTSTART;TZID=Asia/Seoul:20261209T094500
-DTEND;TZID=Asia/Seoul:20261209T114500
-SUMMARY:[대한공공의학회] 대한공공의학회\, 18일 추계학
- 술대회 개최…지역 공공의료 해법 모색
-DESCRIPTION:주최: 대한공공의학회\n원문: https://www.whosaeng
- .com/176029\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.whosaeng.com/176029
-END:VEVENT
-BEGIN:VEVENT
 UID:f8cbbc4262f240aa@bbangcal.epibrief.github.io
-DTSTAMP:20261215T155450Z
+DTSTAMP:20261216T043910Z
 DTSTART;TZID=Asia/Seoul:20261210T095400
 DTEND;TZID=Asia/Seoul:20261210T115400
 SUMMARY:[대한공공의학회] 대한공공의학회\, 12월 18일 서
