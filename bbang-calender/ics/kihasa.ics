@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261216T094206Z
+DTSTAMP:20261216T194634Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
@@ -30,8 +30,21 @@ DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 BEGIN:VEVENT
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261216T194634Z
+DTSTART;TZID=Asia/Seoul:20261218T093000
+DTEND;TZID=Asia/Seoul:20261218T170000
+SUMMARY:[한국보건사회연구원] 제18회 한국의료패널 학
+ 술대회
+LOCATION:대한상공회의소
+DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
+ hasa.re.kr/news/event/view?seq=78176\n빵캘: https://epibrief.github.i
+ o/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78176
+END:VEVENT
+BEGIN:VEVENT
 UID:0b8515fa4e5e46c0@bbangcal.epibrief.github.io
-DTSTAMP:20261216T094206Z
+DTSTAMP:20261216T194634Z
 DTSTART;TZID=Asia/Seoul:20261221T160000
 DTEND;TZID=Asia/Seoul:20261221T180000
 SUMMARY:[한국보건사회연구원] '도시와 농촌의 중심지 
@@ -47,7 +60,7 @@ URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2fcf4d0ea32b43@bbangcal.epibrief.github.io
-DTSTAMP:20261216T094206Z
+DTSTAMP:20261216T194634Z
 DTSTART;TZID=Asia/Seoul:20261221T140000
 DTEND;TZID=Asia/Seoul:20261221T163000
 SUMMARY:[한국보건사회연구원] '모두를 위한 AI 기본사회
