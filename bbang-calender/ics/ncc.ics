@@ -18,10 +18,10 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2a2cd365848f8434@bbangcal.epibrief.github.io
-DTSTAMP:20261217T020130Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261202
+UID:5e266bcc16017a55@bbangcal.epibrief.github.io
+DTSTAMP:20261217T161330Z
+DTSTART;TZID=Asia/Seoul:20261201T100000
+DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:[국립암센터] 2027 제23회 동계심포지엄 및 동계
  워크샵 개최 안내 (1/31~2/3)
 DESCRIPTION:주최: 국립암센터\n원문: https://www.prevmed.or.kr/
@@ -35,10 +35,10 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
  gid=955&cpage=1&spage=1
 END:VEVENT
 BEGIN:VEVENT
-UID:1560455a3c9b2346@bbangcal.epibrief.github.io
-DTSTAMP:20261217T020130Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261202
+UID:f7e4e6b8e6b68e42@bbangcal.epibrief.github.io
+DTSTAMP:20261217T161330Z
+DTSTART;TZID=Asia/Seoul:20261201T100000
+DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:[국립암센터] 폐암검진 권고안 개정 공청회 개
  최 안내 (12/9)
 DESCRIPTION:주최: 국립암센터\n원문: https://www.prevmed.or.kr/

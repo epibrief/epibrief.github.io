@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e54749399b119f91@bbangcal.epibrief.github.io
-DTSTAMP:20261217T020130Z
+DTSTAMP:20261217T161330Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -31,7 +31,7 @@ URL:https://www.kshpa.org/bbs/notice/1588
 END:VEVENT
 BEGIN:VEVENT
 UID:e719a95bba4d99ff@bbangcal.epibrief.github.io
-DTSTAMP:20261217T020130Z
+DTSTAMP:20261217T161330Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -41,5 +41,17 @@ DESCRIPTION:주최: 한국보건행정학회\n원문: https://www.kshpa
  .org/calendar/list/14\n빵캘: https://epibrief.github.io/bbang-calende
  r/
 URL:https://www.kshpa.org/calendar/list/14
+END:VEVENT
+BEGIN:VEVENT
+UID:7f701c7681cb6c8f@bbangcal.epibrief.github.io
+DTSTAMP:20261217T161330Z
+DTSTART;TZID=Asia/Seoul:20261224T120000
+DTEND;TZID=Asia/Seoul:20261224T130000
+SUMMARY:[한국보건행정학회] 2026년 제30회 한국장애와건
+ 강포럼 개최 안내
+DESCRIPTION:주최: 한국보건행정학회\n원문: https://www.kshpa
+ .org/bbs/notice2/1599\n빵캘: https://epibrief.github.io/bbang-calende
+ r/
+URL:https://www.kshpa.org/bbs/notice2/1599
 END:VEVENT
 END:VCALENDAR
