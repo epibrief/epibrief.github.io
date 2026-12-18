@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-18T01:10:44.754Z",
+ "updatedAt": "2026-12-18T16:02:21.834Z",
  "counts": {
-  "total": 49,
-  "upcoming": 9
+  "total": 51,
+  "upcoming": 10
  },
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 6389
+   "ms": 5465
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 15550
+   "ms": 14357
   },
   {
    "id": "org-khealth",
@@ -28,15 +28,7 @@
    "ok": true,
    "found": 10,
    "events": 1,
-   "ms": 5139
-  },
-  {
-   "id": "nkis",
-   "name": "NKIS 정책세미나안내",
-   "ok": true,
-   "found": 20,
-   "events": 2,
-   "ms": 26290
+   "ms": 5309
   },
   {
    "id": "org-ncc",
@@ -44,23 +36,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 7065
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": true,
-   "found": 12,
-   "events": 0,
-   "ms": 2420
-  },
-  {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
-   "ok": true,
-   "found": 24,
-   "events": 0,
-   "ms": 5244
+   "ms": 6208
   },
   {
    "id": "org-mfds",
@@ -68,30 +44,39 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 28643
+   "ms": 25546
+  },
+  {
+   "id": "nkis",
+   "name": "NKIS 정책세미나안내",
+   "ok": true,
+   "found": 20,
+   "events": 4,
+   "ms": 31308
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 5633
+  },
+  {
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
+   "ok": true,
+   "found": 12,
+   "events": 0,
+   "ms": 2121
   },
   {
    "id": "org-kihasa",
    "name": "한국보건사회연구원 공지",
    "ok": true,
-   "found": 3,
+   "found": 4,
    "events": 2,
-   "ms": 5486
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 6914
-  },
-  {
-   "id": "snu-health",
-   "name": "서울대 보건대학원 세미나정보",
-   "ok": true,
-   "found": 30,
-   "events": 20,
-   "ms": 38513
+   "ms": 5161
   },
   {
    "id": "org-nmc",
@@ -99,15 +84,22 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2433
+   "ms": 2052
   },
   {
-   "id": "org-nibp",
-   "name": "국가생명윤리정책원 공지",
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 7451
+  },
+  {
+   "id": "snu-health",
+   "name": "서울대 보건대학원 세미나정보",
    "ok": true,
-   "found": 16,
-   "events": 1,
-   "ms": 7135
+   "found": 30,
+   "events": 20,
+   "ms": 39565
   },
   {
    "id": "org-khidi",
@@ -115,7 +107,15 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 9790
+   "ms": 9756
+  },
+  {
+   "id": "org-nibp",
+   "name": "국가생명윤리정책원 공지",
+   "ok": true,
+   "found": 16,
+   "events": 1,
+   "ms": 5904
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 7424
+   "ms": 5341
   },
   {
    "id": "org-prevmed",
@@ -131,7 +131,7 @@
    "ok": true,
    "found": 15,
    "events": 4,
-   "ms": 12555
+   "ms": 11861
   },
   {
    "id": "org-kshep",
@@ -139,15 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1909
-  },
-  {
-   "id": "org-kpha",
-   "name": "대한보건협회 공지",
-   "ok": true,
-   "found": 15,
-   "events": 0,
-   "ms": 4226
+   "ms": 1591
   },
   {
    "id": "org-kshpa",
@@ -155,39 +147,7 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 13529
-  },
-  {
-   "id": "org-koddi",
-   "name": "한국장애인개발원 공지",
-   "ok": true,
-   "found": 21,
-   "events": 0,
-   "ms": 2072
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 910
-  },
-  {
-   "id": "org-kosqua",
-   "name": "한국의료질향상학회 공지",
-   "ok": true,
-   "found": 8,
-   "events": 5,
-   "ms": 5482
-  },
-  {
-   "id": "org-kdca-ilje",
-   "name": "질병관리청 일정",
-   "ok": true,
-   "found": 33,
-   "events": 0,
-   "ms": 4998
+   "ms": 11883
   },
   {
    "id": "org-kams",
@@ -195,15 +155,54 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 23935
+   "ms": 12052
+  },
+  {
+   "id": "org-koddi",
+   "name": "한국장애인개발원 공지",
+   "ok": true,
+   "found": 21,
+   "events": 0,
+   "ms": 2981
+  },
+  {
+   "id": "org-kosqua",
+   "name": "한국의료질향상학회 공지",
+   "ok": true,
+   "found": 8,
+   "events": 5,
+   "ms": 5171
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 618
   },
   {
    "id": "org-kspm",
    "name": "대한공공의학회 공지",
    "ok": true,
    "found": 16,
-   "events": 2,
-   "ms": 41173
+   "events": 3,
+   "ms": 19113
+  },
+  {
+   "id": "org-kdca-ilje",
+   "name": "질병관리청 일정",
+   "ok": true,
+   "found": 33,
+   "events": 0,
+   "ms": 4978
+  },
+  {
+   "id": "org-kpha",
+   "name": "대한보건협회 공지",
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 25013
   }
  ],
  "events": [
@@ -720,6 +719,21 @@
    "online": true
   },
   {
+   "id": "8736c7e2218ed11c",
+   "org": "kspm",
+   "orgLabel": null,
+   "title": "대한공공의학회, 18일 추계학술대회 개최…지역 공공의료 해법 모색",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "startTime": "09:45",
+   "endTime": null,
+   "allDay": false,
+   "place": null,
+   "url": "https://www.whosaeng.com/176029",
+   "source": "org-kspm",
+   "collectedAt": "2026-12-18"
+  },
+  {
    "id": "33979492b11a23f9",
    "org": "kosqua",
    "orgLabel": null,
@@ -927,6 +941,25 @@
    "collectedAt": "2026-12-18"
   },
   {
+   "id": "0993288268ff6267",
+   "org": "kihasa",
+   "orgLabel": "한국교육개발원",
+   "title": "2026년 한국이민정책학회 동계학술대회 및 제254차 KEDI 교육정책포럼 개최",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "startTime": "13:40",
+   "endTime": "15:00",
+   "allDay": false,
+   "place": "삼육보건대학교 H관 405호(장검현홀)",
+   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
+   "source": "nkis",
+   "collectedAt": "2026-12-18",
+   "lat": 37.589023,
+   "lng": 127.065994,
+   "geo": "exact",
+   "city": "서울"
+  },
+  {
    "id": "5f18cf4d11e3be11",
    "org": "etc",
    "orgLabel": null,
@@ -1054,9 +1087,9 @@
   }
  ],
  "map": {
-  "mapped": 25,
+  "mapped": 26,
   "online": 3,
-  "places": 25,
+  "places": 26,
   "geocodedAt": "2026-12-18"
  }
 }

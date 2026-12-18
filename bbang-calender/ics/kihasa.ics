@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261218T011044Z
+DTSTAMP:20261218T160224Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
@@ -28,5 +28,19 @@ DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
  문: https://www.kihasa.re.kr/news/event/view?seq=78188\n빵캘: https:
  //epibrief.github.io/bbang-calender/
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
+END:VEVENT
+BEGIN:VEVENT
+UID:0993288268ff6267@bbangcal.epibrief.github.io
+DTSTAMP:20261218T160224Z
+DTSTART;TZID=Asia/Seoul:20261218T134000
+DTEND;TZID=Asia/Seoul:20261218T150000
+SUMMARY:[한국보건사회연구원] 2026년 한국이민정책학회 
+ 동계학술대회 및 제254차 KEDI 교육정책포럼 개최
+LOCATION:삼육보건대학교 H관 405호(장검현홀)
+DESCRIPTION:주최: 한국교육개발원\n원문: https://www.nkis.re.
+ kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
+  https://epibrief.github.io/bbang-calender/
+URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
+ 154&cate_code=E
 END:VEVENT
 END:VCALENDAR
