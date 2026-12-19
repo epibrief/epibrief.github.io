@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261219T005947Z
+DTSTAMP:20261219T151946Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
@@ -30,14 +30,16 @@ DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 BEGIN:VEVENT
-UID:0993288268ff6267@bbangcal.epibrief.github.io
-DTSTAMP:20261219T005947Z
-DTSTART;TZID=Asia/Seoul:20261218T134000
-DTEND;TZID=Asia/Seoul:20261218T150000
-SUMMARY:[한국보건사회연구원] 2026년 한국이민정책학회 
- 동계학술대회 및 제254차 KEDI 교육정책포럼 개최
-LOCATION:삼육보건대학교 H관 405호(장검현홀)
-DESCRIPTION:주최: 한국교육개발원\n원문: https://www.nkis.re.
+UID:0b8515fa4e5e46c0@bbangcal.epibrief.github.io
+DTSTAMP:20261219T151946Z
+DTSTART;TZID=Asia/Seoul:20261221T160000
+DTEND;TZID=Asia/Seoul:20261221T180000
+SUMMARY:[한국보건사회연구원] '도시와 농촌의 중심지 
+ 관리 - 지구단위계획과 농촌특화지구계획' 공동세미
+ 나 개최
+LOCATION:한국과학기술회관 1관 602호(서울 강남구 테헤
+ 란로7길 22)
+DESCRIPTION:주최: 건축공간연구원\n원문: https://www.nkis.re.
  kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
   https://epibrief.github.io/bbang-calender/
 URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
