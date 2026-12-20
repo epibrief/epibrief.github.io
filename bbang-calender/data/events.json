@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-20T00:22:37.585Z",
+ "updatedAt": "2026-12-20T15:31:34.189Z",
  "counts": {
   "total": 50,
-  "upcoming": 5
+  "upcoming": 6
  },
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 6176
+   "ms": 5837
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 15045
+   "ms": 14605
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 10,
    "events": 1,
-   "ms": 5398
+   "ms": 4788
   },
   {
    "id": "nkis",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 20,
    "events": 4,
-   "ms": 25856
+   "ms": 23247
   },
   {
    "id": "org-ncc",
@@ -44,23 +44,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6885
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": true,
-   "found": 12,
-   "events": 0,
-   "ms": 2720
-  },
-  {
-   "id": "org-mfds",
-   "name": "식품의약품안전처 공지",
-   "ok": true,
-   "found": 17,
-   "events": 9,
-   "ms": 24523
+   "ms": 6244
   },
   {
    "id": "org-nhis",
@@ -68,7 +52,23 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 4949
+   "ms": 4326
+  },
+  {
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
+   "ok": true,
+   "found": 12,
+   "events": 0,
+   "ms": 2572
+  },
+  {
+   "id": "org-mfds",
+   "name": "식품의약품안전처 공지",
+   "ok": true,
+   "found": 17,
+   "events": 9,
+   "ms": 26857
   },
   {
    "id": "org-kihasa",
@@ -76,14 +76,14 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5028
+   "ms": 5099
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 7044
+   "ms": 7328
   },
   {
    "id": "org-nmc",
@@ -91,7 +91,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2095
+   "ms": 3620
   },
   {
    "id": "snu-health",
@@ -99,15 +99,7 @@
    "ok": true,
    "found": 30,
    "events": 20,
-   "ms": 40890
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 2,
-   "ms": 10332
+   "ms": 38532
   },
   {
    "id": "org-nibp",
@@ -115,7 +107,15 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 7116
+   "ms": 5800
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 2,
+   "ms": 8945
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5776
+   "ms": 5349
   },
   {
    "id": "org-prevmed",
@@ -131,7 +131,7 @@
    "ok": true,
    "found": 15,
    "events": 4,
-   "ms": 12725
+   "ms": 11607
   },
   {
    "id": "org-kshep",
@@ -139,7 +139,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1749
+   "ms": 1432
   },
   {
    "id": "org-kshpa",
@@ -147,7 +147,7 @@
    "ok": true,
    "found": 9,
    "events": 5,
-   "ms": 12466
+   "ms": 11604
   },
   {
    "id": "org-kams",
@@ -155,23 +155,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 10740
-  },
-  {
-   "id": "org-kpha",
-   "name": "대한보건협회 공지",
-   "ok": true,
-   "found": 15,
-   "events": 0,
-   "ms": 3515
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 341
+   "ms": 11876
   },
   {
    "id": "org-koddi",
@@ -179,7 +163,15 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 2253
+   "ms": 1837
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 444
   },
   {
    "id": "org-kosqua",
@@ -187,7 +179,7 @@
    "ok": true,
    "found": 8,
    "events": 5,
-   "ms": 5333
+   "ms": 5115
   },
   {
    "id": "org-kdca-ilje",
@@ -195,7 +187,14 @@
    "ok": true,
    "found": 33,
    "events": 0,
-   "ms": 5123
+   "ms": 5072
+  },
+  {
+   "id": "org-kpha",
+   "name": "대한보건협회 공지",
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 25165
   },
   {
    "id": "org-kspm",
@@ -203,7 +202,7 @@
    "ok": true,
    "found": 16,
    "events": 2,
-   "ms": 39809
+   "ms": 41444
   }
  ],
  "events": [
@@ -927,25 +926,6 @@
    "collectedAt": "2026-12-20"
   },
   {
-   "id": "0993288268ff6267",
-   "org": "kihasa",
-   "orgLabel": "한국교육개발원",
-   "title": "2026년 한국이민정책학회 동계학술대회 및 제254차 KEDI 교육정책포럼 개최",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "startTime": "13:40",
-   "endTime": "15:00",
-   "allDay": false,
-   "place": "삼육보건대학교 H관 405호(장검현홀)",
-   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
-   "source": "nkis",
-   "collectedAt": "2026-12-20",
-   "lat": 37.589023,
-   "lng": 127.065994,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "5f18cf4d11e3be11",
    "org": "etc",
    "orgLabel": null,
@@ -976,6 +956,25 @@
    "collectedAt": "2026-12-20",
    "lat": 37.540743,
    "lng": 126.949102,
+   "geo": "exact",
+   "city": "서울"
+  },
+  {
+   "id": "0b8515fa4e5e46c0",
+   "org": "kihasa",
+   "orgLabel": "건축공간연구원",
+   "title": "'도시와 농촌의 중심지 관리 - 지구단위계획과 농촌특화지구계획' 공동세미나 개최",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "startTime": "16:00",
+   "endTime": null,
+   "allDay": false,
+   "place": "한국과학기술회관 1관 602호(서울 강남구 테헤란로7길 22)",
+   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
+   "source": "nkis",
+   "collectedAt": "2026-12-20",
+   "lat": 37.500511,
+   "lng": 127.03083,
    "geo": "exact",
    "city": "서울"
   },
