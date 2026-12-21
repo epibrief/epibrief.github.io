@@ -19,33 +19,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261221T005318Z
+DTSTAMP:20261221T193951Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
  사회보장포럼
+LOCATION:코리아나호텔 다이아몬드룸(2층)
 DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
  문: https://www.kihasa.re.kr/news/event/view?seq=78188\n빵캘: https:
  //epibrief.github.io/bbang-calender/
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 BEGIN:VEVENT
-UID:8c2fcf4d0ea32b43@bbangcal.epibrief.github.io
-DTSTAMP:20261221T005318Z
-DTSTART;TZID=Asia/Seoul:20261221T140000
-DTEND;TZID=Asia/Seoul:20261221T163000
-SUMMARY:[한국보건사회연구원] '모두를 위한 AI 기본사회
-  정책세미나' 개최안내(12/21)
-LOCATION:엘타워 골드홀(B1)
-DESCRIPTION:주최: 정보통신정책연구원\n원문: https://www.nk
- is.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n
- 빵캘: https://epibrief.github.io/bbang-calender/
-URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
- 154&cate_code=E
-END:VEVENT
-BEGIN:VEVENT
 UID:9caa8de12883d7ac@bbangcal.epibrief.github.io
-DTSTAMP:20261221T005318Z
+DTSTAMP:20261221T193951Z
 DTSTART;TZID=Asia/Seoul:20261221T143000
 DTEND;TZID=Asia/Seoul:20261221T171000
 SUMMARY:[한국보건사회연구원] 도시재생 사후관리 사례
