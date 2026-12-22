@@ -19,26 +19,26 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261221T193951Z
+DTSTAMP:20261222T025935Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[보건복지부·한국보건사회연구원] 제2차 미래
  사회보장포럼
-LOCATION:코리아나호텔 다이아몬드룸(2층)
+LOCATION:코리아나호텔 2층 다이아몬드룸
 DESCRIPTION:주최: 보건복지부·한국보건사회연구원\n원
  문: https://www.kihasa.re.kr/news/event/view?seq=78188\n빵캘: https:
  //epibrief.github.io/bbang-calender/
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 BEGIN:VEVENT
-UID:9caa8de12883d7ac@bbangcal.epibrief.github.io
-DTSTAMP:20261221T193951Z
-DTSTART;TZID=Asia/Seoul:20261221T143000
-DTEND;TZID=Asia/Seoul:20261221T171000
-SUMMARY:[한국보건사회연구원] 도시재생 사후관리 사례
- 와 정책방향 공동세미나
-LOCATION:정부세종컨벤션센터 소연회장4
-DESCRIPTION:주최: 건축공간연구원\n원문: https://www.nkis.re.
+UID:0993288268ff6267@bbangcal.epibrief.github.io
+DTSTAMP:20261222T025935Z
+DTSTART;TZID=Asia/Seoul:20261218T134000
+DTEND;TZID=Asia/Seoul:20261218T150000
+SUMMARY:[한국보건사회연구원] 2026년 한국이민정책학회 
+ 동계학술대회 및 제254차 KEDI 교육정책포럼 개최
+LOCATION:삼육보건대학교 H관 405호(장검현홀)
+DESCRIPTION:주최: 한국교육개발원\n원문: https://www.nkis.re.
  kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
   https://epibrief.github.io/bbang-calender/
 URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
