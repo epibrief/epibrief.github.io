@@ -1,8 +1,8 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-22T02:59:32.573Z",
+ "updatedAt": "2026-12-22T17:22:13.027Z",
  "counts": {
-  "total": 51,
+  "total": 50,
   "upcoming": 4
  },
  "sources": [
@@ -10,9 +10,9 @@
    "id": "org-kdca",
    "name": "질병관리청 공지",
    "ok": true,
-   "found": 52,
-   "events": 1,
-   "ms": 5732
+   "found": 53,
+   "events": 0,
+   "ms": 2971
   },
   {
    "id": "org-mohw",
@@ -20,7 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 13791
+   "ms": 14276
   },
   {
    "id": "org-khealth",
@@ -28,7 +28,7 @@
    "ok": true,
    "found": 10,
    "events": 1,
-   "ms": 4460
+   "ms": 4693
   },
   {
    "id": "nkis",
@@ -36,7 +36,7 @@
    "ok": true,
    "found": 20,
    "events": 4,
-   "ms": 22703
+   "ms": 24959
   },
   {
    "id": "org-ncc",
@@ -44,7 +44,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5984
+   "ms": 6564
   },
   {
    "id": "org-hira",
@@ -52,7 +52,7 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 2366
+   "ms": 1949
   },
   {
    "id": "org-nhis",
@@ -60,7 +60,7 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 4251
+   "ms": 4454
   },
   {
    "id": "org-mfds",
@@ -68,7 +68,7 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 23874
+   "ms": 26503
   },
   {
    "id": "org-kihasa",
@@ -76,30 +76,14 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5548
+   "ms": 5323
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 7172
-  },
-  {
-   "id": "org-nmc",
-   "name": "국립중앙의료원 공지",
-   "ok": true,
-   "found": 11,
-   "events": 0,
-   "ms": 2293
-  },
-  {
-   "id": "org-khidi",
-   "name": "한국보건산업진흥원 공지",
-   "ok": true,
-   "found": 20,
-   "events": 2,
-   "ms": 8555
+   "ms": 7415
   },
   {
    "id": "snu-health",
@@ -107,7 +91,23 @@
    "ok": true,
    "found": 30,
    "events": 20,
-   "ms": 39025
+   "ms": 38281
+  },
+  {
+   "id": "org-nmc",
+   "name": "국립중앙의료원 공지",
+   "ok": true,
+   "found": 11,
+   "events": 0,
+   "ms": 3698
+  },
+  {
+   "id": "org-khidi",
+   "name": "한국보건산업진흥원 공지",
+   "ok": true,
+   "found": 20,
+   "events": 2,
+   "ms": 10050
   },
   {
    "id": "org-nibp",
@@ -115,7 +115,7 @@
    "ok": true,
    "found": 16,
    "events": 1,
-   "ms": 5561
+   "ms": 5869
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5249
+   "ms": 5312
   },
   {
    "id": "org-prevmed",
@@ -131,7 +131,15 @@
    "ok": true,
    "found": 15,
    "events": 4,
-   "ms": 11161
+   "ms": 11280
+  },
+  {
+   "id": "org-kshpa",
+   "name": "한국보건행정학회 공지",
+   "ok": true,
+   "found": 9,
+   "events": 4,
+   "ms": 10583
   },
   {
    "id": "org-kshep",
@@ -139,39 +147,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1394
-  },
-  {
-   "id": "org-kshpa",
-   "name": "한국보건행정학회 공지",
-   "ok": true,
-   "found": 9,
-   "events": 5,
-   "ms": 11664
-  },
-  {
-   "id": "org-kams",
-   "name": "대한의학회 학술행사 표",
-   "ok": true,
-   "found": 8,
-   "events": 8,
-   "ms": 12396
-  },
-  {
-   "id": "org-koddi",
-   "name": "한국장애인개발원 공지",
-   "ok": true,
-   "found": 21,
-   "events": 0,
-   "ms": 1728
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 986
+   "ms": 1633
   },
   {
    "id": "org-kosqua",
@@ -179,15 +155,31 @@
    "ok": true,
    "found": 8,
    "events": 4,
-   "ms": 4134
+   "ms": 4244
+  },
+  {
+   "id": "org-koddi",
+   "name": "한국장애인개발원 공지",
+   "ok": true,
+   "found": 21,
+   "events": 0,
+   "ms": 1720
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 470
   },
   {
    "id": "org-kdca-ilje",
    "name": "질병관리청 일정",
    "ok": true,
-   "found": 32,
-   "events": 1,
-   "ms": 4595
+   "found": 33,
+   "events": 0,
+   "ms": 2384
   },
   {
    "id": "org-kspm",
@@ -195,14 +187,22 @@
    "ok": true,
    "found": 16,
    "events": 4,
-   "ms": 17433
+   "ms": 19314
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25209
+   "ms": 25011
+  },
+  {
+   "id": "org-kams",
+   "name": "대한의학회 학술행사 표",
+   "ok": true,
+   "found": 8,
+   "events": 8,
+   "ms": 35270
   }
  ],
  "events": [
@@ -335,7 +335,7 @@
    "endTime": null,
    "allDay": true,
    "place": null,
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5932",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=3&uid=5932",
    "source": "snu-health",
    "collectedAt": "2026-12-22"
   },
@@ -694,7 +694,7 @@
    "endTime": null,
    "allDay": true,
    "place": "zoom 온라인 회의실(비대면)",
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5983",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid=5983",
    "source": "snu-health",
    "collectedAt": "2026-12-22",
    "online": true
@@ -873,21 +873,6 @@
    "city": "서울"
   },
   {
-   "id": "90455e184528988a",
-   "org": "kdca",
-   "orgLabel": null,
-   "title": "한 눈에 보는 지역건강 변화, 2026 지역사회건강조사 결과발표 콘퍼런스 개최",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": "피스앤파크컨벤션",
-   "url": "https://www.kdca.go.kr/bbs/kdca/61/313888/artclView.do?layout=unknown",
-   "source": "org-kdca-ilje",
-   "collectedAt": "2026-12-22"
-  },
-  {
    "id": "d3b47a5130124f45",
    "org": "clinic",
    "orgLabel": "대한신경중재치료의학회",
@@ -1009,29 +994,6 @@
    "city": "서울"
   },
   {
-   "id": "3579b2179cc3a35a",
-   "org": "khealth",
-   "orgs": [
-    "khealth",
-    "mohw"
-   ],
-   "orgLabel": null,
-   "title": "제16차 미래 건강전략 포럼 개최 안내",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "startTime": "14:00",
-   "endTime": "17:00",
-   "allDay": false,
-   "place": "보코 서울 강남 1층 미팅룸",
-   "url": "https://www.kshpa.org/bbs/notice2/1597",
-   "source": "org-kshpa",
-   "collectedAt": "2026-12-22",
-   "lat": 37.55844,
-   "lng": 126.978583,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "568a9896a54ee7c2",
    "org": "nibp",
    "orgLabel": null,
@@ -1043,6 +1005,22 @@
    "allDay": true,
    "place": "온라인(zoom)",
    "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=6022",
+   "source": "snu-health",
+   "collectedAt": "2026-12-22",
+   "online": true
+  },
+  {
+   "id": "aa9902a6002dafcf",
+   "org": "nibp",
+   "orgLabel": null,
+   "title": "제78회 콜로키움 개최 안내",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "startTime": null,
+   "endTime": null,
+   "allDay": true,
+   "place": "온라인(zoom)",
+   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=6035",
    "source": "snu-health",
    "collectedAt": "2026-12-22",
    "online": true
@@ -1083,9 +1061,9 @@
   }
  ],
  "map": {
-  "mapped": 25,
-  "online": 3,
-  "places": 27,
+  "mapped": 24,
+  "online": 4,
+  "places": 25,
   "geocodedAt": "2026-12-22"
  }
 }
