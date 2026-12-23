@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261223T015709Z
+DTSTAMP:20261223T165949Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[한국보건사회연구원] 제2차 미래사회보장포럼
@@ -30,31 +30,16 @@ DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
 END:VEVENT
 BEGIN:VEVENT
-UID:0993288268ff6267@bbangcal.epibrief.github.io
-DTSTAMP:20261223T015709Z
-DTSTART;TZID=Asia/Seoul:20261218T134000
-DTEND;TZID=Asia/Seoul:20261218T150000
-SUMMARY:[한국보건사회연구원] 2026년 한국이민정책학회 
- 동계학술대회 및 제254차 KEDI 교육정책포럼 개최
-LOCATION:삼육보건대학교 H관 405호(장검현홀)
-DESCRIPTION:주최: 한국교육개발원\n원문: https://www.nkis.re.
- kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
-  https://epibrief.github.io/bbang-calender/
-URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
- 154&cate_code=E
-END:VEVENT
-BEGIN:VEVENT
-UID:9caa8de12883d7ac@bbangcal.epibrief.github.io
-DTSTAMP:20261223T015709Z
-DTSTART;TZID=Asia/Seoul:20261221T143000
-DTEND;TZID=Asia/Seoul:20261221T171000
-SUMMARY:[한국보건사회연구원] 도시재생 사후관리 사례
- 와 정책방향 공동세미나
-LOCATION:정부세종컨벤션센터 소연회장4
-DESCRIPTION:주최: 건축공간연구원\n원문: https://www.nkis.re.
- kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
-  https://epibrief.github.io/bbang-calender/
-URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
- 154&cate_code=E
+UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
+DTSTAMP:20261223T165949Z
+DTSTART;TZID=Asia/Seoul:20261218T093000
+DTEND;TZID=Asia/Seoul:20261218T170000
+SUMMARY:[한국보건사회연구원] 제18회 한국의료패널 학
+ 술대회
+LOCATION:대한상공회의소
+DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
+ hasa.re.kr/news/event/view?seq=78176\n빵캘: https://epibrief.github.i
+ o/bbang-calender/
+URL:https://www.kihasa.re.kr/news/event/view?seq=78176
 END:VEVENT
 END:VCALENDAR

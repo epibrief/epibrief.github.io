@@ -1,8 +1,8 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-23T01:57:03.141Z",
+ "updatedAt": "2026-12-23T16:59:49.103Z",
  "counts": {
-  "total": 51,
+  "total": 49,
   "upcoming": 4
  },
  "sources": [
@@ -11,22 +11,22 @@
    "name": "NKIS 정책세미나안내",
    "ok": true,
    "found": 20,
-   "events": 4,
-   "ms": 21066
-  },
-  {
-   "id": "org-mohw",
-   "name": "보건복지부 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 25388
+   "events": 0,
+   "ms": 20777
   },
   {
    "id": "org-kdca",
    "name": "질병관리청 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25388
+   "ms": 25490
+  },
+  {
+   "id": "org-mohw",
+   "name": "보건복지부 공지",
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 25492
   },
   {
    "id": "org-khealth",
@@ -34,7 +34,7 @@
    "ok": true,
    "found": 10,
    "events": 1,
-   "ms": 4171
+   "ms": 4492
   },
   {
    "id": "org-ncc",
@@ -42,7 +42,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5481
+   "ms": 6094
   },
   {
    "id": "org-nhis",
@@ -50,7 +50,7 @@
    "ok": true,
    "found": 24,
    "events": 0,
-   "ms": 3644
+   "ms": 4142
   },
   {
    "id": "org-hira",
@@ -58,22 +58,7 @@
    "ok": true,
    "found": 12,
    "events": 0,
-   "ms": 2351
-  },
-  {
-   "id": "org-kihasa",
-   "name": "한국보건사회연구원 공지",
-   "ok": true,
-   "found": 4,
-   "events": 2,
-   "ms": 5016
-  },
-  {
-   "id": "org-neca",
-   "name": "한국보건의료연구원 공지",
-   "ok": false,
-   "error": "HTTP 400",
-   "ms": 6367
+   "ms": 3545
   },
   {
    "id": "snu-health",
@@ -81,7 +66,22 @@
    "ok": true,
    "found": 30,
    "events": 20,
-   "ms": 40118
+   "ms": 39719
+  },
+  {
+   "id": "org-kihasa",
+   "name": "한국보건사회연구원 공지",
+   "ok": true,
+   "found": 4,
+   "events": 2,
+   "ms": 5849
+  },
+  {
+   "id": "org-neca",
+   "name": "한국보건의료연구원 공지",
+   "ok": false,
+   "error": "HTTP 400",
+   "ms": 7165
   },
   {
    "id": "org-nmc",
@@ -89,14 +89,22 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 1596
+   "ms": 2137
+  },
+  {
+   "id": "org-nibp",
+   "name": "국가생명윤리정책원 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 4596
   },
   {
    "id": "org-mfds",
    "name": "식품의약품안전처 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25294
+   "ms": 25190
   },
   {
    "id": "org-khidi",
@@ -104,7 +112,7 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 8357
+   "ms": 8684
   },
   {
    "id": "org-ksepi",
@@ -112,7 +120,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 5271
+   "ms": 5164
   },
   {
    "id": "org-prevmed",
@@ -120,7 +128,7 @@
    "ok": true,
    "found": 15,
    "events": 4,
-   "ms": 11618
+   "ms": 11482
   },
   {
    "id": "org-kshpa",
@@ -128,7 +136,7 @@
    "ok": true,
    "found": 9,
    "events": 4,
-   "ms": 8580
+   "ms": 9697
   },
   {
    "id": "org-kshep",
@@ -136,14 +144,7 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1447
-  },
-  {
-   "id": "org-nibp",
-   "name": "국가생명윤리정책원 공지",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 24854
+   "ms": 1674
   },
   {
    "id": "org-kams",
@@ -151,23 +152,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 13849
-  },
-  {
-   "id": "org-koddi",
-   "name": "한국장애인개발원 공지",
-   "ok": true,
-   "found": 21,
-   "events": 0,
-   "ms": 1793
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 585
+   "ms": 11196
   },
   {
    "id": "org-kosqua",
@@ -175,7 +160,23 @@
    "ok": true,
    "found": 8,
    "events": 4,
-   "ms": 4259
+   "ms": 4104
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 706
+  },
+  {
+   "id": "org-koddi",
+   "name": "한국장애인개발원 공지",
+   "ok": true,
+   "found": 21,
+   "events": 0,
+   "ms": 1555
   },
   {
    "id": "org-kspm",
@@ -183,21 +184,21 @@
    "ok": true,
    "found": 16,
    "events": 4,
-   "ms": 20525
+   "ms": 18514
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 24990
+   "ms": 25130
   },
   {
    "id": "org-kdca-ilje",
    "name": "질병관리청 일정",
    "ok": false,
    "error": "fetch failed",
-   "ms": 25253
+   "ms": 25206
   }
  ],
  "events": [
@@ -898,25 +899,6 @@
    "collectedAt": "2026-12-23"
   },
   {
-   "id": "0993288268ff6267",
-   "org": "kihasa",
-   "orgLabel": "한국교육개발원",
-   "title": "2026년 한국이민정책학회 동계학술대회 및 제254차 KEDI 교육정책포럼 개최",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "startTime": "13:40",
-   "endTime": "15:00",
-   "allDay": false,
-   "place": "삼육보건대학교 H관 405호(장검현홀)",
-   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
-   "source": "nkis",
-   "collectedAt": "2026-12-23",
-   "lat": 37.589023,
-   "lng": 127.065994,
-   "geo": "exact",
-   "city": "서울"
-  },
-  {
    "id": "94091b568dd9a0c8",
    "org": "kspm",
    "orgLabel": null,
@@ -933,18 +915,22 @@
   },
   {
    "id": "5f18cf4d11e3be11",
-   "org": "etc",
+   "org": "kihasa",
    "orgLabel": null,
    "title": "제18회 한국의료패널 학술대회",
    "start": "2026-12-18",
    "end": "2026-12-18",
-   "startTime": null,
-   "endTime": null,
-   "allDay": true,
-   "place": null,
-   "url": "https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=6016",
-   "source": "snu-health",
-   "collectedAt": "2026-12-23"
+   "startTime": "09:30",
+   "endTime": "17:00",
+   "allDay": false,
+   "place": "대한상공회의소",
+   "url": "https://www.kihasa.re.kr/news/event/view?seq=78176",
+   "source": "org-kihasa",
+   "collectedAt": "2026-12-23",
+   "lat": 37.560671,
+   "lng": 126.973731,
+   "geo": "exact",
+   "city": "서울"
   },
   {
    "id": "523e93ad271e853d",
@@ -964,25 +950,6 @@
    "lng": 126.949102,
    "geo": "exact",
    "city": "서울"
-  },
-  {
-   "id": "9caa8de12883d7ac",
-   "org": "kihasa",
-   "orgLabel": "건축공간연구원",
-   "title": "도시재생 사후관리 사례와 정책방향 공동세미나",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "startTime": "14:30",
-   "endTime": "17:10",
-   "allDay": false,
-   "place": "정부세종컨벤션센터 소연회장4",
-   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
-   "source": "nkis",
-   "collectedAt": "2026-12-23",
-   "lat": 36.501027,
-   "lng": 127.269821,
-   "geo": "exact",
-   "city": "세종"
   },
   {
    "id": "7fbf1b3e9e5ed629",
@@ -1071,9 +1038,9 @@
   }
  ],
  "map": {
-  "mapped": 25,
+  "mapped": 24,
   "online": 4,
-  "places": 26,
+  "places": 25,
   "geocodedAt": "2026-12-23"
  }
 }
