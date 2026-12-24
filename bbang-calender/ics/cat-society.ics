@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:127fd9d71830f9eb@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261102T090000
 DTEND;TZID=Asia/Seoul:20261102T170000
 SUMMARY:[한국의료질향상학회] <공지>가을학술대회 Senior
@@ -32,7 +32,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4348&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:e54749399b119f91@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -44,7 +44,7 @@ URL:https://www.kshpa.org/bbs/notice/1588
 END:VEVENT
 BEGIN:VEVENT
 UID:e719a95bba4d99ff@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[한국보건행정학회] 2026년 한국보건행정학회 후
@@ -56,21 +56,8 @@ DESCRIPTION:주최: 한국보건행정학회\n원문: https://www.kshpa
 URL:https://www.kshpa.org/calendar/list/14
 END:VEVENT
 BEGIN:VEVENT
-UID:6b357d0ac0bada01@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
-DTSTART;TZID=Asia/Seoul:20261207T160000
-DTEND;TZID=Asia/Seoul:20261207T180000
-SUMMARY:[한국의료질향상학회] 2026 SNUH-SPIRIT 발표회 개최
-  안내
-DESCRIPTION:주최: 한국의료질향상학회\n원문: https://www.ko
- squa.net/index.php?page=view&idx=4355&hCode=BOARD&bo_idx=3\n빵캘: htt
- ps://epibrief.github.io/bbang-calender/
-URL:https://www.kosqua.net/index.php?page=view&idx=4355&hCode=BOARD&bo_
- idx=3
-END:VEVENT
-BEGIN:VEVENT
 UID:be8bd818a93746db@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261209T102800
 DTEND;TZID=Asia/Seoul:20261209T122800
 SUMMARY:[대한공공의학회] 공공의학회\, 18일 '공공보건
@@ -82,7 +69,7 @@ URL:https://www.rapportian.com/news/articleView.html?idxno=243438
 END:VEVENT
 BEGIN:VEVENT
 UID:8736c7e2218ed11c@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261209T094500
 DTEND;TZID=Asia/Seoul:20261209T114500
 SUMMARY:[대한공공의학회] 대한공공의학회\, 18일 추계학
@@ -93,7 +80,7 @@ URL:https://www.whosaeng.com/176029
 END:VEVENT
 BEGIN:VEVENT
 UID:33979492b11a23f9@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] <안내> 2026 가을학술대회 
@@ -107,7 +94,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:16d66fa2ea37714c@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] 2026 가을학술대회
@@ -118,7 +105,7 @@ URL:http://www.kosqua.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8cbbc4262f240aa@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261210T095400
 DTEND;TZID=Asia/Seoul:20261210T115400
 SUMMARY:[대한공공의학회] 대한공공의학회\, 12월 18일 서
@@ -130,7 +117,7 @@ URL:https://www.khanews.com/news/articleView.html?idxno=253961
 END:VEVENT
 BEGIN:VEVENT
 UID:482e03b14ae06a73@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T170000
 SUMMARY:[한국의료질향상학회] <공지> 학술대회 수상자 
@@ -143,7 +130,7 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4361&hCode=BOARD&bo_
 END:VEVENT
 BEGIN:VEVENT
 UID:25ef47ed4d5c0d83@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[한국역학회] 2026년 하반기 국제학술대회 참가 
@@ -156,7 +143,7 @@ URL:https://ksepi.org/web/lay1/bbs/S1T298C326/A/10/view.do?article_seq=
 END:VEVENT
 BEGIN:VEVENT
 UID:94091b568dd9a0c8@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261218T160100
 DTEND;TZID=Asia/Seoul:20261218T180100
 SUMMARY:[대한공공의학회] 대한공공의학회\, 2026 추계학
@@ -168,7 +155,7 @@ URL:http://www.doctorstimes.com/news/articleView.html?idxno=241644
 END:VEVENT
 BEGIN:VEVENT
 UID:7f701c7681cb6c8f@bbangcal.epibrief.github.io
-DTSTAMP:20261224T021042Z
+DTSTAMP:20261224T165950Z
 DTSTART;TZID=Asia/Seoul:20261224T120000
 DTEND;TZID=Asia/Seoul:20261224T130000
 SUMMARY:[한국보건행정학회] 2026년 제30회 한국장애와건
