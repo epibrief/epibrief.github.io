@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261223T165949Z
+DTSTAMP:20261224T021042Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[한국보건사회연구원] 제2차 미래사회보장포럼
@@ -28,18 +28,5 @@ DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
  hasa.re.kr/news/event/view?seq=78188\n빵캘: https://epibrief.github.i
  o/bbang-calender/
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
-END:VEVENT
-BEGIN:VEVENT
-UID:5f18cf4d11e3be11@bbangcal.epibrief.github.io
-DTSTAMP:20261223T165949Z
-DTSTART;TZID=Asia/Seoul:20261218T093000
-DTEND;TZID=Asia/Seoul:20261218T170000
-SUMMARY:[한국보건사회연구원] 제18회 한국의료패널 학
- 술대회
-LOCATION:대한상공회의소
-DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
- hasa.re.kr/news/event/view?seq=78176\n빵캘: https://epibrief.github.i
- o/bbang-calender/
-URL:https://www.kihasa.re.kr/news/event/view?seq=78176
 END:VEVENT
 END:VCALENDAR
