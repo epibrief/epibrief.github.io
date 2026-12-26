@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f57ee06d3360d24@bbangcal.epibrief.github.io
-DTSTAMP:20261226T015947Z
+DTSTAMP:20261226T160013Z
 DTSTART;TZID=Asia/Seoul:20261211T100000
 DTEND;TZID=Asia/Seoul:20261211T160000
 SUMMARY:[한국보건사회연구원] 제2차 미래사회보장포럼
@@ -28,5 +28,19 @@ DESCRIPTION:주최: 한국보건사회연구원\n원문: https://www.ki
  hasa.re.kr/news/event/view?seq=78188\n빵캘: https://epibrief.github.i
  o/bbang-calender/
 URL:https://www.kihasa.re.kr/news/event/view?seq=78188
+END:VEVENT
+BEGIN:VEVENT
+UID:654d56c8f35a870e@bbangcal.epibrief.github.io
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Asia/Seoul:20261228T140000
+DTEND;TZID=Asia/Seoul:20261228T160000
+SUMMARY:[한국보건사회연구원] 청사의 체계적 관리와 성
+ 능개선을 위한 정책토론회
+LOCATION:국회의원회관 제2세미나실
+DESCRIPTION:주최: 건축공간연구원\n원문: https://www.nkis.re.
+ kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E\n빵캘:
+  https://epibrief.github.io/bbang-calender/
+URL:https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000
+ 154&cate_code=E
 END:VEVENT
 END:VCALENDAR

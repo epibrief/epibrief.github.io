@@ -1,9 +1,9 @@
 {
  "name": "빵캘",
- "updatedAt": "2026-12-26T01:59:46.960Z",
+ "updatedAt": "2026-12-26T16:00:13.665Z",
  "counts": {
   "total": 48,
-  "upcoming": 1
+  "upcoming": 2
  },
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 53,
    "events": 0,
-   "ms": 4017
+   "ms": 3059
   },
   {
    "id": "org-mohw",
@@ -20,15 +20,7 @@
    "ok": true,
    "found": 18,
    "events": 3,
-   "ms": 15790
-  },
-  {
-   "id": "nkis",
-   "name": "NKIS 정책세미나안내",
-   "ok": true,
-   "found": 20,
-   "events": 0,
-   "ms": 20246
+   "ms": 14063
   },
   {
    "id": "org-khealth",
@@ -36,15 +28,15 @@
    "ok": true,
    "found": 10,
    "events": 1,
-   "ms": 4976
+   "ms": 5380
   },
   {
-   "id": "org-nhis",
-   "name": "국민건강보험공단 공지",
+   "id": "nkis",
+   "name": "NKIS 정책세미나안내",
    "ok": true,
-   "found": 24,
-   "events": 0,
-   "ms": 5246
+   "found": 20,
+   "events": 2,
+   "ms": 22670
   },
   {
    "id": "org-ncc",
@@ -52,15 +44,7 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 6284
-  },
-  {
-   "id": "org-hira",
-   "name": "건강보험심사평가원 공지",
-   "ok": true,
-   "found": 12,
-   "events": 0,
-   "ms": 2864
+   "ms": 6027
   },
   {
    "id": "org-mfds",
@@ -68,7 +52,23 @@
    "ok": true,
    "found": 17,
    "events": 9,
-   "ms": 24889
+   "ms": 24097
+  },
+  {
+   "id": "org-hira",
+   "name": "건강보험심사평가원 공지",
+   "ok": true,
+   "found": 12,
+   "events": 0,
+   "ms": 1844
+  },
+  {
+   "id": "org-nhis",
+   "name": "국민건강보험공단 공지",
+   "ok": true,
+   "found": 24,
+   "events": 0,
+   "ms": 4853
   },
   {
    "id": "org-kihasa",
@@ -76,14 +76,14 @@
    "ok": true,
    "found": 4,
    "events": 2,
-   "ms": 5474
+   "ms": 5781
   },
   {
    "id": "org-neca",
    "name": "한국보건의료연구원 공지",
    "ok": false,
    "error": "HTTP 400",
-   "ms": 8126
+   "ms": 7379
   },
   {
    "id": "org-nmc",
@@ -91,15 +91,7 @@
    "ok": true,
    "found": 11,
    "events": 0,
-   "ms": 2009
-  },
-  {
-   "id": "org-nibp",
-   "name": "국가생명윤리정책원 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 4796
+   "ms": 2129
   },
   {
    "id": "org-khidi",
@@ -107,7 +99,15 @@
    "ok": true,
    "found": 20,
    "events": 2,
-   "ms": 10666
+   "ms": 9599
+  },
+  {
+   "id": "org-nibp",
+   "name": "국가생명윤리정책원 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 4680
   },
   {
    "id": "snu-health",
@@ -115,7 +115,7 @@
    "ok": true,
    "found": 30,
    "events": 20,
-   "ms": 40345
+   "ms": 40481
   },
   {
    "id": "org-ksepi",
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 10,
    "events": 5,
-   "ms": 6354
+   "ms": 5320
   },
   {
    "id": "org-prevmed",
@@ -131,15 +131,7 @@
    "ok": true,
    "found": 15,
    "events": 4,
-   "ms": 12718
-  },
-  {
-   "id": "org-kshpa",
-   "name": "한국보건행정학회 공지",
-   "ok": true,
-   "found": 9,
-   "events": 4,
-   "ms": 10754
+   "ms": 11605
   },
   {
    "id": "org-kshep",
@@ -147,7 +139,15 @@
    "ok": true,
    "found": 0,
    "events": 0,
-   "ms": 1501
+   "ms": 1494
+  },
+  {
+   "id": "org-kshpa",
+   "name": "한국보건행정학회 공지",
+   "ok": true,
+   "found": 9,
+   "events": 4,
+   "ms": 10071
   },
   {
    "id": "org-kams",
@@ -155,7 +155,7 @@
    "ok": true,
    "found": 8,
    "events": 8,
-   "ms": 13792
+   "ms": 11025
   },
   {
    "id": "org-kosqua",
@@ -163,15 +163,7 @@
    "ok": true,
    "found": 8,
    "events": 3,
-   "ms": 3568
-  },
-  {
-   "id": "org-cochrane",
-   "name": "한국코크란 공지",
-   "ok": true,
-   "found": 16,
-   "events": 0,
-   "ms": 334
+   "ms": 3316
   },
   {
    "id": "org-koddi",
@@ -179,7 +171,15 @@
    "ok": true,
    "found": 21,
    "events": 0,
-   "ms": 1910
+   "ms": 1688
+  },
+  {
+   "id": "org-cochrane",
+   "name": "한국코크란 공지",
+   "ok": true,
+   "found": 16,
+   "events": 0,
+   "ms": 640
   },
   {
    "id": "org-kdca-ilje",
@@ -187,22 +187,22 @@
    "ok": true,
    "found": 33,
    "events": 0,
-   "ms": 2729
-  },
-  {
-   "id": "org-kspm",
-   "name": "대한공공의학회 공지",
-   "ok": true,
-   "found": 16,
-   "events": 4,
-   "ms": 19972
+   "ms": 2244
   },
   {
    "id": "org-kpha",
    "name": "대한보건협회 공지",
    "ok": false,
    "error": "fetch failed",
-   "ms": 24816
+   "ms": 25025
+  },
+  {
+   "id": "org-kspm",
+   "name": "대한공공의학회 공지",
+   "ok": true,
+   "found": 16,
+   "events": 3,
+   "ms": 41510
   }
  ],
  "events": [
@@ -685,21 +685,6 @@
    "online": true
   },
   {
-   "id": "8736c7e2218ed11c",
-   "org": "kspm",
-   "orgLabel": null,
-   "title": "대한공공의학회, 18일 추계학술대회 개최…지역 공공의료 해법 모색",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "startTime": "09:45",
-   "endTime": null,
-   "allDay": false,
-   "place": null,
-   "url": "https://www.whosaeng.com/176029",
-   "source": "org-kspm",
-   "collectedAt": "2026-12-26"
-  },
-  {
    "id": "33979492b11a23f9",
    "org": "kosqua",
    "orgLabel": null,
@@ -1003,6 +988,25 @@
    "collectedAt": "2026-12-26"
   },
   {
+   "id": "654d56c8f35a870e",
+   "org": "kihasa",
+   "orgLabel": "건축공간연구원",
+   "title": "청사의 체계적 관리와 성능개선을 위한 정책토론회",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "startTime": "14:00",
+   "endTime": null,
+   "allDay": false,
+   "place": "국회의원회관 제2세미나실",
+   "url": "https://www.nkis.re.kr/commonBoard_list.do?bbs_id=BBSMSTR_000000000154&cate_code=E",
+   "source": "nkis",
+   "collectedAt": "2026-12-26",
+   "lat": 37.529364,
+   "lng": 126.914408,
+   "geo": "exact",
+   "city": "서울"
+  },
+  {
    "id": "e93a15b1ae3381a2",
    "org": "clinic",
    "orgLabel": "대한혈액학회",
@@ -1023,9 +1027,9 @@
   }
  ],
  "map": {
-  "mapped": 23,
+  "mapped": 24,
   "online": 4,
-  "places": 24,
+  "places": 25,
   "geocodedAt": "2026-12-26"
  }
 }
