@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bb0255abe94d3e10@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[식품의약품안전처] 2026년 디지털의료기기 허가
@@ -34,7 +34,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32931&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:88bd9bd5eabb81a0@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;TZID=Asia/Seoul:20261113T090000
 DTEND;TZID=Asia/Seoul:20261113T180000
 SUMMARY:[식품의약품안전처] 2026년도 한약(생약)제제 심
@@ -49,7 +49,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32933&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5610d776b86b57@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[식품의약품안전처] 농·축·수산물의 잔류물질 
@@ -64,7 +64,7 @@ URL:https://www.mfds.go.kr/brd/m_220/view.do?seq=32932&srchFr=&srchTo=&
 END:VEVENT
 BEGIN:VEVENT
 UID:3c1b044d6550e114@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:[한국건강증진개발원] 12월 세미나 <이것은 의료
@@ -82,7 +82,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:5e266bcc16017a55@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;TZID=Asia/Seoul:20261201T100000
 DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:[국립암센터] 2027 제23회 동계심포지엄 및 동계
@@ -99,7 +99,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:4a13e33c72f69640@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261204
 SUMMARY:[질병관리청] 2027년도 국립보건연구원 연구개발
@@ -116,7 +116,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:f7e4e6b8e6b68e42@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;TZID=Asia/Seoul:20261201T100000
 DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:[국립암센터] 폐암검진 권고안 개정 공청회 개
@@ -133,7 +133,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbf1b3e9e5ed629@bbangcal.epibrief.github.io
-DTSTAMP:20261225T170014Z
+DTSTAMP:20261226T015947Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T170000
 SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나 
