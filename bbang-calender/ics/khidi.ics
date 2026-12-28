@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3e881cd3fabf29dc@bbangcal.epibrief.github.io
-DTSTAMP:20261227T164724Z
+DTSTAMP:20261228T015511Z
 DTSTART;TZID=Asia/Seoul:20261210T140000
 DTEND;TZID=Asia/Seoul:20261210T150000
 SUMMARY:[한국보건산업진흥원] 동국대학교 의료기기 전
@@ -31,7 +31,7 @@ URL:https://www.khidi.or.kr/board/view?linkId=48954214&menuId=MENU00099
 END:VEVENT
 BEGIN:VEVENT
 UID:523e93ad271e853d@bbangcal.epibrief.github.io
-DTSTAMP:20261227T164724Z
+DTSTAMP:20261228T015511Z
 DTSTART;TZID=Asia/Seoul:20261218T140000
 DTEND;TZID=Asia/Seoul:20261218T150000
 SUMMARY:[한국보건산업진흥원] 청년·바이오·지역 신규
@@ -41,5 +41,19 @@ DESCRIPTION:주최: 한국보건산업진흥원\n원문: https://www.kh
  idi.or.kr/board/view?linkId=48957769&menuId=MENU00099\n빵캘: https://
  epibrief.github.io/bbang-calender/
 URL:https://www.khidi.or.kr/board/view?linkId=48957769&menuId=MENU00099
+END:VEVENT
+BEGIN:VEVENT
+UID:74076876a3dca59c@bbangcal.epibrief.github.io
+DTSTAMP:20261228T015511Z
+DTSTART;TZID=Asia/Seoul:20270120T093000
+DTEND;TZID=Asia/Seoul:20270120T174000
+SUMMARY:[한국보건산업진흥원] &apos;2027 제약바이오 중동
+ ·중남미 진출 전략 세미나&apos; 사전등록 신청 안내 (~
+ 01.17(일))
+LOCATION:호텔 나루 서울-엠갤러리 나루볼룸
+DESCRIPTION:주최: 한국보건산업진흥원\n원문: https://www.kh
+ idi.or.kr/board/view?linkId=48958564&menuId=MENU00099\n빵캘: https://
+ epibrief.github.io/bbang-calender/
+URL:https://www.khidi.or.kr/board/view?linkId=48958564&menuId=MENU00099
 END:VEVENT
 END:VCALENDAR
