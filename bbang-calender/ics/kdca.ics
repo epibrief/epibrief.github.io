@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4a13e33c72f69640@bbangcal.epibrief.github.io
-DTSTAMP:20261228T015511Z
+DTSTAMP:20261228T203248Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261204
 SUMMARY:[질병관리청] 2027년도 국립보건연구원 연구개발
@@ -36,7 +36,7 @@ URL:https://www.prevmed.or.kr/board_community_notice01/view.php?tn=boar
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbf1b3e9e5ed629@bbangcal.epibrief.github.io
-DTSTAMP:20261228T015511Z
+DTSTAMP:20261228T203248Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T170000
 SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나 
@@ -44,9 +44,9 @@ SUMMARY:[질병관리청] 서울대 융복합 연구과제 세미나
  이물 신고’ 논란과 시사점”
 LOCATION:서울대학교 보건대학원 221동 113호
 DESCRIPTION:주최: 질병관리청\n원문: https://health.snu.ac.kr/%
- EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&uid=5984\n
- 빵캘: https://epibrief.github.io/bbang-calender/
+ EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3%B4/?mod=document&pageid=2&uid
+ =5984\n빵캘: https://epibrief.github.io/bbang-calender/
 URL:https://health.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98%EC%A0%95%EB%B3
- %B4/?mod=document&uid=5984
+ %B4/?mod=document&pageid=2&uid=5984
 END:VEVENT
 END:VCALENDAR
