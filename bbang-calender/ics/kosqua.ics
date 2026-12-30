@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:33979492b11a23f9@bbangcal.epibrief.github.io
-DTSTAMP:20261229T174212Z
+DTSTAMP:20261230T022330Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:[한국의료질향상학회] <안내> 2026 가을학술대회 
@@ -32,8 +32,19 @@ URL:https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_
  idx=1
 END:VEVENT
 BEGIN:VEVENT
+UID:16d66fa2ea37714c@bbangcal.epibrief.github.io
+DTSTAMP:20261230T022330Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:[한국의료질향상학회] 2026 가을학술대회
+LOCATION:제주국제컨벤션센터
+DESCRIPTION:주최: 한국의료질향상학회\n원문: http://www.kos
+ qua.net/\n빵캘: https://epibrief.github.io/bbang-calender/
+URL:http://www.kosqua.net/
+END:VEVENT
+BEGIN:VEVENT
 UID:482e03b14ae06a73@bbangcal.epibrief.github.io
-DTSTAMP:20261229T174212Z
+DTSTAMP:20261230T022330Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T170000
 SUMMARY:[한국의료질향상학회] <공지> 학술대회 수상자 
