@@ -18,80 +18,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5417fa914157b322@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:[임상 학회] The International Congress of the Korean Societ
- y f...
-LOCATION:용산 드래곤시티 한라홀 및 신라홀
-DESCRIPTION:주최: 대한생식의학회\n원문: http://www.ksfs.or.k
- r/\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:http://www.ksfs.or.kr/
-END:VEVENT
-BEGIN:VEVENT
-UID:30c053283ed1b265@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:[임상 학회] 제61회 추계학술대회 (KSE 2026)
-LOCATION:미정
-DESCRIPTION:주최: 한국심초음파학회\n원문: http://www.ksecho
- .org/\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:http://www.ksecho.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:c888aeb95428b343@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:[임상 학회] 대한의학레이저학회 제44차 정기학
- 술대회
-LOCATION:강북삼성병원 대강당
-DESCRIPTION:주최: 대한의학레이저학회\n원문: https://www.ka
- ms.or.kr/bbs/www.kslms.org\n빵캘: https://epibrief.github.io/bbang-ca
- lender/
-URL:https://www.kams.or.kr/bbs/www.kslms.org
-END:VEVENT
-BEGIN:VEVENT
-UID:1ed372fff07fdb81@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:[임상 학회] 제51차 추계학술대회 및 제18차 교육
- 강좌
-LOCATION:서울강남 삼정호텔
-DESCRIPTION:주최: 대한평형의학회\n원문: http://www.vertigo.o
- r.kr/\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:http://www.vertigo.or.kr/
-END:VEVENT
-BEGIN:VEVENT
-UID:8ff4f3feac01e18a@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[임상 학회] 2026년 대한 근골격종양학회 제36차 
- 추계학술대회
-LOCATION:서울대병원 이건희 홀
-DESCRIPTION:주최: 대한근골격종양학회\n원문: http://www.kms
- ts.org/\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:http://www.kmsts.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:d3b47a5130124f45@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261220
-SUMMARY:[임상 학회] 2026년 대한신경중재치료의학회 국
- 제학술대회 및 정기학...
-LOCATION:코엑스 마곡
-DESCRIPTION:주최: 대한신경중재치료의학회\n원문: http://w
- ww.ksin.or.kr/\n빵캘: https://epibrief.github.io/bbang-calender/
-URL:http://www.ksin.or.kr/
-END:VEVENT
-BEGIN:VEVENT
 UID:e93a15b1ae3381a2@bbangcal.epibrief.github.io
-DTSTAMP:20261231T174039Z
+DTSTAMP:20270101T022318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:[임상 학회] 3rd Asian Bone Marrow Failure Syndromes Symposium
