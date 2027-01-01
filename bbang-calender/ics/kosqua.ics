@@ -18,22 +18,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:33979492b11a23f9@bbangcal.epibrief.github.io
-DTSTAMP:20270101T022318Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261212
-SUMMARY:[한국의료질향상학회] <안내> 2026 가을학술대회 
- 참석자 안내사항
-LOCATION:제주 국제컨벤션센터
-DESCRIPTION:주최: 한국의료질향상학회\n원문: https://www.ko
- squa.net/index.php?page=view&idx=4356&hCode=BOARD&bo_idx=1\n빵캘: htt
- ps://epibrief.github.io/bbang-calender/
-URL:https://www.kosqua.net/index.php?page=view&idx=4356&hCode=BOARD&bo_
- idx=1
-END:VEVENT
-BEGIN:VEVENT
 UID:482e03b14ae06a73@bbangcal.epibrief.github.io
-DTSTAMP:20270101T022318Z
+DTSTAMP:20270101T175344Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T170000
 SUMMARY:[한국의료질향상학회] <공지> 학술대회 수상자 
